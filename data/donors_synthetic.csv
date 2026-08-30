@@ -1,0 +1,1201 @@
+donor_id,display_name,first_name,last_name,donor_type,address,city,state,zip,email,email_opt_in,is_recurring,behavior_profile
+D00001,Rasmussen Group LLC,,Rasmussen Group LLC,Organization,2386 Halcyon St,Lakemont,IL,60540,d00001@example.invalid,Yes,No,loyal_small
+D00002,Elias Montgomery,Elias,Montgomery,Individual,8851 Halcyon Ave,Northbrook Park,IL,60062,d00002@example.invalid,Yes,No,loyal_small
+D00003,Odessa Kowalski,Odessa,Kowalski,Individual,9871 Oakhurst Ln,Millbrook,WI,53142,d00003@example.invalid,Yes,No,one_time_lapsed
+D00004,Zachariah Pickering,Zachariah,Pickering,Individual,1927 Ridgeline Ln,Cedar Hollow,IN,46312,d00004@example.invalid,Yes,No,mid_level
+D00005,Nadia Ivanova,Nadia,Ivanova,Individual,5207 Juniper Rd,Lakemont,IL,60540,d00005@example.invalid,Yes,No,mid_level
+D00006,Zora Delacroix,Zora,Delacroix,Individual,6309 Maple Ln,Northbrook Park,IL,60062,d00006@example.invalid,No,No,occasional
+D00007,Marisol Eastwood,Marisol,Eastwood,Individual,6715 Oakhurst Ct,Lakemont,IL,60540,d00007@example.invalid,Yes,No,one_time_lapsed
+D00008,Ibrahim Ravenscroft,Ibrahim,Ravenscroft,Individual,7591 Kestrel St,Ashwood,IL,60148,d00008@example.invalid,Yes,No,one_time_recent
+D00009,Priya Xiong,Priya,Xiong,Individual,2684 Fairmount Ct,Ashwood,IL,60148,d00009@example.invalid,Yes,No,one_time_recent
+D00010,Rosalind Santoro,Rosalind,Santoro,Individual,3550 Halcyon Rd,Westfield Grove,IL,60510,d00010@example.invalid,Yes,No,one_time_lapsed
+D00011,Kwame Calloway,Kwame,Calloway,Individual,7107 Windermere St,Harborview,MI,49022,d00011@example.invalid,Yes,No,one_time_lapsed
+D00012,Cedric Whitlock,Cedric,Whitlock,Individual,4188 Thornton St,Lakemont,IL,60540,d00012@example.invalid,No,No,one_time_recent
+D00013,Vera Ashford,Vera,Ashford,Individual,4471 Sycamore St,Lakemont,IL,60540,d00013@example.invalid,Yes,No,one_time_lapsed
+D00014,Elias Rasmussen,Elias,Rasmussen,Individual,8446 Juniper Ct,Cedar Hollow,IN,46312,d00014@example.invalid,No,No,one_time_lapsed
+D00015,Genevieve Holloway,Genevieve,Holloway,Individual,9546 Bellevue Rd,Millbrook,WI,53142,d00015@example.invalid,Yes,No,one_time_recent
+D00016,Ulysses Ravenscroft,Ulysses,Ravenscroft,Individual,5020 Windermere Rd,Fairhaven,IL,60302,d00016@example.invalid,Yes,No,loyal_small
+D00017,Gregory Beaumont,Gregory,Beaumont,Individual,2981 Halcyon Ct,Lakemont,IL,60540,d00017@example.invalid,No,Yes,sustainer
+D00018,Ibrahim Nightingale,Ibrahim,Nightingale,Individual,541 Juniper Ct,Harborview,MI,49022,d00018@example.invalid,No,No,loyal_small
+D00019,Hana Kensington,Hana,Kensington,Individual,5788 Windermere Ln,Riverton,IL,60007,d00019@example.invalid,No,No,mid_level
+D00020,Tabitha Ellsworth,Tabitha,Ellsworth,Individual,7442 Maple St,Stonegate,IL,60169,d00020@example.invalid,No,No,occasional
+D00021,Marcus Nakamura,Marcus,Nakamura,Individual,4630 Halcyon Ct,Stonegate,IL,60169,d00021@example.invalid,Yes,No,major
+D00022,Katarina Nightingale,Katarina,Nightingale,Individual,1725 Bellevue Ave,Riverton,IL,60007,d00022@example.invalid,Yes,No,occasional
+D00023,Imani Okonkwo,Imani,Okonkwo,Individual,4452 Sycamore St,Northbrook Park,IL,60062,d00023@example.invalid,Yes,No,mid_level_lapsing
+D00024,Katarina Larkspur,Katarina,Larkspur,Individual,4515 Larkspur St,Riverton,IL,60007,d00024@example.invalid,No,No,one_time_lapsed
+D00025,Adele Vasquez,Adele,Vasquez,Individual,1813 Sycamore Rd,Cedar Hollow,IN,46312,d00025@example.invalid,Yes,No,major
+D00026,Hana Dubois,Hana,Dubois,Individual,2622 Fairmount Rd,Fairhaven,IL,60302,d00026@example.invalid,No,No,one_time_lapsed
+D00027,Adele Vasquez,Adele,Vasquez,Individual,4477 Maple Rd,Harborview,MI,49022,d00027@example.invalid,Yes,No,mid_level
+D00028,Solomon Ivanova,Solomon,Ivanova,Individual,5288 Thornton Ln,Millbrook,WI,53142,d00028@example.invalid,Yes,No,loyal_small
+D00029,Yusuf Ellsworth,Yusuf,Ellsworth,Individual,3986 Juniper Ct,Fairhaven,IL,60302,d00029@example.invalid,Yes,No,occasional
+D00030,Yolanda Ravenscroft,Yolanda,Ravenscroft,Individual,1691 Thornton St,Northbrook Park,IL,60062,d00030@example.invalid,Yes,No,one_time_lapsed
+D00031,Ximena Hargrove,Ximena,Hargrove,Individual,4565 Sycamore Rd,Harborview,MI,49022,d00031@example.invalid,Yes,No,one_time_lapsed
+D00032,Julius Xiong,Julius,Xiong,Individual,6564 Maple Rd,Fairhaven,IL,60302,d00032@example.invalid,Yes,No,one_time_recent
+D00033,Julius Ustinov,Julius,Ustinov,Individual,3726 Thornton St,Westfield Grove,IL,60510,d00033@example.invalid,No,No,one_time_lapsed
+D00034,Rashida Tremaine,Rashida,Tremaine,Individual,6966 Larkspur Ave,Harborview,MI,49022,d00034@example.invalid,Yes,No,one_time_lapsed
+D00035,Solomon Xiong,Solomon,Xiong,Individual,5976 Maple Ln,Harborview,MI,49022,d00035@example.invalid,Yes,No,one_time_lapsed
+D00036,Priya Ishikawa,Priya,Ishikawa,Individual,3462 Oakhurst Ct,Westfield Grove,IL,60510,d00036@example.invalid,No,No,one_time_lapsed
+D00037,Hana Ravenscroft,Hana,Ravenscroft,Individual,2259 Maple Rd,Riverton,IL,60007,d00037@example.invalid,Yes,No,occasional
+D00038,Violet Ravenscroft,Violet,Ravenscroft,Individual,5041 Fairmount St,Harborview,MI,49022,d00038@example.invalid,Yes,No,one_time_lapsed
+D00039,Leonard Jamison,Leonard,Jamison,Individual,6340 Larkspur Ct,Cedar Hollow,IN,46312,d00039@example.invalid,Yes,No,one_time_lapsed
+D00040,Desmond Zeller,Desmond,Zeller,Individual,1657 Kestrel Ln,Millbrook,WI,53142,d00040@example.invalid,Yes,No,mid_level
+D00041,Wendell Abernathy,Wendell,Abernathy,Individual,2447 Larkspur Ln,Northbrook Park,IL,60062,d00041@example.invalid,Yes,Yes,sustainer
+D00042,Franklin Hargrove,Franklin,Hargrove,Individual,844 Bellevue Ln,Ashwood,IL,60148,d00042@example.invalid,Yes,No,one_time_lapsed
+D00043,Imani Okonkwo,Imani,Okonkwo,Individual,9254 Thornton Rd,Harborview,MI,49022,d00043@example.invalid,Yes,No,one_time_recent
+D00044,Hana Zeller,Hana,Zeller,Individual,5421 Sycamore Ct,Riverton,IL,60007,d00044@example.invalid,Yes,No,loyal_small
+D00045,Clarice Castellanos,Clarice,Castellanos,Individual,6141 Ridgeline St,Riverton,IL,60007,d00045@example.invalid,No,No,occasional
+D00046,Ximena Xiong,Ximena,Xiong,Individual,6447 Juniper Rd,Ashwood,IL,60148,d00046@example.invalid,Yes,No,occasional
+D00047,Ibrahim Ravenscroft,Ibrahim,Ravenscroft,Individual,1631 Thornton Ln,Harborview,MI,49022,d00047@example.invalid,No,No,one_time_recent
+D00048,Gregory Gallagher,Gregory,Gallagher,Individual,8726 Maple Rd,Harborview,MI,49022,d00048@example.invalid,Yes,No,one_time_lapsed
+D00049,Clarice Nightingale,Clarice,Nightingale,Individual,7455 Bellevue Ct,Ashwood,IL,60148,d00049@example.invalid,Yes,No,one_time_recent
+D00050,Marcus Montgomery,Marcus,Montgomery,Individual,4196 Maple Ln,Northbrook Park,IL,60062,d00050@example.invalid,Yes,No,one_time_recent
+D00051,Fatima Okonkwo,Fatima,Okonkwo,Individual,5827 Maple Ln,Stonegate,IL,60169,d00051@example.invalid,Yes,No,occasional
+D00052,Ibrahim Ellsworth,Ibrahim,Ellsworth,Individual,186 Oakhurst St,Stonegate,IL,60169,d00052@example.invalid,No,No,mid_level_lapsing
+D00053,Winston Vasquez,Winston,Vasquez,Individual,826 Kestrel Ct,Northbrook Park,IL,60062,d00053@example.invalid,Yes,No,loyal_small
+D00054,Hollis Rasmussen,Hollis,Rasmussen,Individual,7055 Oakhurst Ln,Fairhaven,IL,60302,d00054@example.invalid,Yes,No,occasional
+D00055,Solomon Kowalski,Solomon,Kowalski,Individual,2439 Larkspur Ln,Riverton,IL,60007,d00055@example.invalid,Yes,No,one_time_recent
+D00056,Clarice Eastwood,Clarice,Eastwood,Individual,2355 Windermere Rd,Westfield Grove,IL,60510,d00056@example.invalid,Yes,No,occasional
+D00057,Fatima Sinclair,Fatima,Sinclair,Individual,5792 Halcyon St,Cedar Hollow,IN,46312,d00057@example.invalid,Yes,No,mid_level
+D00058,Katarina Castellanos,Katarina,Castellanos,Individual,1430 Maple Ct,Riverton,IL,60007,d00058@example.invalid,No,No,loyal_small
+D00059,Marcus Kowalski,Marcus,Kowalski,Individual,8533 Fairmount Ln,Stonegate,IL,60169,d00059@example.invalid,Yes,No,mid_level_lapsing
+D00060,Cedric Ishikawa,Cedric,Ishikawa,Individual,7861 Windermere Ln,Cedar Hollow,IN,46312,d00060@example.invalid,No,No,one_time_recent
+D00061,Genevieve Ivanova,Genevieve,Ivanova,Individual,9322 Ridgeline Ln,Stonegate,IL,60169,d00061@example.invalid,No,No,occasional
+D00062,Odessa Nightingale,Odessa,Nightingale,Individual,2521 Thornton Ave,Millbrook,WI,53142,d00062@example.invalid,Yes,No,occasional
+D00063,Esperanza Hargrove,Esperanza,Hargrove,Individual,5240 Sycamore Ln,Millbrook,WI,53142,d00063@example.invalid,Yes,No,occasional
+D00064,Wendell Calloway,Wendell,Calloway,Individual,7949 Bellevue Ave,Ashwood,IL,60148,d00064@example.invalid,No,No,one_time_lapsed
+D00065,Gregory Ashford,Gregory,Ashford,Individual,7839 Oakhurst Ave,Cedar Hollow,IN,46312,d00065@example.invalid,No,No,one_time_lapsed
+D00066,Dolores Fairbanks,Dolores,Fairbanks,Individual,3904 Windermere St,Westfield Grove,IL,60510,d00066@example.invalid,Yes,No,one_time_lapsed
+D00067,Vera Santoro,Vera,Santoro,Individual,9001 Windermere Ln,Stonegate,IL,60169,d00067@example.invalid,No,No,loyal_small
+D00068,Violet Kensington,Violet,Kensington,Individual,4385 Thornton Rd,Riverton,IL,60007,d00068@example.invalid,No,No,major
+D00069,Marisol Fairbanks,Marisol,Fairbanks,Individual,7419 Windermere Rd,Harborview,MI,49022,d00069@example.invalid,No,Yes,sustainer
+D00070,Winston Nakamura,Winston,Nakamura,Individual,1296 Maple Ln,Westfield Grove,IL,60510,d00070@example.invalid,Yes,No,one_time_recent
+D00071,Violet Pickering,Violet,Pickering,Individual,6235 Juniper Ln,Millbrook,WI,53142,d00071@example.invalid,Yes,Yes,sustainer
+D00072,Julius Larkspur,Julius,Larkspur,Individual,7099 Windermere Ln,Northbrook Park,IL,60062,d00072@example.invalid,Yes,No,one_time_recent
+D00073,Priya Okonkwo,Priya,Okonkwo,Individual,2465 Fairmount St,Ashwood,IL,60148,d00073@example.invalid,No,No,one_time_lapsed
+D00074,Marchetti Family Foundation,,Marchetti Family Foundation,Organization,6279 Thornton Ct,Ashwood,IL,60148,d00074@example.invalid,No,No,mid_level
+D00075,Oscar Eastwood,Oscar,Eastwood,Individual,249 Bellevue Ct,Northbrook Park,IL,60062,d00075@example.invalid,Yes,No,one_time_recent
+D00076,Beatriz Hargrove,Beatriz,Hargrove,Individual,8877 Ridgeline St,Ashwood,IL,60148,d00076@example.invalid,Yes,No,occasional
+D00077,Fatima Fontaine,Fatima,Fontaine,Individual,5527 Larkspur St,Millbrook,WI,53142,d00077@example.invalid,Yes,No,loyal_small
+D00078,Priya Eastwood,Priya,Eastwood,Individual,4490 Sycamore Ln,Fairhaven,IL,60302,d00078@example.invalid,Yes,No,one_time_lapsed
+D00079,Genevieve Ashford,Genevieve,Ashford,Individual,530 Oakhurst Rd,Fairhaven,IL,60302,d00079@example.invalid,No,No,one_time_recent
+D00080,Priya Kensington,Priya,Kensington,Individual,2878 Thornton Ln,Harborview,MI,49022,d00080@example.invalid,Yes,No,occasional
+D00081,Ibrahim Thibodeaux,Ibrahim,Thibodeaux,Individual,6583 Kestrel Ct,Riverton,IL,60007,d00081@example.invalid,Yes,No,loyal_small
+D00082,Clarice Montgomery,Clarice,Montgomery,Individual,9639 Juniper Ct,Stonegate,IL,60169,d00082@example.invalid,No,No,one_time_recent
+D00083,Rashida Whitlock,Rashida,Whitlock,Individual,825 Larkspur Ln,Northbrook Park,IL,60062,d00083@example.invalid,Yes,No,one_time_lapsed
+D00084,Solomon Larkspur,Solomon,Larkspur,Individual,2569 Kestrel St,Harborview,MI,49022,d00084@example.invalid,Yes,No,one_time_recent
+D00085,Wendell Ellsworth,Wendell,Ellsworth,Individual,7278 Halcyon Ln,Fairhaven,IL,60302,d00085@example.invalid,Yes,Yes,sustainer
+D00086,Lorna Sinclair,Lorna,Sinclair,Individual,9769 Oakhurst Ave,Ashwood,IL,60148,d00086@example.invalid,Yes,No,one_time_recent
+D00087,Imani Tremaine,Imani,Tremaine,Individual,9191 Sycamore Ln,Northbrook Park,IL,60062,d00087@example.invalid,Yes,No,one_time_recent
+D00088,Genevieve Pickering,Genevieve,Pickering,Individual,6803 Thornton Ln,Stonegate,IL,60169,d00088@example.invalid,No,Yes,sustainer
+D00089,Ishikawa Group LLC,,Ishikawa Group LLC,Organization,5377 Bellevue Ln,Northbrook Park,IL,60062,d00089@example.invalid,Yes,No,mid_level
+D00090,Bernard Pickering,Bernard,Pickering,Individual,1659 Maple Ave,Fairhaven,IL,60302,d00090@example.invalid,Yes,No,loyal_small
+D00091,Fatima Pemberton,Fatima,Pemberton,Individual,4768 Halcyon St,Harborview,MI,49022,d00091@example.invalid,Yes,No,one_time_lapsed
+D00092,Hollis Abernathy,Hollis,Abernathy,Individual,5285 Sycamore Ln,Cedar Hollow,IN,46312,d00092@example.invalid,Yes,No,occasional
+D00093,Josephine Ivanova,Josephine,Ivanova,Individual,6501 Larkspur St,Cedar Hollow,IN,46312,d00093@example.invalid,Yes,No,mid_level_lapsing
+D00094,Ximena Kowalski,Ximena,Kowalski,Individual,1785 Larkspur St,Ashwood,IL,60148,d00094@example.invalid,No,No,occasional
+D00095,Adele Ustinov,Adele,Ustinov,Individual,1376 Larkspur Rd,Ashwood,IL,60148,d00095@example.invalid,No,No,one_time_recent
+D00096,Desmond Abernathy,Desmond,Abernathy,Individual,3387 Ridgeline Ct,Cedar Hollow,IN,46312,d00096@example.invalid,No,No,one_time_recent
+D00097,Ashford Family Foundation,,Ashford Family Foundation,Organization,8972 Kestrel St,Lakemont,IL,60540,d00097@example.invalid,Yes,No,one_time_lapsed
+D00098,Umberto Rasmussen,Umberto,Rasmussen,Individual,819 Bellevue Ct,Fairhaven,IL,60302,d00098@example.invalid,Yes,No,one_time_lapsed
+D00099,Priya Santoro,Priya,Santoro,Individual,5261 Juniper Rd,Ashwood,IL,60148,d00099@example.invalid,Yes,No,one_time_recent
+D00100,Hana Ivanova,Hana,Ivanova,Individual,3501 Fairmount Rd,Cedar Hollow,IN,46312,d00100@example.invalid,Yes,No,occasional
+D00101,Zeller Enterprises,,Zeller Enterprises,Organization,9113 Bellevue St,Harborview,MI,49022,d00101@example.invalid,Yes,No,major_lapsed
+D00102,Katarina Beaumont,Katarina,Beaumont,Individual,8228 Maple Ln,Millbrook,WI,53142,d00102@example.invalid,Yes,No,mid_level_lapsing
+D00103,Wendell Larkspur,Wendell,Larkspur,Individual,5861 Larkspur Ct,Riverton,IL,60007,d00103@example.invalid,Yes,No,one_time_recent
+D00104,Oscar Balogun,Oscar,Balogun,Individual,7931 Maple Rd,Harborview,MI,49022,d00104@example.invalid,Yes,No,one_time_lapsed
+D00105,Hana Hargrove,Hana,Hargrove,Individual,1288 Kestrel Ln,Cedar Hollow,IN,46312,d00105@example.invalid,Yes,No,loyal_small
+D00106,Gregory Abernathy,Gregory,Abernathy,Individual,6423 Fairmount Ln,Riverton,IL,60007,d00106@example.invalid,Yes,No,loyal_small
+D00107,Tabitha Jamison,Tabitha,Jamison,Individual,4446 Thornton Rd,Harborview,MI,49022,d00107@example.invalid,Yes,No,one_time_lapsed
+D00108,Odessa Montgomery,Odessa,Montgomery,Individual,3371 Oakhurst St,Stonegate,IL,60169,d00108@example.invalid,No,No,one_time_lapsed
+D00109,Yusuf Lindqvist,Yusuf,Lindqvist,Individual,6349 Kestrel Ave,Cedar Hollow,IN,46312,d00109@example.invalid,Yes,No,one_time_lapsed
+D00110,Leonard Okonkwo,Leonard,Okonkwo,Individual,1099 Juniper Ct,Harborview,MI,49022,d00110@example.invalid,Yes,No,occasional
+D00111,Bernard Marchetti,Bernard,Marchetti,Individual,9849 Ridgeline Rd,Northbrook Park,IL,60062,d00111@example.invalid,No,No,one_time_recent
+D00112,Adele Holloway,Adele,Holloway,Individual,2551 Sycamore Ct,Millbrook,WI,53142,d00112@example.invalid,No,No,loyal_small
+D00113,Hollis Xiong,Hollis,Xiong,Individual,8542 Sycamore St,Riverton,IL,60007,d00113@example.invalid,No,No,one_time_recent
+D00114,Cedric Dubois,Cedric,Dubois,Individual,6004 Halcyon Ave,Riverton,IL,60007,d00114@example.invalid,Yes,No,one_time_lapsed
+D00115,Esperanza Larkspur,Esperanza,Larkspur,Individual,5830 Kestrel Ave,Harborview,MI,49022,d00115@example.invalid,Yes,No,occasional
+D00116,Umberto Pickering,Umberto,Pickering,Individual,7043 Juniper Rd,Ashwood,IL,60148,d00116@example.invalid,No,No,mid_level_lapsing
+D00117,Gregory Ellsworth,Gregory,Ellsworth,Individual,4337 Halcyon Ct,Northbrook Park,IL,60062,d00117@example.invalid,Yes,No,mid_level
+D00118,Desmond Jendayi,Desmond,Jendayi,Individual,3054 Oakhurst Ln,Cedar Hollow,IN,46312,d00118@example.invalid,No,No,major_lapsed
+D00119,Yolanda Hargrove,Yolanda,Hargrove,Individual,393 Thornton St,Lakemont,IL,60540,d00119@example.invalid,Yes,No,major
+D00120,Beatriz Okonkwo,Beatriz,Okonkwo,Individual,2249 Bellevue St,Lakemont,IL,60540,d00120@example.invalid,Yes,No,mid_level_lapsing
+D00121,Nathaniel Holloway,Nathaniel,Holloway,Individual,1967 Oakhurst Ln,Ashwood,IL,60148,d00121@example.invalid,Yes,No,mid_level
+D00122,Yolanda Castellanos,Yolanda,Castellanos,Individual,2367 Thornton Ave,Riverton,IL,60007,d00122@example.invalid,No,Yes,sustainer
+D00123,Kowalski Enterprises,,Kowalski Enterprises,Organization,2809 Oakhurst Ln,Stonegate,IL,60169,d00123@example.invalid,No,No,loyal_small
+D00124,Ximena Calloway,Ximena,Calloway,Individual,1696 Thornton Ave,Fairhaven,IL,60302,d00124@example.invalid,Yes,No,occasional
+D00125,Zora Nakamura,Zora,Nakamura,Individual,3222 Halcyon Rd,Stonegate,IL,60169,d00125@example.invalid,Yes,No,one_time_lapsed
+D00126,Alma Hargrove,Alma,Hargrove,Individual,9164 Juniper Ct,Riverton,IL,60007,d00126@example.invalid,Yes,No,occasional
+D00127,Tabitha Jamison,Tabitha,Jamison,Individual,9169 Thornton Ave,Cedar Hollow,IN,46312,d00127@example.invalid,Yes,No,mid_level
+D00128,Nadia Ivanova,Nadia,Ivanova,Individual,5976 Fairmount St,Riverton,IL,60007,d00128@example.invalid,Yes,No,one_time_lapsed
+D00129,Solomon Ustinov,Solomon,Ustinov,Individual,981 Maple Rd,Harborview,MI,49022,d00129@example.invalid,No,No,one_time_recent
+D00130,Marcus Santoro,Marcus,Santoro,Individual,3006 Thornton St,Stonegate,IL,60169,d00130@example.invalid,Yes,No,one_time_lapsed
+D00131,Cedric Jendayi,Cedric,Jendayi,Individual,9879 Maple Ct,Cedar Hollow,IN,46312,d00131@example.invalid,Yes,No,occasional
+D00132,Percival Nightingale,Percival,Nightingale,Individual,4094 Maple Rd,Westfield Grove,IL,60510,d00132@example.invalid,No,No,one_time_recent
+D00133,Percival Marchetti,Percival,Marchetti,Individual,8519 Oakhurst St,Cedar Hollow,IN,46312,d00133@example.invalid,No,No,occasional
+D00134,Vera Castellanos,Vera,Castellanos,Individual,1300 Maple Ave,Fairhaven,IL,60302,d00134@example.invalid,Yes,No,one_time_lapsed
+D00135,Percival Nightingale,Percival,Nightingale,Individual,9694 Maple St,Fairhaven,IL,60302,d00135@example.invalid,No,No,loyal_small
+D00136,Lindqvist Group LLC,,Lindqvist Group LLC,Organization,4240 Bellevue St,Westfield Grove,IL,60510,d00136@example.invalid,Yes,No,mid_level
+D00137,Percival Beaumont,Percival,Beaumont,Individual,5989 Sycamore Rd,Ashwood,IL,60148,d00137@example.invalid,Yes,Yes,sustainer
+D00138,Quintanilla Associates,,Quintanilla Associates,Organization,8560 Juniper Rd,Lakemont,IL,60540,d00138@example.invalid,Yes,No,mid_level
+D00139,Kwame Okonkwo,Kwame,Okonkwo,Individual,2438 Larkspur Ave,Millbrook,WI,53142,d00139@example.invalid,Yes,No,major_lapsed
+D00140,Cedric Tremaine,Cedric,Tremaine,Individual,7128 Bellevue Ln,Harborview,MI,49022,d00140@example.invalid,Yes,No,occasional
+D00141,Ulysses Ashford,Ulysses,Ashford,Individual,1846 Sycamore Ln,Cedar Hollow,IN,46312,d00141@example.invalid,Yes,No,one_time_recent
+D00142,Julius Jamison,Julius,Jamison,Individual,4257 Ridgeline Ct,Stonegate,IL,60169,d00142@example.invalid,No,No,occasional
+D00143,Marisol Beaumont,Marisol,Beaumont,Individual,1149 Ridgeline Ave,Fairhaven,IL,60302,d00143@example.invalid,Yes,No,mid_level
+D00144,Lindqvist Associates,,Lindqvist Associates,Organization,1844 Windermere St,Harborview,MI,49022,d00144@example.invalid,Yes,No,one_time_recent
+D00145,Priya Vasquez,Priya,Vasquez,Individual,7648 Larkspur St,Stonegate,IL,60169,d00145@example.invalid,No,No,one_time_recent
+D00146,Quintanilla Group LLC,,Quintanilla Group LLC,Organization,1623 Juniper Rd,Ashwood,IL,60148,d00146@example.invalid,Yes,No,occasional
+D00147,Oscar Marchetti,Oscar,Marchetti,Individual,5933 Sycamore St,Lakemont,IL,60540,d00147@example.invalid,Yes,No,one_time_lapsed
+D00148,Katarina Rasmussen,Katarina,Rasmussen,Individual,3096 Windermere Rd,Stonegate,IL,60169,d00148@example.invalid,Yes,No,occasional
+D00149,Nathaniel Quintanilla,Nathaniel,Quintanilla,Individual,9087 Ridgeline Ave,Northbrook Park,IL,60062,d00149@example.invalid,No,No,occasional
+D00150,Winston Jendayi,Winston,Jendayi,Individual,259 Sycamore Ln,Stonegate,IL,60169,d00150@example.invalid,No,No,one_time_lapsed
+D00151,Kwame Delacroix,Kwame,Delacroix,Individual,4266 Fairmount St,Lakemont,IL,60540,d00151@example.invalid,Yes,No,one_time_lapsed
+D00152,Marisol Marchetti,Marisol,Marchetti,Individual,9535 Thornton Ct,Westfield Grove,IL,60510,d00152@example.invalid,Yes,No,one_time_recent
+D00153,Kwame Ortega,Kwame,Ortega,Individual,7011 Thornton Ct,Cedar Hollow,IN,46312,d00153@example.invalid,No,No,occasional
+D00154,Kwame Zeller,Kwame,Zeller,Individual,1665 Oakhurst Ln,Fairhaven,IL,60302,d00154@example.invalid,Yes,No,loyal_small
+D00155,Yolanda Ellsworth,Yolanda,Ellsworth,Individual,249 Juniper Rd,Ashwood,IL,60148,d00155@example.invalid,Yes,No,one_time_lapsed
+D00156,Oscar Quintanilla,Oscar,Quintanilla,Individual,7017 Thornton Ave,Fairhaven,IL,60302,d00156@example.invalid,Yes,No,loyal_small
+D00157,Cedric Marchetti,Cedric,Marchetti,Individual,1639 Windermere Ave,Stonegate,IL,60169,d00157@example.invalid,No,No,major
+D00158,Dolores Whitlock,Dolores,Whitlock,Individual,8887 Oakhurst Ave,Northbrook Park,IL,60062,d00158@example.invalid,Yes,No,major_lapsed
+D00159,Marisol Jamison,Marisol,Jamison,Individual,1228 Windermere Ave,Northbrook Park,IL,60062,d00159@example.invalid,Yes,Yes,sustainer
+D00160,Nadia Hargrove,Nadia,Hargrove,Individual,1758 Halcyon Ave,Fairhaven,IL,60302,d00160@example.invalid,Yes,No,one_time_lapsed
+D00161,Desmond Tremaine,Desmond,Tremaine,Individual,1805 Sycamore Ave,Millbrook,WI,53142,d00161@example.invalid,Yes,No,loyal_small
+D00162,Katarina Zeller,Katarina,Zeller,Individual,3662 Halcyon St,Westfield Grove,IL,60510,d00162@example.invalid,Yes,No,one_time_lapsed
+D00163,Fatima Delacroix,Fatima,Delacroix,Individual,5800 Juniper Ln,Cedar Hollow,IN,46312,d00163@example.invalid,Yes,Yes,sustainer
+D00164,Zachariah Tremaine,Zachariah,Tremaine,Individual,2309 Fairmount Ct,Northbrook Park,IL,60062,d00164@example.invalid,No,No,one_time_lapsed
+D00165,Fatima Holloway,Fatima,Holloway,Individual,7039 Kestrel Rd,Millbrook,WI,53142,d00165@example.invalid,Yes,No,one_time_recent
+D00166,Marcus Sinclair,Marcus,Sinclair,Individual,2655 Halcyon St,Cedar Hollow,IN,46312,d00166@example.invalid,Yes,No,one_time_lapsed
+D00167,Beatriz Vasquez,Beatriz,Vasquez,Individual,8914 Bellevue Ave,Lakemont,IL,60540,d00167@example.invalid,No,No,one_time_lapsed
+D00168,Dolores Santoro,Dolores,Santoro,Individual,4544 Maple Ln,Lakemont,IL,60540,d00168@example.invalid,No,No,occasional
+D00169,Hollis Thibodeaux,Hollis,Thibodeaux,Individual,8127 Juniper Ave,Cedar Hollow,IN,46312,d00169@example.invalid,No,No,one_time_lapsed
+D00170,Vera Zeller,Vera,Zeller,Individual,1538 Halcyon Ln,Northbrook Park,IL,60062,d00170@example.invalid,No,No,mid_level_lapsing
+D00171,Odessa Rasmussen,Odessa,Rasmussen,Individual,3179 Oakhurst Ave,Northbrook Park,IL,60062,d00171@example.invalid,Yes,No,one_time_recent
+D00172,Esperanza Ishikawa,Esperanza,Ishikawa,Individual,7780 Halcyon Rd,Harborview,MI,49022,d00172@example.invalid,Yes,No,one_time_recent
+D00173,Nadia Eastwood,Nadia,Eastwood,Individual,7297 Larkspur Ln,Northbrook Park,IL,60062,d00173@example.invalid,Yes,No,loyal_small
+D00174,Lorna Dubois,Lorna,Dubois,Individual,3408 Fairmount St,Westfield Grove,IL,60510,d00174@example.invalid,Yes,No,one_time_recent
+D00175,Umberto Yamamoto,Umberto,Yamamoto,Individual,2719 Juniper Ct,Harborview,MI,49022,d00175@example.invalid,Yes,No,loyal_small
+D00176,Castellanos Partners,,Castellanos Partners,Organization,1536 Maple St,Cedar Hollow,IN,46312,d00176@example.invalid,No,No,loyal_small
+D00177,Nathaniel Whitlock,Nathaniel,Whitlock,Individual,9318 Fairmount Ct,Northbrook Park,IL,60062,d00177@example.invalid,No,No,one_time_lapsed
+D00178,Nathaniel Ashford,Nathaniel,Ashford,Individual,845 Kestrel Rd,Millbrook,WI,53142,d00178@example.invalid,No,Yes,sustainer
+D00179,Hollis Sinclair,Hollis,Sinclair,Individual,3461 Halcyon St,Northbrook Park,IL,60062,d00179@example.invalid,No,No,one_time_lapsed
+D00180,Winston Thibodeaux,Winston,Thibodeaux,Individual,9562 Ridgeline Ave,Riverton,IL,60007,d00180@example.invalid,Yes,No,one_time_lapsed
+D00181,Julius Gallagher,Julius,Gallagher,Individual,3484 Windermere Rd,Fairhaven,IL,60302,d00181@example.invalid,Yes,No,one_time_lapsed
+D00182,Ibrahim Balogun,Ibrahim,Balogun,Individual,926 Oakhurst Ln,Stonegate,IL,60169,d00182@example.invalid,Yes,No,one_time_recent
+D00183,Rashida Ivanova,Rashida,Ivanova,Individual,7729 Larkspur Ave,Fairhaven,IL,60302,d00183@example.invalid,Yes,Yes,sustainer
+D00184,Imani Dubois,Imani,Dubois,Individual,9775 Juniper Ave,Millbrook,WI,53142,d00184@example.invalid,Yes,No,loyal_small
+D00185,Solomon Ustinov,Solomon,Ustinov,Individual,9443 Thornton Rd,Ashwood,IL,60148,d00185@example.invalid,No,No,occasional
+D00186,Zora Ortega,Zora,Ortega,Individual,6371 Juniper Ln,Cedar Hollow,IN,46312,d00186@example.invalid,Yes,No,one_time_lapsed
+D00187,Ibrahim Abernathy,Ibrahim,Abernathy,Individual,357 Sycamore Ln,Fairhaven,IL,60302,d00187@example.invalid,Yes,No,major_lapsed
+D00188,Josephine Hargrove,Josephine,Hargrove,Individual,7717 Windermere St,Ashwood,IL,60148,d00188@example.invalid,Yes,No,occasional
+D00189,Violet Kensington,Violet,Kensington,Individual,1106 Thornton Ln,Ashwood,IL,60148,d00189@example.invalid,No,No,mid_level_lapsing
+D00190,Yusuf Pemberton,Yusuf,Pemberton,Individual,2840 Bellevue Ct,Stonegate,IL,60169,d00190@example.invalid,Yes,Yes,sustainer
+D00191,Violet Santoro,Violet,Santoro,Individual,3263 Maple St,Ashwood,IL,60148,d00191@example.invalid,Yes,No,loyal_small
+D00192,Gregory Castellanos,Gregory,Castellanos,Individual,1253 Larkspur Rd,Fairhaven,IL,60302,d00192@example.invalid,Yes,No,mid_level_lapsing
+D00193,Franklin Yamamoto,Franklin,Yamamoto,Individual,8956 Thornton Rd,Fairhaven,IL,60302,d00193@example.invalid,No,No,loyal_small
+D00194,Nadia Castellanos,Nadia,Castellanos,Individual,2941 Kestrel St,Westfield Grove,IL,60510,d00194@example.invalid,Yes,No,occasional
+D00195,Umberto Pickering,Umberto,Pickering,Individual,4748 Juniper Ln,Westfield Grove,IL,60510,d00195@example.invalid,Yes,No,one_time_lapsed
+D00196,Fatima Ortega,Fatima,Ortega,Individual,5799 Juniper St,Ashwood,IL,60148,d00196@example.invalid,Yes,No,one_time_lapsed
+D00197,Dolores Marchetti,Dolores,Marchetti,Individual,2544 Thornton Ln,Fairhaven,IL,60302,d00197@example.invalid,No,No,loyal_small
+D00198,Ibrahim Dubois,Ibrahim,Dubois,Individual,5975 Ridgeline Ave,Lakemont,IL,60540,d00198@example.invalid,Yes,No,occasional
+D00199,Desmond Rasmussen,Desmond,Rasmussen,Individual,7114 Halcyon Ave,Riverton,IL,60007,d00199@example.invalid,Yes,No,major_lapsed
+D00200,Tabitha Guzman,Tabitha,Guzman,Individual,8214 Bellevue St,Stonegate,IL,60169,d00200@example.invalid,Yes,No,one_time_recent
+D00201,Desmond Dubois,Desmond,Dubois,Individual,6741 Sycamore Rd,Northbrook Park,IL,60062,d00201@example.invalid,Yes,No,occasional
+D00202,Umberto Eastwood,Umberto,Eastwood,Individual,3454 Sycamore Rd,Harborview,MI,49022,d00202@example.invalid,Yes,No,one_time_recent
+D00203,Bernard Rasmussen,Bernard,Rasmussen,Individual,1138 Kestrel Rd,Riverton,IL,60007,d00203@example.invalid,Yes,No,mid_level
+D00204,Kwame Ivanova,Kwame,Ivanova,Individual,3086 Sycamore Ave,Ashwood,IL,60148,d00204@example.invalid,Yes,No,major
+D00205,Vera Pickering,Vera,Pickering,Individual,7864 Ridgeline Ct,Ashwood,IL,60148,d00205@example.invalid,Yes,Yes,sustainer
+D00206,Wendell Thibodeaux,Wendell,Thibodeaux,Individual,9291 Oakhurst Ave,Stonegate,IL,60169,d00206@example.invalid,Yes,No,one_time_recent
+D00207,Nadia Thibodeaux,Nadia,Thibodeaux,Individual,8706 Kestrel St,Stonegate,IL,60169,d00207@example.invalid,Yes,No,occasional
+D00208,Odessa Ellsworth,Odessa,Ellsworth,Individual,4813 Juniper Ave,Fairhaven,IL,60302,d00208@example.invalid,Yes,No,one_time_recent
+D00209,Quentin Ortega,Quentin,Ortega,Individual,2059 Kestrel Ct,Stonegate,IL,60169,d00209@example.invalid,Yes,No,occasional
+D00210,Imani Larkspur,Imani,Larkspur,Individual,2454 Maple Ave,Cedar Hollow,IN,46312,d00210@example.invalid,No,No,loyal_small
+D00211,Hana Quintanilla,Hana,Quintanilla,Individual,1185 Ridgeline St,Riverton,IL,60007,d00211@example.invalid,No,No,occasional
+D00212,Genevieve Kensington,Genevieve,Kensington,Individual,1723 Larkspur St,Fairhaven,IL,60302,d00212@example.invalid,No,Yes,sustainer
+D00213,Zora Fontaine,Zora,Fontaine,Individual,4669 Sycamore Ln,Harborview,MI,49022,d00213@example.invalid,Yes,No,one_time_recent
+D00214,Solomon Ustinov,Solomon,Ustinov,Individual,5060 Larkspur Ct,Northbrook Park,IL,60062,d00214@example.invalid,No,No,major
+D00215,Calloway Holdings,,Calloway Holdings,Organization,7350 Fairmount St,Millbrook,WI,53142,d00215@example.invalid,Yes,No,mid_level
+D00216,Quentin Fontaine,Quentin,Fontaine,Individual,6289 Larkspur Rd,Westfield Grove,IL,60510,d00216@example.invalid,Yes,No,one_time_lapsed
+D00217,Wendell Ashford,Wendell,Ashford,Individual,1024 Thornton Ave,Cedar Hollow,IN,46312,d00217@example.invalid,Yes,No,one_time_lapsed
+D00218,Ravenscroft Associates,,Ravenscroft Associates,Organization,8533 Juniper Rd,Westfield Grove,IL,60510,d00218@example.invalid,Yes,No,occasional
+D00219,Nathaniel Thibodeaux,Nathaniel,Thibodeaux,Individual,7243 Bellevue Ln,Cedar Hollow,IN,46312,d00219@example.invalid,Yes,Yes,sustainer
+D00220,Yolanda Jamison,Yolanda,Jamison,Individual,404 Thornton Ct,Northbrook Park,IL,60062,d00220@example.invalid,Yes,No,loyal_small
+D00221,Beatriz Pemberton,Beatriz,Pemberton,Individual,7704 Fairmount Ct,Ashwood,IL,60148,d00221@example.invalid,Yes,No,one_time_lapsed
+D00222,Franklin Balogun,Franklin,Balogun,Individual,1475 Kestrel Ct,Riverton,IL,60007,d00222@example.invalid,Yes,No,mid_level
+D00223,Josephine Xiong,Josephine,Xiong,Individual,6125 Ridgeline St,Stonegate,IL,60169,d00223@example.invalid,Yes,No,one_time_lapsed
+D00224,Alma Zeller,Alma,Zeller,Individual,5029 Oakhurst Ave,Ashwood,IL,60148,d00224@example.invalid,No,No,one_time_lapsed
+D00225,Esperanza Ashford,Esperanza,Ashford,Individual,7020 Oakhurst Ave,Cedar Hollow,IN,46312,d00225@example.invalid,Yes,No,mid_level
+D00226,Nathaniel Ortega,Nathaniel,Ortega,Individual,1557 Fairmount Ave,Lakemont,IL,60540,d00226@example.invalid,No,No,one_time_lapsed
+D00227,Bernard Dubois,Bernard,Dubois,Individual,2041 Bellevue Ave,Stonegate,IL,60169,d00227@example.invalid,No,No,one_time_lapsed
+D00228,Adele Lindqvist,Adele,Lindqvist,Individual,2491 Maple Rd,Millbrook,WI,53142,d00228@example.invalid,Yes,No,one_time_lapsed
+D00229,Solomon Nakamura,Solomon,Nakamura,Individual,7035 Halcyon Ct,Millbrook,WI,53142,d00229@example.invalid,Yes,No,one_time_recent
+D00230,Gallagher Associates,,Gallagher Associates,Organization,6566 Thornton Rd,Ashwood,IL,60148,d00230@example.invalid,Yes,Yes,sustainer
+D00231,Cedric Ellsworth,Cedric,Ellsworth,Individual,2779 Halcyon Ln,Ashwood,IL,60148,d00231@example.invalid,Yes,No,one_time_lapsed
+D00232,Wendell Fairbanks,Wendell,Fairbanks,Individual,4754 Sycamore Ave,Lakemont,IL,60540,d00232@example.invalid,No,No,loyal_small
+D00233,Percival Jendayi,Percival,Jendayi,Individual,4991 Fairmount Ln,Fairhaven,IL,60302,d00233@example.invalid,Yes,No,one_time_lapsed
+D00234,Bernard Xiong,Bernard,Xiong,Individual,3153 Juniper Ln,Westfield Grove,IL,60510,d00234@example.invalid,Yes,No,loyal_small
+D00235,Genevieve Guzman,Genevieve,Guzman,Individual,7061 Juniper St,Harborview,MI,49022,d00235@example.invalid,Yes,No,occasional
+D00236,Lorna Nakamura,Lorna,Nakamura,Individual,1381 Halcyon Ct,Northbrook Park,IL,60062,d00236@example.invalid,Yes,No,one_time_lapsed
+D00237,Violet Fontaine,Violet,Fontaine,Individual,6010 Halcyon Ln,Ashwood,IL,60148,d00237@example.invalid,Yes,No,loyal_small
+D00238,Franklin Larkspur,Franklin,Larkspur,Individual,9181 Ridgeline St,Westfield Grove,IL,60510,d00238@example.invalid,Yes,No,loyal_small
+D00239,Esperanza Ishikawa,Esperanza,Ishikawa,Individual,3368 Sycamore Ct,Northbrook Park,IL,60062,d00239@example.invalid,Yes,No,loyal_small
+D00240,Ximena Kowalski,Ximena,Kowalski,Individual,7333 Windermere Ln,Ashwood,IL,60148,d00240@example.invalid,Yes,No,loyal_small
+D00241,Thandiwe Ustinov,Thandiwe,Ustinov,Individual,229 Ridgeline Ct,Cedar Hollow,IN,46312,d00241@example.invalid,No,No,loyal_small
+D00242,Marisol Okonkwo,Marisol,Okonkwo,Individual,5002 Ridgeline Ct,Cedar Hollow,IN,46312,d00242@example.invalid,Yes,No,loyal_small
+D00243,Franklin Balogun,Franklin,Balogun,Individual,2428 Larkspur Ln,Northbrook Park,IL,60062,d00243@example.invalid,Yes,No,major_lapsed
+D00244,Yolanda Ishikawa,Yolanda,Ishikawa,Individual,7651 Fairmount Ln,Harborview,MI,49022,d00244@example.invalid,Yes,No,loyal_small
+D00245,Imani Lindqvist,Imani,Lindqvist,Individual,4604 Bellevue Ave,Riverton,IL,60007,d00245@example.invalid,Yes,No,one_time_lapsed
+D00246,Yusuf Quintanilla,Yusuf,Quintanilla,Individual,1978 Oakhurst Ct,Fairhaven,IL,60302,d00246@example.invalid,Yes,No,one_time_lapsed
+D00247,Umberto Delacroix,Umberto,Delacroix,Individual,6488 Oakhurst Rd,Ashwood,IL,60148,d00247@example.invalid,Yes,No,major
+D00248,Priya Jamison,Priya,Jamison,Individual,5090 Larkspur Ln,Northbrook Park,IL,60062,d00248@example.invalid,No,No,major
+D00249,Ulysses Sinclair,Ulysses,Sinclair,Individual,4382 Halcyon Ln,Cedar Hollow,IN,46312,d00249@example.invalid,Yes,No,one_time_lapsed
+D00250,Alma Sinclair,Alma,Sinclair,Individual,6869 Windermere Ln,Northbrook Park,IL,60062,d00250@example.invalid,Yes,No,one_time_lapsed
+D00251,Marisol Whitlock,Marisol,Whitlock,Individual,3003 Halcyon St,Millbrook,WI,53142,d00251@example.invalid,No,No,one_time_recent
+D00252,Nathaniel Ortega,Nathaniel,Ortega,Individual,3723 Bellevue Ln,Ashwood,IL,60148,d00252@example.invalid,Yes,No,one_time_recent
+D00253,Franklin Kowalski,Franklin,Kowalski,Individual,3274 Thornton Ct,Harborview,MI,49022,d00253@example.invalid,Yes,No,mid_level
+D00254,Dolores Castellanos,Dolores,Castellanos,Individual,5232 Halcyon St,Millbrook,WI,53142,d00254@example.invalid,Yes,No,occasional
+D00255,Rashida Nightingale,Rashida,Nightingale,Individual,7528 Juniper Ln,Riverton,IL,60007,d00255@example.invalid,Yes,No,one_time_recent
+D00256,Marisol Eastwood,Marisol,Eastwood,Individual,3272 Larkspur Ave,Westfield Grove,IL,60510,d00256@example.invalid,Yes,No,one_time_lapsed
+D00257,Percival Whitlock,Percival,Whitlock,Individual,9662 Windermere Ave,Ashwood,IL,60148,d00257@example.invalid,Yes,No,occasional
+D00258,Elias Vasquez,Elias,Vasquez,Individual,7894 Halcyon Ln,Lakemont,IL,60540,d00258@example.invalid,No,No,one_time_lapsed
+D00259,Alma Ortega,Alma,Ortega,Individual,3872 Fairmount Ct,Lakemont,IL,60540,d00259@example.invalid,Yes,No,mid_level_lapsing
+D00260,Rashida Kowalski,Rashida,Kowalski,Individual,7206 Halcyon St,Harborview,MI,49022,d00260@example.invalid,Yes,No,one_time_lapsed
+D00261,Marcus Ivanova,Marcus,Ivanova,Individual,2534 Kestrel Ave,Ashwood,IL,60148,d00261@example.invalid,Yes,No,one_time_lapsed
+D00262,Elias Kowalski,Elias,Kowalski,Individual,6458 Thornton Ct,Harborview,MI,49022,d00262@example.invalid,Yes,No,occasional
+D00263,Ximena Quintanilla,Ximena,Quintanilla,Individual,1488 Sycamore St,Harborview,MI,49022,d00263@example.invalid,Yes,No,one_time_recent
+D00264,Franklin Ustinov,Franklin,Ustinov,Individual,6364 Maple Ave,Ashwood,IL,60148,d00264@example.invalid,Yes,No,one_time_recent
+D00265,Gregory Holloway,Gregory,Holloway,Individual,6002 Maple Ct,Fairhaven,IL,60302,d00265@example.invalid,Yes,Yes,sustainer
+D00266,Vera Okonkwo,Vera,Okonkwo,Individual,7074 Thornton Ln,Millbrook,WI,53142,d00266@example.invalid,Yes,Yes,sustainer
+D00267,Zora Montgomery,Zora,Montgomery,Individual,8715 Kestrel Ct,Lakemont,IL,60540,d00267@example.invalid,No,No,one_time_lapsed
+D00268,Lorna Ashford,Lorna,Ashford,Individual,3042 Larkspur Ln,Lakemont,IL,60540,d00268@example.invalid,Yes,Yes,sustainer
+D00269,Hollis Pickering,Hollis,Pickering,Individual,6499 Halcyon Rd,Fairhaven,IL,60302,d00269@example.invalid,Yes,No,one_time_lapsed
+D00270,Abernathy Holdings,,Abernathy Holdings,Organization,1135 Bellevue St,Lakemont,IL,60540,d00270@example.invalid,No,No,one_time_lapsed
+D00271,Oscar Nakamura,Oscar,Nakamura,Individual,5942 Kestrel Ave,Fairhaven,IL,60302,d00271@example.invalid,Yes,No,one_time_recent
+D00272,Nadia Ashford,Nadia,Ashford,Individual,8285 Oakhurst Ct,Ashwood,IL,60148,d00272@example.invalid,Yes,No,one_time_recent
+D00273,Rashida Ellsworth,Rashida,Ellsworth,Individual,5590 Maple Ct,Fairhaven,IL,60302,d00273@example.invalid,Yes,No,mid_level
+D00274,Winston Beaumont,Winston,Beaumont,Individual,7997 Maple Ln,Northbrook Park,IL,60062,d00274@example.invalid,No,No,occasional
+D00275,Zora Ashford,Zora,Ashford,Individual,6213 Juniper Ln,Millbrook,WI,53142,d00275@example.invalid,Yes,Yes,sustainer
+D00276,Violet Fairbanks,Violet,Fairbanks,Individual,9481 Kestrel Ave,Fairhaven,IL,60302,d00276@example.invalid,Yes,Yes,sustainer
+D00277,Dolores Rasmussen,Dolores,Rasmussen,Individual,9642 Maple St,Riverton,IL,60007,d00277@example.invalid,Yes,No,loyal_small
+D00278,Yolanda Pemberton,Yolanda,Pemberton,Individual,7504 Larkspur Ln,Cedar Hollow,IN,46312,d00278@example.invalid,No,No,occasional
+D00279,Marcus Jendayi,Marcus,Jendayi,Individual,9469 Halcyon Ct,Harborview,MI,49022,d00279@example.invalid,Yes,Yes,sustainer
+D00280,Rashida Ishikawa,Rashida,Ishikawa,Individual,8160 Oakhurst Rd,Harborview,MI,49022,d00280@example.invalid,Yes,No,major
+D00281,Katarina Abernathy,Katarina,Abernathy,Individual,1113 Larkspur Ct,Ashwood,IL,60148,d00281@example.invalid,Yes,No,mid_level
+D00282,Fontaine Associates,,Fontaine Associates,Organization,2708 Maple Ct,Ashwood,IL,60148,d00282@example.invalid,Yes,No,mid_level
+D00283,Winston Yamamoto,Winston,Yamamoto,Individual,7696 Thornton Ln,Fairhaven,IL,60302,d00283@example.invalid,No,No,occasional
+D00284,Ibrahim Guzman,Ibrahim,Guzman,Individual,1140 Halcyon Ct,Cedar Hollow,IN,46312,d00284@example.invalid,No,No,loyal_small
+D00285,Rashida Abernathy,Rashida,Abernathy,Individual,5025 Maple Ct,Lakemont,IL,60540,d00285@example.invalid,Yes,No,one_time_lapsed
+D00286,Cedric Pemberton,Cedric,Pemberton,Individual,3181 Sycamore Rd,Riverton,IL,60007,d00286@example.invalid,Yes,No,loyal_small
+D00287,Bernard Yamamoto,Bernard,Yamamoto,Individual,4155 Oakhurst Rd,Riverton,IL,60007,d00287@example.invalid,No,No,one_time_lapsed
+D00288,Rosalind Abernathy,Rosalind,Abernathy,Individual,6279 Bellevue Ln,Fairhaven,IL,60302,d00288@example.invalid,Yes,No,one_time_lapsed
+D00289,Rosalind Montgomery,Rosalind,Montgomery,Individual,885 Sycamore Rd,Fairhaven,IL,60302,d00289@example.invalid,Yes,No,occasional
+D00290,Clarice Whitlock,Clarice,Whitlock,Individual,8328 Ridgeline Rd,Stonegate,IL,60169,d00290@example.invalid,Yes,No,one_time_recent
+D00291,Fatima Kowalski,Fatima,Kowalski,Individual,1040 Oakhurst Rd,Westfield Grove,IL,60510,d00291@example.invalid,No,No,one_time_lapsed
+D00292,Zora Abernathy,Zora,Abernathy,Individual,3215 Halcyon St,Westfield Grove,IL,60510,d00292@example.invalid,Yes,No,mid_level
+D00293,Josephine Ashford,Josephine,Ashford,Individual,8085 Maple Ave,Fairhaven,IL,60302,d00293@example.invalid,Yes,No,one_time_lapsed
+D00294,Winston Beaumont,Winston,Beaumont,Individual,5985 Halcyon Ave,Riverton,IL,60007,d00294@example.invalid,Yes,No,one_time_recent
+D00295,Rosalind Holloway,Rosalind,Holloway,Individual,8112 Windermere Ln,Millbrook,WI,53142,d00295@example.invalid,Yes,No,occasional
+D00296,Yolanda Beaumont,Yolanda,Beaumont,Individual,2598 Halcyon Ct,Lakemont,IL,60540,d00296@example.invalid,Yes,No,one_time_lapsed
+D00297,Tabitha Gallagher,Tabitha,Gallagher,Individual,3068 Bellevue Ct,Westfield Grove,IL,60510,d00297@example.invalid,Yes,No,loyal_small
+D00298,Yusuf Fairbanks,Yusuf,Fairbanks,Individual,2237 Thornton Ct,Fairhaven,IL,60302,d00298@example.invalid,Yes,No,loyal_small
+D00299,Beatriz Kowalski,Beatriz,Kowalski,Individual,4591 Halcyon Ave,Westfield Grove,IL,60510,d00299@example.invalid,Yes,No,mid_level_lapsing
+D00300,Ximena Ustinov,Ximena,Ustinov,Individual,9099 Ridgeline Ave,Fairhaven,IL,60302,d00300@example.invalid,No,No,one_time_recent
+D00301,Zachariah Larkspur,Zachariah,Larkspur,Individual,6358 Thornton Rd,Fairhaven,IL,60302,d00301@example.invalid,Yes,No,occasional
+D00302,Marisol Marchetti,Marisol,Marchetti,Individual,2451 Oakhurst Ln,Fairhaven,IL,60302,d00302@example.invalid,Yes,No,one_time_lapsed
+D00303,Yolanda Pickering,Yolanda,Pickering,Individual,2265 Bellevue St,Riverton,IL,60007,d00303@example.invalid,No,No,one_time_lapsed
+D00304,Ishikawa Enterprises,,Ishikawa Enterprises,Organization,7379 Sycamore Rd,Westfield Grove,IL,60510,d00304@example.invalid,Yes,No,mid_level
+D00305,Quentin Eastwood,Quentin,Eastwood,Individual,2535 Thornton Ave,Riverton,IL,60007,d00305@example.invalid,Yes,No,occasional
+D00306,Marisol Ortega,Marisol,Ortega,Individual,2364 Thornton Ave,Cedar Hollow,IN,46312,d00306@example.invalid,Yes,No,occasional
+D00307,Dolores Whitlock,Dolores,Whitlock,Individual,2383 Ridgeline Ln,Cedar Hollow,IN,46312,d00307@example.invalid,Yes,No,major
+D00308,Ashford Charitable Fund,,Ashford Charitable Fund,Organization,7796 Halcyon Ave,Northbrook Park,IL,60062,d00308@example.invalid,Yes,No,one_time_lapsed
+D00309,Lindqvist Charitable Fund,,Lindqvist Charitable Fund,Organization,6594 Juniper Ln,Riverton,IL,60007,d00309@example.invalid,Yes,No,mid_level
+D00310,Gregory Gallagher,Gregory,Gallagher,Individual,488 Larkspur Ln,Northbrook Park,IL,60062,d00310@example.invalid,No,No,one_time_recent
+D00311,Zachariah Kowalski,Zachariah,Kowalski,Individual,8559 Halcyon Ct,Harborview,MI,49022,d00311@example.invalid,Yes,Yes,sustainer
+D00312,Zora Beaumont,Zora,Beaumont,Individual,6678 Kestrel St,Lakemont,IL,60540,d00312@example.invalid,No,Yes,sustainer
+D00313,Julius Montgomery,Julius,Montgomery,Individual,1374 Halcyon Ct,Lakemont,IL,60540,d00313@example.invalid,Yes,No,occasional
+D00314,Solomon Kensington,Solomon,Kensington,Individual,6166 Kestrel St,Riverton,IL,60007,d00314@example.invalid,Yes,No,one_time_lapsed
+D00315,Yolanda Vasquez,Yolanda,Vasquez,Individual,2980 Fairmount Ln,Fairhaven,IL,60302,d00315@example.invalid,No,No,occasional
+D00316,Clarice Gallagher,Clarice,Gallagher,Individual,634 Thornton Rd,Westfield Grove,IL,60510,d00316@example.invalid,Yes,No,mid_level_lapsing
+D00317,Yolanda Ortega,Yolanda,Ortega,Individual,9158 Sycamore Rd,Ashwood,IL,60148,d00317@example.invalid,Yes,No,loyal_small
+D00318,Samuel Quintanilla,Samuel,Quintanilla,Individual,1620 Oakhurst Ln,Northbrook Park,IL,60062,d00318@example.invalid,No,No,occasional
+D00319,Nathaniel Montgomery,Nathaniel,Montgomery,Individual,182 Sycamore Ct,Harborview,MI,49022,d00319@example.invalid,Yes,No,major_lapsed
+D00320,Zora Guzman,Zora,Guzman,Individual,9726 Ridgeline Ave,Westfield Grove,IL,60510,d00320@example.invalid,Yes,No,mid_level
+D00321,Desmond Kensington,Desmond,Kensington,Individual,3911 Windermere St,Cedar Hollow,IN,46312,d00321@example.invalid,Yes,No,one_time_lapsed
+D00322,Ulysses Marchetti,Ulysses,Marchetti,Individual,913 Fairmount Ln,Lakemont,IL,60540,d00322@example.invalid,Yes,Yes,sustainer
+D00323,Julius Ustinov,Julius,Ustinov,Individual,871 Juniper Rd,Stonegate,IL,60169,d00323@example.invalid,Yes,Yes,sustainer
+D00324,Abernathy Group LLC,,Abernathy Group LLC,Organization,6408 Bellevue Ln,Stonegate,IL,60169,d00324@example.invalid,No,No,major
+D00325,Marcus Eastwood,Marcus,Eastwood,Individual,7031 Sycamore Rd,Ashwood,IL,60148,d00325@example.invalid,Yes,No,occasional
+D00326,Samuel Marchetti,Samuel,Marchetti,Individual,2994 Larkspur Rd,Millbrook,WI,53142,d00326@example.invalid,Yes,Yes,sustainer
+D00327,Whitlock Partners,,Whitlock Partners,Organization,8584 Thornton Ct,Cedar Hollow,IN,46312,d00327@example.invalid,No,No,one_time_recent
+D00328,Kensington Associates,,Kensington Associates,Organization,3480 Halcyon St,Cedar Hollow,IN,46312,d00328@example.invalid,Yes,No,one_time_recent
+D00329,Zora Larkspur,Zora,Larkspur,Individual,4626 Ridgeline Ave,Millbrook,WI,53142,d00329@example.invalid,Yes,No,loyal_small
+D00330,Whitlock Family Foundation,,Whitlock Family Foundation,Organization,4219 Sycamore Rd,Riverton,IL,60007,d00330@example.invalid,No,No,occasional
+D00331,Bernard Sinclair,Bernard,Sinclair,Individual,9572 Sycamore Ave,Cedar Hollow,IN,46312,d00331@example.invalid,Yes,No,occasional
+D00332,Adele Dubois,Adele,Dubois,Individual,9257 Maple Ln,Riverton,IL,60007,d00332@example.invalid,Yes,No,one_time_recent
+D00333,Yolanda Zeller,Yolanda,Zeller,Individual,6701 Thornton St,Northbrook Park,IL,60062,d00333@example.invalid,Yes,No,occasional
+D00334,Ibrahim Okonkwo,Ibrahim,Okonkwo,Individual,5029 Thornton Rd,Northbrook Park,IL,60062,d00334@example.invalid,No,No,occasional
+D00335,Odessa Balogun,Odessa,Balogun,Individual,2421 Halcyon Ave,Northbrook Park,IL,60062,d00335@example.invalid,Yes,No,loyal_small
+D00336,Genevieve Gallagher,Genevieve,Gallagher,Individual,5815 Halcyon Ct,Lakemont,IL,60540,d00336@example.invalid,Yes,No,one_time_lapsed
+D00337,Zora Eastwood,Zora,Eastwood,Individual,6268 Fairmount Ct,Stonegate,IL,60169,d00337@example.invalid,Yes,Yes,sustainer
+D00338,Marcus Quintanilla,Marcus,Quintanilla,Individual,7268 Thornton Rd,Stonegate,IL,60169,d00338@example.invalid,Yes,No,loyal_small
+D00339,Fatima Ishikawa,Fatima,Ishikawa,Individual,4986 Oakhurst St,Harborview,MI,49022,d00339@example.invalid,Yes,No,one_time_recent
+D00340,Samuel Eastwood,Samuel,Eastwood,Individual,9526 Bellevue Ct,Harborview,MI,49022,d00340@example.invalid,Yes,No,one_time_lapsed
+D00341,Vera Delacroix,Vera,Delacroix,Individual,3446 Windermere Rd,Northbrook Park,IL,60062,d00341@example.invalid,No,No,one_time_recent
+D00342,Fatima Jamison,Fatima,Jamison,Individual,2221 Ridgeline St,Stonegate,IL,60169,d00342@example.invalid,No,No,occasional
+D00343,Julius Ellsworth,Julius,Ellsworth,Individual,6442 Juniper Ave,Riverton,IL,60007,d00343@example.invalid,Yes,No,loyal_small
+D00344,Samuel Pickering,Samuel,Pickering,Individual,8731 Ridgeline Rd,Lakemont,IL,60540,d00344@example.invalid,Yes,No,mid_level_lapsing
+D00345,Nightingale Associates,,Nightingale Associates,Organization,408 Juniper Ln,Stonegate,IL,60169,d00345@example.invalid,Yes,No,major
+D00346,Yusuf Dubois,Yusuf,Dubois,Individual,2260 Maple Rd,Lakemont,IL,60540,d00346@example.invalid,No,No,occasional
+D00347,Fatima Rasmussen,Fatima,Rasmussen,Individual,9134 Kestrel St,Westfield Grove,IL,60510,d00347@example.invalid,Yes,No,one_time_lapsed
+D00348,Lorna Sinclair,Lorna,Sinclair,Individual,7314 Larkspur Rd,Harborview,MI,49022,d00348@example.invalid,No,No,one_time_lapsed
+D00349,Cedric Montgomery,Cedric,Montgomery,Individual,5829 Oakhurst St,Lakemont,IL,60540,d00349@example.invalid,No,No,mid_level
+D00350,Julius Gallagher,Julius,Gallagher,Individual,6035 Thornton Ln,Fairhaven,IL,60302,d00350@example.invalid,Yes,No,one_time_recent
+D00351,Samuel Vasquez,Samuel,Vasquez,Individual,2032 Oakhurst Ln,Cedar Hollow,IN,46312,d00351@example.invalid,Yes,No,loyal_small
+D00352,Leonard Gallagher,Leonard,Gallagher,Individual,2594 Maple Ct,Fairhaven,IL,60302,d00352@example.invalid,No,Yes,sustainer
+D00353,Umberto Holloway,Umberto,Holloway,Individual,7182 Fairmount Rd,Stonegate,IL,60169,d00353@example.invalid,Yes,No,one_time_lapsed
+D00354,Odessa Gallagher,Odessa,Gallagher,Individual,5257 Maple Ln,Fairhaven,IL,60302,d00354@example.invalid,Yes,No,occasional
+D00355,Violet Fontaine,Violet,Fontaine,Individual,2259 Bellevue St,Ashwood,IL,60148,d00355@example.invalid,Yes,No,one_time_lapsed
+D00356,Priya Ortega,Priya,Ortega,Individual,8033 Windermere Ave,Cedar Hollow,IN,46312,d00356@example.invalid,No,No,loyal_small
+D00357,Zora Calloway,Zora,Calloway,Individual,6631 Ridgeline St,Millbrook,WI,53142,d00357@example.invalid,No,No,one_time_lapsed
+D00358,Hana Nightingale,Hana,Nightingale,Individual,5501 Sycamore Ct,Westfield Grove,IL,60510,d00358@example.invalid,Yes,No,occasional
+D00359,Yolanda Hargrove,Yolanda,Hargrove,Individual,8316 Juniper Ln,Fairhaven,IL,60302,d00359@example.invalid,Yes,No,one_time_lapsed
+D00360,Fatima Eastwood,Fatima,Eastwood,Individual,8365 Halcyon Ln,Fairhaven,IL,60302,d00360@example.invalid,Yes,Yes,sustainer
+D00361,Samuel Tremaine,Samuel,Tremaine,Individual,8400 Bellevue Ln,Harborview,MI,49022,d00361@example.invalid,No,No,one_time_recent
+D00362,Ximena Ellsworth,Ximena,Ellsworth,Individual,1885 Thornton Rd,Westfield Grove,IL,60510,d00362@example.invalid,Yes,No,one_time_recent
+D00363,Hollis Kensington,Hollis,Kensington,Individual,1065 Fairmount Rd,Lakemont,IL,60540,d00363@example.invalid,Yes,No,one_time_recent
+D00364,Franklin Ustinov,Franklin,Ustinov,Individual,5372 Fairmount Ln,Lakemont,IL,60540,d00364@example.invalid,Yes,No,occasional
+D00365,Solomon Rasmussen,Solomon,Rasmussen,Individual,5381 Larkspur Rd,Harborview,MI,49022,d00365@example.invalid,Yes,No,major_lapsed
+D00366,Oscar Whitlock,Oscar,Whitlock,Individual,3256 Ridgeline Rd,Riverton,IL,60007,d00366@example.invalid,Yes,No,one_time_recent
+D00367,Violet Nakamura,Violet,Nakamura,Individual,3021 Ridgeline Ct,Ashwood,IL,60148,d00367@example.invalid,No,No,one_time_lapsed
+D00368,Esperanza Nakamura,Esperanza,Nakamura,Individual,143 Bellevue Ave,Northbrook Park,IL,60062,d00368@example.invalid,No,Yes,sustainer
+D00369,Rosalind Jendayi,Rosalind,Jendayi,Individual,9283 Fairmount Ln,Millbrook,WI,53142,d00369@example.invalid,Yes,No,major
+D00370,Tabitha Quintanilla,Tabitha,Quintanilla,Individual,1037 Larkspur St,Ashwood,IL,60148,d00370@example.invalid,Yes,No,loyal_small
+D00371,Tabitha Fairbanks,Tabitha,Fairbanks,Individual,7685 Oakhurst St,Westfield Grove,IL,60510,d00371@example.invalid,Yes,No,one_time_lapsed
+D00372,Priya Thibodeaux,Priya,Thibodeaux,Individual,2274 Ridgeline St,Lakemont,IL,60540,d00372@example.invalid,Yes,No,occasional
+D00373,Leonard Yamamoto,Leonard,Yamamoto,Individual,8913 Larkspur Ave,Northbrook Park,IL,60062,d00373@example.invalid,No,No,one_time_lapsed
+D00374,Cedric Holloway,Cedric,Holloway,Individual,3154 Fairmount Ave,Harborview,MI,49022,d00374@example.invalid,Yes,No,one_time_lapsed
+D00375,Kwame Ashford,Kwame,Ashford,Individual,5583 Kestrel St,Stonegate,IL,60169,d00375@example.invalid,Yes,No,one_time_recent
+D00376,Esperanza Pemberton,Esperanza,Pemberton,Individual,6214 Larkspur Rd,Ashwood,IL,60148,d00376@example.invalid,Yes,No,loyal_small
+D00377,Kowalski Holdings,,Kowalski Holdings,Organization,7813 Windermere Ln,Fairhaven,IL,60302,d00377@example.invalid,Yes,Yes,sustainer
+D00378,Yusuf Pickering,Yusuf,Pickering,Individual,7074 Sycamore Rd,Northbrook Park,IL,60062,d00378@example.invalid,No,No,one_time_recent
+D00379,Percival Zeller,Percival,Zeller,Individual,2735 Kestrel Ave,Riverton,IL,60007,d00379@example.invalid,Yes,No,one_time_recent
+D00380,Clarice Gallagher,Clarice,Gallagher,Individual,7858 Halcyon Rd,Cedar Hollow,IN,46312,d00380@example.invalid,Yes,Yes,sustainer
+D00381,Odessa Thibodeaux,Odessa,Thibodeaux,Individual,6665 Maple Ave,Millbrook,WI,53142,d00381@example.invalid,No,No,loyal_small
+D00382,Kwame Sinclair,Kwame,Sinclair,Individual,4289 Juniper St,Millbrook,WI,53142,d00382@example.invalid,Yes,No,occasional
+D00383,Gregory Zeller,Gregory,Zeller,Individual,3562 Oakhurst Ct,Lakemont,IL,60540,d00383@example.invalid,Yes,No,loyal_small
+D00384,Nathaniel Gallagher,Nathaniel,Gallagher,Individual,9448 Halcyon Ln,Fairhaven,IL,60302,d00384@example.invalid,Yes,No,loyal_small
+D00385,Marisol Calloway,Marisol,Calloway,Individual,2997 Fairmount Ct,Lakemont,IL,60540,d00385@example.invalid,Yes,No,occasional
+D00386,Zeller Family Foundation,,Zeller Family Foundation,Organization,6644 Halcyon Ct,Cedar Hollow,IN,46312,d00386@example.invalid,Yes,No,mid_level
+D00387,Ximena Yamamoto,Ximena,Yamamoto,Individual,2870 Windermere Ln,Stonegate,IL,60169,d00387@example.invalid,Yes,No,mid_level
+D00388,Winston Lindqvist,Winston,Lindqvist,Individual,3841 Halcyon Ln,Lakemont,IL,60540,d00388@example.invalid,Yes,No,one_time_lapsed
+D00389,Yolanda Larkspur,Yolanda,Larkspur,Individual,7706 Oakhurst Ct,Stonegate,IL,60169,d00389@example.invalid,Yes,No,one_time_lapsed
+D00390,Katarina Abernathy,Katarina,Abernathy,Individual,7141 Oakhurst Ln,Westfield Grove,IL,60510,d00390@example.invalid,Yes,No,one_time_lapsed
+D00391,Genevieve Santoro,Genevieve,Santoro,Individual,4428 Windermere Ave,Ashwood,IL,60148,d00391@example.invalid,Yes,No,one_time_lapsed
+D00392,Kwame Lindqvist,Kwame,Lindqvist,Individual,7178 Thornton Rd,Fairhaven,IL,60302,d00392@example.invalid,Yes,No,major
+D00393,Marcus Zeller,Marcus,Zeller,Individual,2687 Larkspur Ave,Northbrook Park,IL,60062,d00393@example.invalid,Yes,No,loyal_small
+D00394,Rosalind Guzman,Rosalind,Guzman,Individual,4083 Sycamore Rd,Fairhaven,IL,60302,d00394@example.invalid,Yes,No,one_time_lapsed
+D00395,Yusuf Delacroix,Yusuf,Delacroix,Individual,1019 Thornton Rd,Fairhaven,IL,60302,d00395@example.invalid,Yes,No,one_time_lapsed
+D00396,Thandiwe Kensington,Thandiwe,Kensington,Individual,9305 Oakhurst Ln,Lakemont,IL,60540,d00396@example.invalid,Yes,No,one_time_lapsed
+D00397,Tabitha Ustinov,Tabitha,Ustinov,Individual,7404 Halcyon Ave,Cedar Hollow,IN,46312,d00397@example.invalid,No,Yes,sustainer
+D00398,Bernard Rasmussen,Bernard,Rasmussen,Individual,7493 Halcyon Ave,Stonegate,IL,60169,d00398@example.invalid,Yes,Yes,sustainer
+D00399,Hana Fairbanks,Hana,Fairbanks,Individual,8401 Larkspur Ct,Northbrook Park,IL,60062,d00399@example.invalid,No,Yes,sustainer
+D00400,Pemberton Charitable Fund,,Pemberton Charitable Fund,Organization,251 Sycamore Ct,Westfield Grove,IL,60510,d00400@example.invalid,Yes,No,mid_level
+D00401,Ellsworth Family Foundation,,Ellsworth Family Foundation,Organization,6779 Maple Ct,Northbrook Park,IL,60062,d00401@example.invalid,Yes,No,one_time_lapsed
+D00402,Clarice Ishikawa,Clarice,Ishikawa,Individual,111 Ridgeline Ln,Westfield Grove,IL,60510,d00402@example.invalid,No,No,one_time_recent
+D00403,Oscar Gallagher,Oscar,Gallagher,Individual,2436 Bellevue St,Northbrook Park,IL,60062,d00403@example.invalid,Yes,No,mid_level
+D00404,Priya Kowalski,Priya,Kowalski,Individual,5384 Maple Ct,Millbrook,WI,53142,d00404@example.invalid,Yes,No,loyal_small
+D00405,Genevieve Marchetti,Genevieve,Marchetti,Individual,3734 Maple Ave,Northbrook Park,IL,60062,d00405@example.invalid,Yes,No,mid_level
+D00406,Rosalind Ishikawa,Rosalind,Ishikawa,Individual,2122 Halcyon Ct,Millbrook,WI,53142,d00406@example.invalid,Yes,No,one_time_recent
+D00407,Rashida Calloway,Rashida,Calloway,Individual,2145 Windermere Ct,Ashwood,IL,60148,d00407@example.invalid,Yes,No,loyal_small
+D00408,Marisol Hargrove,Marisol,Hargrove,Individual,789 Larkspur St,Millbrook,WI,53142,d00408@example.invalid,Yes,No,loyal_small
+D00409,Oscar Ustinov,Oscar,Ustinov,Individual,1759 Halcyon St,Ashwood,IL,60148,d00409@example.invalid,No,No,loyal_small
+D00410,Oscar Calloway,Oscar,Calloway,Individual,2481 Maple Rd,Lakemont,IL,60540,d00410@example.invalid,No,No,major_lapsed
+D00411,Priya Ustinov,Priya,Ustinov,Individual,5950 Oakhurst Ave,Harborview,MI,49022,d00411@example.invalid,Yes,No,one_time_lapsed
+D00412,Julius Okonkwo,Julius,Okonkwo,Individual,4509 Larkspur St,Stonegate,IL,60169,d00412@example.invalid,Yes,No,one_time_recent
+D00413,Esperanza Jendayi,Esperanza,Jendayi,Individual,5906 Oakhurst Rd,Fairhaven,IL,60302,d00413@example.invalid,No,No,loyal_small
+D00414,Tabitha Ellsworth,Tabitha,Ellsworth,Individual,5724 Sycamore St,Northbrook Park,IL,60062,d00414@example.invalid,Yes,No,one_time_recent
+D00415,Fatima Vasquez,Fatima,Vasquez,Individual,1640 Windermere Rd,Stonegate,IL,60169,d00415@example.invalid,Yes,No,one_time_recent
+D00416,Katarina Kensington,Katarina,Kensington,Individual,1236 Sycamore Ave,Cedar Hollow,IN,46312,d00416@example.invalid,Yes,No,one_time_recent
+D00417,Zachariah Lindqvist,Zachariah,Lindqvist,Individual,2538 Fairmount St,Harborview,MI,49022,d00417@example.invalid,Yes,No,mid_level
+D00418,Imani Balogun,Imani,Balogun,Individual,5063 Juniper Ave,Riverton,IL,60007,d00418@example.invalid,Yes,No,loyal_small
+D00419,Bernard Sinclair,Bernard,Sinclair,Individual,5174 Bellevue Rd,Westfield Grove,IL,60510,d00419@example.invalid,Yes,No,loyal_small
+D00420,Yolanda Tremaine,Yolanda,Tremaine,Individual,4060 Juniper Ct,Fairhaven,IL,60302,d00420@example.invalid,Yes,No,mid_level
+D00421,Yusuf Kensington,Yusuf,Kensington,Individual,3778 Thornton St,Fairhaven,IL,60302,d00421@example.invalid,No,No,one_time_lapsed
+D00422,Quentin Whitlock,Quentin,Whitlock,Individual,7950 Sycamore Ln,Stonegate,IL,60169,d00422@example.invalid,Yes,No,one_time_lapsed
+D00423,Josephine Castellanos,Josephine,Castellanos,Individual,6823 Halcyon Ct,Stonegate,IL,60169,d00423@example.invalid,No,No,one_time_lapsed
+D00424,Ximena Vasquez,Ximena,Vasquez,Individual,6635 Sycamore Ct,Cedar Hollow,IN,46312,d00424@example.invalid,Yes,No,occasional
+D00425,Imani Pickering,Imani,Pickering,Individual,5020 Larkspur Ln,Stonegate,IL,60169,d00425@example.invalid,No,No,one_time_recent
+D00426,Katarina Ravenscroft,Katarina,Ravenscroft,Individual,4578 Halcyon Ct,Northbrook Park,IL,60062,d00426@example.invalid,Yes,No,one_time_lapsed
+D00427,Odessa Castellanos,Odessa,Castellanos,Individual,1170 Oakhurst St,Fairhaven,IL,60302,d00427@example.invalid,Yes,Yes,sustainer
+D00428,Holloway Associates,,Holloway Associates,Organization,9302 Windermere Ln,Northbrook Park,IL,60062,d00428@example.invalid,No,No,mid_level
+D00429,Genevieve Rasmussen,Genevieve,Rasmussen,Individual,484 Fairmount Rd,Harborview,MI,49022,d00429@example.invalid,Yes,No,one_time_recent
+D00430,Ibrahim Nightingale,Ibrahim,Nightingale,Individual,9498 Maple Rd,Riverton,IL,60007,d00430@example.invalid,No,No,one_time_lapsed
+D00431,Vera Ishikawa,Vera,Ishikawa,Individual,4385 Windermere Ave,Cedar Hollow,IN,46312,d00431@example.invalid,No,Yes,sustainer
+D00432,Yolanda Okonkwo,Yolanda,Okonkwo,Individual,6566 Thornton Ct,Northbrook Park,IL,60062,d00432@example.invalid,Yes,No,one_time_lapsed
+D00433,Yolanda Kowalski,Yolanda,Kowalski,Individual,1109 Oakhurst Ln,Fairhaven,IL,60302,d00433@example.invalid,Yes,No,major
+D00434,Wendell Ashford,Wendell,Ashford,Individual,7663 Kestrel Ln,Stonegate,IL,60169,d00434@example.invalid,Yes,No,occasional
+D00435,Marcus Balogun,Marcus,Balogun,Individual,6526 Sycamore Rd,Stonegate,IL,60169,d00435@example.invalid,Yes,No,occasional
+D00436,Ibrahim Hargrove,Ibrahim,Hargrove,Individual,5688 Halcyon Rd,Ashwood,IL,60148,d00436@example.invalid,Yes,No,one_time_recent
+D00437,Esperanza Rasmussen,Esperanza,Rasmussen,Individual,5682 Larkspur Rd,Harborview,MI,49022,d00437@example.invalid,Yes,No,mid_level
+D00438,Esperanza Jamison,Esperanza,Jamison,Individual,4568 Kestrel Ln,Northbrook Park,IL,60062,d00438@example.invalid,Yes,No,one_time_recent
+D00439,Hollis Gallagher,Hollis,Gallagher,Individual,4166 Juniper Ln,Ashwood,IL,60148,d00439@example.invalid,Yes,No,one_time_lapsed
+D00440,Odessa Yamamoto,Odessa,Yamamoto,Individual,2671 Larkspur Ln,Harborview,MI,49022,d00440@example.invalid,Yes,No,mid_level_lapsing
+D00441,Percival Zeller,Percival,Zeller,Individual,9080 Oakhurst Ave,Northbrook Park,IL,60062,d00441@example.invalid,No,No,occasional
+D00442,Tabitha Ashford,Tabitha,Ashford,Individual,1213 Maple Ave,Harborview,MI,49022,d00442@example.invalid,No,No,occasional
+D00443,Clarice Balogun,Clarice,Balogun,Individual,8485 Juniper Ave,Stonegate,IL,60169,d00443@example.invalid,Yes,No,one_time_recent
+D00444,Desmond Delacroix,Desmond,Delacroix,Individual,9387 Ridgeline Ave,Lakemont,IL,60540,d00444@example.invalid,No,No,occasional
+D00445,Katarina Kowalski,Katarina,Kowalski,Individual,977 Kestrel Ave,Fairhaven,IL,60302,d00445@example.invalid,Yes,No,one_time_recent
+D00446,Nadia Holloway,Nadia,Holloway,Individual,7907 Sycamore St,Riverton,IL,60007,d00446@example.invalid,Yes,No,occasional
+D00447,Beaumont Enterprises,,Beaumont Enterprises,Organization,2967 Maple Ct,Millbrook,WI,53142,d00447@example.invalid,Yes,No,one_time_recent
+D00448,Priya Tremaine,Priya,Tremaine,Individual,131 Thornton St,Stonegate,IL,60169,d00448@example.invalid,Yes,No,one_time_lapsed
+D00449,Kwame Xiong,Kwame,Xiong,Individual,9127 Windermere Ave,Cedar Hollow,IN,46312,d00449@example.invalid,No,No,occasional
+D00450,Desmond Calloway,Desmond,Calloway,Individual,2791 Maple Rd,Harborview,MI,49022,d00450@example.invalid,No,No,one_time_recent
+D00451,Hana Gallagher,Hana,Gallagher,Individual,787 Windermere St,Harborview,MI,49022,d00451@example.invalid,Yes,No,one_time_recent
+D00452,Zora Hargrove,Zora,Hargrove,Individual,3689 Larkspur Rd,Millbrook,WI,53142,d00452@example.invalid,No,No,mid_level
+D00453,Wendell Sinclair,Wendell,Sinclair,Individual,547 Juniper St,Stonegate,IL,60169,d00453@example.invalid,No,No,one_time_recent
+D00454,Cedric Ustinov,Cedric,Ustinov,Individual,9154 Halcyon Ln,Ashwood,IL,60148,d00454@example.invalid,Yes,No,one_time_lapsed
+D00455,Katarina Yamamoto,Katarina,Yamamoto,Individual,898 Ridgeline Ct,Harborview,MI,49022,d00455@example.invalid,Yes,No,one_time_lapsed
+D00456,Elias Marchetti,Elias,Marchetti,Individual,8066 Bellevue St,Stonegate,IL,60169,d00456@example.invalid,Yes,No,one_time_lapsed
+D00457,Gregory Kowalski,Gregory,Kowalski,Individual,2262 Halcyon Ct,Northbrook Park,IL,60062,d00457@example.invalid,Yes,No,loyal_small
+D00458,Ibrahim Ustinov,Ibrahim,Ustinov,Individual,7970 Bellevue Ave,Lakemont,IL,60540,d00458@example.invalid,Yes,No,one_time_lapsed
+D00459,Elias Ellsworth,Elias,Ellsworth,Individual,1289 Larkspur Ave,Harborview,MI,49022,d00459@example.invalid,Yes,No,occasional
+D00460,Clarice Montgomery,Clarice,Montgomery,Individual,2186 Fairmount Ct,Lakemont,IL,60540,d00460@example.invalid,Yes,No,loyal_small
+D00461,Vera Hargrove,Vera,Hargrove,Individual,4663 Ridgeline Ct,Millbrook,WI,53142,d00461@example.invalid,Yes,No,major
+D00462,Franklin Dubois,Franklin,Dubois,Individual,9661 Ridgeline Ct,Harborview,MI,49022,d00462@example.invalid,No,Yes,sustainer
+D00463,Nadia Sinclair,Nadia,Sinclair,Individual,7254 Windermere Rd,Stonegate,IL,60169,d00463@example.invalid,Yes,No,one_time_lapsed
+D00464,Yusuf Kowalski,Yusuf,Kowalski,Individual,3493 Bellevue Rd,Millbrook,WI,53142,d00464@example.invalid,Yes,No,loyal_small
+D00465,Kwame Fairbanks,Kwame,Fairbanks,Individual,9157 Maple Rd,Westfield Grove,IL,60510,d00465@example.invalid,Yes,Yes,sustainer
+D00466,Zachariah Dubois,Zachariah,Dubois,Individual,6144 Halcyon Ave,Harborview,MI,49022,d00466@example.invalid,Yes,Yes,sustainer
+D00467,Zora Hargrove,Zora,Hargrove,Individual,8614 Kestrel Ct,Stonegate,IL,60169,d00467@example.invalid,No,No,one_time_recent
+D00468,Ashford Associates,,Ashford Associates,Organization,5007 Kestrel St,Millbrook,WI,53142,d00468@example.invalid,No,No,mid_level
+D00469,Rosalind Delacroix,Rosalind,Delacroix,Individual,8447 Bellevue Ct,Riverton,IL,60007,d00469@example.invalid,Yes,No,one_time_lapsed
+D00470,Clarice Fontaine,Clarice,Fontaine,Individual,8520 Maple Ct,Millbrook,WI,53142,d00470@example.invalid,Yes,Yes,sustainer
+D00471,Katarina Vasquez,Katarina,Vasquez,Individual,1429 Bellevue Ave,Ashwood,IL,60148,d00471@example.invalid,Yes,No,one_time_recent
+D00472,Ximena Holloway,Ximena,Holloway,Individual,3961 Fairmount Ln,Ashwood,IL,60148,d00472@example.invalid,Yes,No,major
+D00473,Zora Fontaine,Zora,Fontaine,Individual,4479 Larkspur Rd,Fairhaven,IL,60302,d00473@example.invalid,Yes,No,mid_level_lapsing
+D00474,Umberto Jendayi,Umberto,Jendayi,Individual,1401 Maple Ct,Riverton,IL,60007,d00474@example.invalid,Yes,No,one_time_lapsed
+D00475,Hana Pickering,Hana,Pickering,Individual,9728 Ridgeline Ave,Harborview,MI,49022,d00475@example.invalid,Yes,No,loyal_small
+D00476,Alma Guzman,Alma,Guzman,Individual,8309 Bellevue Ave,Stonegate,IL,60169,d00476@example.invalid,Yes,Yes,sustainer
+D00477,Clarice Pemberton,Clarice,Pemberton,Individual,136 Juniper St,Millbrook,WI,53142,d00477@example.invalid,No,No,one_time_lapsed
+D00478,Franklin Larkspur,Franklin,Larkspur,Individual,8850 Thornton Ct,Lakemont,IL,60540,d00478@example.invalid,No,Yes,sustainer
+D00479,Marcus Ivanova,Marcus,Ivanova,Individual,398 Larkspur St,Ashwood,IL,60148,d00479@example.invalid,Yes,No,one_time_recent
+D00480,Yolanda Beaumont,Yolanda,Beaumont,Individual,8495 Juniper Ave,Fairhaven,IL,60302,d00480@example.invalid,No,No,one_time_recent
+D00481,Julius Dubois,Julius,Dubois,Individual,5379 Thornton Rd,Millbrook,WI,53142,d00481@example.invalid,No,No,mid_level_lapsing
+D00482,Tabitha Quintanilla,Tabitha,Quintanilla,Individual,2607 Ridgeline Rd,Millbrook,WI,53142,d00482@example.invalid,No,No,loyal_small
+D00483,Rosalind Delacroix,Rosalind,Delacroix,Individual,1226 Oakhurst Ct,Northbrook Park,IL,60062,d00483@example.invalid,Yes,No,one_time_recent
+D00484,Fatima Vasquez,Fatima,Vasquez,Individual,3133 Thornton Ct,Northbrook Park,IL,60062,d00484@example.invalid,Yes,No,occasional
+D00485,Umberto Ashford,Umberto,Ashford,Individual,8253 Maple St,Ashwood,IL,60148,d00485@example.invalid,Yes,No,loyal_small
+D00486,Rashida Pemberton,Rashida,Pemberton,Individual,8110 Ridgeline Ln,Stonegate,IL,60169,d00486@example.invalid,Yes,No,mid_level
+D00487,Tabitha Rasmussen,Tabitha,Rasmussen,Individual,6499 Ridgeline Ave,Stonegate,IL,60169,d00487@example.invalid,No,No,loyal_small
+D00488,Esperanza Marchetti,Esperanza,Marchetti,Individual,1877 Halcyon Rd,Northbrook Park,IL,60062,d00488@example.invalid,Yes,No,one_time_recent
+D00489,Priya Ustinov,Priya,Ustinov,Individual,5607 Kestrel Ln,Riverton,IL,60007,d00489@example.invalid,No,No,one_time_recent
+D00490,Nadia Dubois,Nadia,Dubois,Individual,8865 Halcyon St,Millbrook,WI,53142,d00490@example.invalid,No,No,one_time_lapsed
+D00491,Percival Larkspur,Percival,Larkspur,Individual,3525 Oakhurst Rd,Stonegate,IL,60169,d00491@example.invalid,Yes,No,one_time_recent
+D00492,Tabitha Abernathy,Tabitha,Abernathy,Individual,3644 Juniper Rd,Stonegate,IL,60169,d00492@example.invalid,Yes,No,occasional
+D00493,Beatriz Ravenscroft,Beatriz,Ravenscroft,Individual,3254 Sycamore Ave,Ashwood,IL,60148,d00493@example.invalid,Yes,No,one_time_lapsed
+D00494,Nadia Xiong,Nadia,Xiong,Individual,7174 Sycamore St,Ashwood,IL,60148,d00494@example.invalid,No,No,one_time_lapsed
+D00495,Gregory Beaumont,Gregory,Beaumont,Individual,2822 Ridgeline Ct,Lakemont,IL,60540,d00495@example.invalid,Yes,No,one_time_lapsed
+D00496,Ulysses Quintanilla,Ulysses,Quintanilla,Individual,3608 Halcyon St,Westfield Grove,IL,60510,d00496@example.invalid,Yes,No,mid_level
+D00497,Fontaine Group LLC,,Fontaine Group LLC,Organization,3712 Halcyon St,Northbrook Park,IL,60062,d00497@example.invalid,No,No,mid_level
+D00498,Yusuf Kensington,Yusuf,Kensington,Individual,3963 Juniper Ave,Fairhaven,IL,60302,d00498@example.invalid,Yes,No,one_time_lapsed
+D00499,Odessa Ellsworth,Odessa,Ellsworth,Individual,6763 Bellevue Ave,Riverton,IL,60007,d00499@example.invalid,No,No,one_time_lapsed
+D00500,Ibrahim Eastwood,Ibrahim,Eastwood,Individual,4487 Maple St,Riverton,IL,60007,d00500@example.invalid,Yes,No,mid_level
+D00501,Ximena Vasquez,Ximena,Vasquez,Individual,3163 Ridgeline Ave,Harborview,MI,49022,d00501@example.invalid,Yes,Yes,sustainer
+D00502,Tremaine Holdings,,Tremaine Holdings,Organization,4846 Thornton St,Riverton,IL,60007,d00502@example.invalid,No,No,mid_level
+D00503,Lindqvist Group LLC,,Lindqvist Group LLC,Organization,581 Larkspur St,Riverton,IL,60007,d00503@example.invalid,Yes,No,occasional
+D00504,Wendell Ishikawa,Wendell,Ishikawa,Individual,1349 Ridgeline Ct,Riverton,IL,60007,d00504@example.invalid,Yes,No,one_time_recent
+D00505,Leonard Ishikawa,Leonard,Ishikawa,Individual,3290 Sycamore Ave,Millbrook,WI,53142,d00505@example.invalid,Yes,No,occasional
+D00506,Ximena Ortega,Ximena,Ortega,Individual,5629 Bellevue Ln,Riverton,IL,60007,d00506@example.invalid,Yes,No,mid_level_lapsing
+D00507,Winston Hargrove,Winston,Hargrove,Individual,6775 Maple Ave,Northbrook Park,IL,60062,d00507@example.invalid,No,No,mid_level
+D00508,Winston Sinclair,Winston,Sinclair,Individual,1568 Windermere Rd,Stonegate,IL,60169,d00508@example.invalid,No,No,loyal_small
+D00509,Winston Nakamura,Winston,Nakamura,Individual,9302 Halcyon Ave,Ashwood,IL,60148,d00509@example.invalid,No,No,one_time_lapsed
+D00510,Samuel Abernathy,Samuel,Abernathy,Individual,6776 Thornton St,Cedar Hollow,IN,46312,d00510@example.invalid,Yes,Yes,sustainer
+D00511,Genevieve Rasmussen,Genevieve,Rasmussen,Individual,582 Sycamore Ln,Riverton,IL,60007,d00511@example.invalid,No,No,occasional
+D00512,Beatriz Delacroix,Beatriz,Delacroix,Individual,6247 Windermere St,Fairhaven,IL,60302,d00512@example.invalid,Yes,No,one_time_recent
+D00513,Percival Ashford,Percival,Ashford,Individual,924 Halcyon Rd,Northbrook Park,IL,60062,d00513@example.invalid,No,No,mid_level
+D00514,Fatima Ishikawa,Fatima,Ishikawa,Individual,5963 Halcyon Ave,Cedar Hollow,IN,46312,d00514@example.invalid,Yes,No,one_time_lapsed
+D00515,Yusuf Holloway,Yusuf,Holloway,Individual,7012 Bellevue Ct,Lakemont,IL,60540,d00515@example.invalid,Yes,No,one_time_lapsed
+D00516,Thandiwe Quintanilla,Thandiwe,Quintanilla,Individual,905 Halcyon Ave,Westfield Grove,IL,60510,d00516@example.invalid,No,No,mid_level
+D00517,Ximena Abernathy,Ximena,Abernathy,Individual,8957 Sycamore St,Millbrook,WI,53142,d00517@example.invalid,Yes,No,one_time_lapsed
+D00518,Clarice Guzman,Clarice,Guzman,Individual,6734 Larkspur Ave,Ashwood,IL,60148,d00518@example.invalid,Yes,Yes,sustainer
+D00519,Winston Nightingale,Winston,Nightingale,Individual,9169 Thornton St,Harborview,MI,49022,d00519@example.invalid,Yes,No,mid_level
+D00520,Nathaniel Ivanova,Nathaniel,Ivanova,Individual,6399 Windermere Ave,Stonegate,IL,60169,d00520@example.invalid,No,No,loyal_small
+D00521,Priya Ortega,Priya,Ortega,Individual,8827 Halcyon Ct,Northbrook Park,IL,60062,d00521@example.invalid,Yes,No,loyal_small
+D00522,Solomon Santoro,Solomon,Santoro,Individual,3773 Maple Ave,Ashwood,IL,60148,d00522@example.invalid,No,No,one_time_recent
+D00523,Marcus Hargrove,Marcus,Hargrove,Individual,9635 Bellevue Rd,Cedar Hollow,IN,46312,d00523@example.invalid,Yes,No,occasional
+D00524,Adele Ellsworth,Adele,Ellsworth,Individual,1695 Bellevue Ln,Harborview,MI,49022,d00524@example.invalid,Yes,No,loyal_small
+D00525,Ibrahim Fontaine,Ibrahim,Fontaine,Individual,8459 Kestrel Rd,Cedar Hollow,IN,46312,d00525@example.invalid,Yes,No,one_time_lapsed
+D00526,Hana Fairbanks,Hana,Fairbanks,Individual,5544 Maple Ave,Millbrook,WI,53142,d00526@example.invalid,Yes,No,one_time_recent
+D00527,Hana Ustinov,Hana,Ustinov,Individual,1234 Bellevue St,Cedar Hollow,IN,46312,d00527@example.invalid,Yes,No,mid_level
+D00528,Winston Abernathy,Winston,Abernathy,Individual,8612 Bellevue Ln,Fairhaven,IL,60302,d00528@example.invalid,No,No,loyal_small
+D00529,Percival Ellsworth,Percival,Ellsworth,Individual,1137 Fairmount Ave,Northbrook Park,IL,60062,d00529@example.invalid,Yes,No,loyal_small
+D00530,Hana Fontaine,Hana,Fontaine,Individual,8178 Bellevue Ave,Stonegate,IL,60169,d00530@example.invalid,Yes,No,mid_level_lapsing
+D00531,Umberto Xiong,Umberto,Xiong,Individual,5955 Sycamore Ave,Harborview,MI,49022,d00531@example.invalid,Yes,No,one_time_lapsed
+D00532,Kwame Nakamura,Kwame,Nakamura,Individual,1633 Maple Ave,Westfield Grove,IL,60510,d00532@example.invalid,Yes,No,occasional
+D00533,Hana Sinclair,Hana,Sinclair,Individual,6819 Fairmount Ave,Stonegate,IL,60169,d00533@example.invalid,Yes,No,one_time_lapsed
+D00534,Violet Castellanos,Violet,Castellanos,Individual,2328 Halcyon Rd,Stonegate,IL,60169,d00534@example.invalid,Yes,No,one_time_lapsed
+D00535,Rashida Lindqvist,Rashida,Lindqvist,Individual,5039 Windermere St,Stonegate,IL,60169,d00535@example.invalid,No,No,one_time_recent
+D00536,Ibrahim Jendayi,Ibrahim,Jendayi,Individual,4797 Juniper Ave,Westfield Grove,IL,60510,d00536@example.invalid,Yes,No,occasional
+D00537,Leonard Fontaine,Leonard,Fontaine,Individual,1692 Bellevue Ln,Riverton,IL,60007,d00537@example.invalid,Yes,No,one_time_recent
+D00538,Beatriz Quintanilla,Beatriz,Quintanilla,Individual,2658 Maple Ave,Fairhaven,IL,60302,d00538@example.invalid,Yes,No,mid_level_lapsing
+D00539,Hana Gallagher,Hana,Gallagher,Individual,734 Bellevue St,Fairhaven,IL,60302,d00539@example.invalid,Yes,No,one_time_lapsed
+D00540,Guzman Holdings,,Guzman Holdings,Organization,1859 Sycamore Ct,Stonegate,IL,60169,d00540@example.invalid,Yes,No,one_time_lapsed
+D00541,Vera Fairbanks,Vera,Fairbanks,Individual,4814 Kestrel Ct,Riverton,IL,60007,d00541@example.invalid,Yes,No,one_time_lapsed
+D00542,Hollis Sinclair,Hollis,Sinclair,Individual,7420 Juniper Ln,Cedar Hollow,IN,46312,d00542@example.invalid,Yes,No,one_time_lapsed
+D00543,Quentin Beaumont,Quentin,Beaumont,Individual,7256 Sycamore St,Millbrook,WI,53142,d00543@example.invalid,Yes,Yes,sustainer
+D00544,Hana Ashford,Hana,Ashford,Individual,9218 Halcyon Rd,Millbrook,WI,53142,d00544@example.invalid,Yes,No,occasional
+D00545,Rashida Larkspur,Rashida,Larkspur,Individual,4836 Larkspur Ct,Westfield Grove,IL,60510,d00545@example.invalid,Yes,Yes,sustainer
+D00546,Josephine Holloway,Josephine,Holloway,Individual,7381 Maple Ct,Fairhaven,IL,60302,d00546@example.invalid,Yes,No,major_lapsed
+D00547,Esperanza Ravenscroft,Esperanza,Ravenscroft,Individual,3046 Bellevue Ln,Fairhaven,IL,60302,d00547@example.invalid,Yes,No,one_time_lapsed
+D00548,Marisol Ravenscroft,Marisol,Ravenscroft,Individual,9269 Windermere Ave,Millbrook,WI,53142,d00548@example.invalid,Yes,No,occasional
+D00549,Franklin Santoro,Franklin,Santoro,Individual,9245 Bellevue Rd,Harborview,MI,49022,d00549@example.invalid,Yes,No,occasional
+D00550,Jamison Holdings,,Jamison Holdings,Organization,6423 Sycamore Ave,Fairhaven,IL,60302,d00550@example.invalid,No,No,one_time_lapsed
+D00551,Rosalind Ivanova,Rosalind,Ivanova,Individual,8827 Halcyon Ct,Millbrook,WI,53142,d00551@example.invalid,Yes,No,major
+D00552,Nadia Ashford,Nadia,Ashford,Individual,3911 Bellevue Ln,Fairhaven,IL,60302,d00552@example.invalid,No,No,one_time_lapsed
+D00553,Ximena Rasmussen,Ximena,Rasmussen,Individual,8219 Sycamore Rd,Ashwood,IL,60148,d00553@example.invalid,No,No,loyal_small
+D00554,Desmond Jamison,Desmond,Jamison,Individual,1687 Ridgeline St,Northbrook Park,IL,60062,d00554@example.invalid,No,No,loyal_small
+D00555,Esperanza Fairbanks,Esperanza,Fairbanks,Individual,1113 Bellevue Ct,Millbrook,WI,53142,d00555@example.invalid,Yes,No,one_time_lapsed
+D00556,Yusuf Fontaine,Yusuf,Fontaine,Individual,905 Maple Ct,Riverton,IL,60007,d00556@example.invalid,Yes,No,one_time_recent
+D00557,Julius Nightingale,Julius,Nightingale,Individual,7167 Fairmount Ln,Millbrook,WI,53142,d00557@example.invalid,Yes,No,one_time_lapsed
+D00558,Thandiwe Ustinov,Thandiwe,Ustinov,Individual,3250 Windermere Ct,Lakemont,IL,60540,d00558@example.invalid,Yes,No,mid_level
+D00559,Lorna Holloway,Lorna,Holloway,Individual,2592 Ridgeline Ave,Northbrook Park,IL,60062,d00559@example.invalid,Yes,No,mid_level_lapsing
+D00560,Kwame Xiong,Kwame,Xiong,Individual,8522 Sycamore Rd,Ashwood,IL,60148,d00560@example.invalid,Yes,No,one_time_recent
+D00561,Thandiwe Pickering,Thandiwe,Pickering,Individual,4772 Thornton Ln,Cedar Hollow,IN,46312,d00561@example.invalid,Yes,No,loyal_small
+D00562,Cedric Quintanilla,Cedric,Quintanilla,Individual,3284 Maple Ln,Cedar Hollow,IN,46312,d00562@example.invalid,Yes,No,one_time_recent
+D00563,Odessa Guzman,Odessa,Guzman,Individual,1232 Halcyon Ln,Harborview,MI,49022,d00563@example.invalid,Yes,No,mid_level_lapsing
+D00564,Violet Montgomery,Violet,Montgomery,Individual,6347 Halcyon Rd,Harborview,MI,49022,d00564@example.invalid,Yes,No,one_time_lapsed
+D00565,Josephine Holloway,Josephine,Holloway,Individual,8291 Maple Ln,Harborview,MI,49022,d00565@example.invalid,Yes,No,one_time_lapsed
+D00566,Cedric Holloway,Cedric,Holloway,Individual,3132 Bellevue Ave,Riverton,IL,60007,d00566@example.invalid,Yes,No,one_time_lapsed
+D00567,Julius Sinclair,Julius,Sinclair,Individual,6428 Oakhurst St,Stonegate,IL,60169,d00567@example.invalid,Yes,No,loyal_small
+D00568,Yusuf Beaumont,Yusuf,Beaumont,Individual,1607 Oakhurst St,Ashwood,IL,60148,d00568@example.invalid,No,No,one_time_recent
+D00569,Nathaniel Larkspur,Nathaniel,Larkspur,Individual,7791 Maple Ct,Ashwood,IL,60148,d00569@example.invalid,Yes,No,occasional
+D00570,Nathaniel Eastwood,Nathaniel,Eastwood,Individual,601 Kestrel Ct,Cedar Hollow,IN,46312,d00570@example.invalid,Yes,No,loyal_small
+D00571,Ibrahim Beaumont,Ibrahim,Beaumont,Individual,3000 Sycamore Ave,Ashwood,IL,60148,d00571@example.invalid,Yes,No,loyal_small
+D00572,Hollis Lindqvist,Hollis,Lindqvist,Individual,4389 Halcyon Ln,Northbrook Park,IL,60062,d00572@example.invalid,Yes,No,occasional
+D00573,Desmond Guzman,Desmond,Guzman,Individual,5260 Sycamore Ln,Fairhaven,IL,60302,d00573@example.invalid,No,No,major
+D00574,Genevieve Kensington,Genevieve,Kensington,Individual,9304 Halcyon Rd,Ashwood,IL,60148,d00574@example.invalid,No,No,mid_level
+D00575,Zora Rasmussen,Zora,Rasmussen,Individual,7233 Maple Ln,Harborview,MI,49022,d00575@example.invalid,Yes,No,one_time_lapsed
+D00576,Oscar Yamamoto,Oscar,Yamamoto,Individual,6750 Sycamore Ct,Ashwood,IL,60148,d00576@example.invalid,Yes,No,one_time_recent
+D00577,Zora Kowalski,Zora,Kowalski,Individual,9349 Sycamore St,Lakemont,IL,60540,d00577@example.invalid,Yes,No,one_time_recent
+D00578,Gregory Fairbanks,Gregory,Fairbanks,Individual,7680 Windermere Ln,Fairhaven,IL,60302,d00578@example.invalid,No,No,loyal_small
+D00579,Adele Tremaine,Adele,Tremaine,Individual,1393 Kestrel St,Riverton,IL,60007,d00579@example.invalid,Yes,No,one_time_lapsed
+D00580,Santoro Family Foundation,,Santoro Family Foundation,Organization,1736 Fairmount Ave,Stonegate,IL,60169,d00580@example.invalid,Yes,No,loyal_small
+D00581,Oscar Pickering,Oscar,Pickering,Individual,2955 Windermere Rd,Cedar Hollow,IN,46312,d00581@example.invalid,No,No,loyal_small
+D00582,Desmond Yamamoto,Desmond,Yamamoto,Individual,5575 Kestrel St,Northbrook Park,IL,60062,d00582@example.invalid,No,No,one_time_lapsed
+D00583,Imani Quintanilla,Imani,Quintanilla,Individual,9637 Maple Ave,Northbrook Park,IL,60062,d00583@example.invalid,Yes,No,one_time_lapsed
+D00584,Cedric Whitlock,Cedric,Whitlock,Individual,192 Thornton Ct,Lakemont,IL,60540,d00584@example.invalid,Yes,No,mid_level
+D00585,Hana Hargrove,Hana,Hargrove,Individual,8109 Halcyon St,Westfield Grove,IL,60510,d00585@example.invalid,Yes,No,one_time_recent
+D00586,Ulysses Kensington,Ulysses,Kensington,Individual,7807 Sycamore St,Stonegate,IL,60169,d00586@example.invalid,Yes,No,occasional
+D00587,Vera Thibodeaux,Vera,Thibodeaux,Individual,1672 Windermere Ave,Riverton,IL,60007,d00587@example.invalid,Yes,No,one_time_lapsed
+D00588,Fatima Rasmussen,Fatima,Rasmussen,Individual,8083 Ridgeline Ave,Ashwood,IL,60148,d00588@example.invalid,Yes,No,mid_level_lapsing
+D00589,Fatima Ashford,Fatima,Ashford,Individual,870 Juniper Rd,Cedar Hollow,IN,46312,d00589@example.invalid,Yes,Yes,sustainer
+D00590,Genevieve Zeller,Genevieve,Zeller,Individual,6025 Maple Rd,Cedar Hollow,IN,46312,d00590@example.invalid,Yes,No,mid_level_lapsing
+D00591,Nathaniel Guzman,Nathaniel,Guzman,Individual,6777 Sycamore Ave,Westfield Grove,IL,60510,d00591@example.invalid,No,No,major_lapsed
+D00592,Ximena Rasmussen,Ximena,Rasmussen,Individual,7749 Halcyon Ln,Cedar Hollow,IN,46312,d00592@example.invalid,Yes,No,occasional
+D00593,Lorna Vasquez,Lorna,Vasquez,Individual,6161 Maple Ct,Ashwood,IL,60148,d00593@example.invalid,No,No,mid_level_lapsing
+D00594,Zachariah Larkspur,Zachariah,Larkspur,Individual,4453 Sycamore Ln,Fairhaven,IL,60302,d00594@example.invalid,No,No,one_time_lapsed
+D00595,Hana Thibodeaux,Hana,Thibodeaux,Individual,5161 Bellevue St,Cedar Hollow,IN,46312,d00595@example.invalid,Yes,No,one_time_lapsed
+D00596,Hollis Whitlock,Hollis,Whitlock,Individual,2427 Oakhurst St,Northbrook Park,IL,60062,d00596@example.invalid,No,Yes,sustainer
+D00597,Marisol Thibodeaux,Marisol,Thibodeaux,Individual,9498 Halcyon St,Lakemont,IL,60540,d00597@example.invalid,Yes,No,one_time_lapsed
+D00598,Umberto Jendayi,Umberto,Jendayi,Individual,6502 Sycamore St,Harborview,MI,49022,d00598@example.invalid,No,No,one_time_recent
+D00599,Priya Jendayi,Priya,Jendayi,Individual,2570 Thornton Ln,Northbrook Park,IL,60062,d00599@example.invalid,No,No,mid_level
+D00600,Julius Sinclair,Julius,Sinclair,Individual,3096 Halcyon St,Harborview,MI,49022,d00600@example.invalid,Yes,No,mid_level
+D00601,Ravenscroft Community Trust,,Ravenscroft Community Trust,Organization,6413 Sycamore Ln,Lakemont,IL,60540,d00601@example.invalid,No,No,one_time_recent
+D00602,Ulysses Quintanilla,Ulysses,Quintanilla,Individual,1291 Sycamore St,Westfield Grove,IL,60510,d00602@example.invalid,Yes,Yes,sustainer
+D00603,Esperanza Pickering,Esperanza,Pickering,Individual,6987 Kestrel Ave,Harborview,MI,49022,d00603@example.invalid,Yes,No,major
+D00604,Beatriz Whitlock,Beatriz,Whitlock,Individual,6295 Ridgeline Rd,Stonegate,IL,60169,d00604@example.invalid,Yes,No,one_time_lapsed
+D00605,Zora Thibodeaux,Zora,Thibodeaux,Individual,7437 Larkspur Ln,Westfield Grove,IL,60510,d00605@example.invalid,Yes,No,loyal_small
+D00606,Adele Sinclair,Adele,Sinclair,Individual,7088 Ridgeline Ave,Lakemont,IL,60540,d00606@example.invalid,Yes,No,one_time_lapsed
+D00607,Bernard Pemberton,Bernard,Pemberton,Individual,5513 Ridgeline Rd,Ashwood,IL,60148,d00607@example.invalid,Yes,No,mid_level_lapsing
+D00608,Rosalind Guzman,Rosalind,Guzman,Individual,2683 Oakhurst St,Lakemont,IL,60540,d00608@example.invalid,Yes,No,mid_level
+D00609,Winston Ishikawa,Winston,Ishikawa,Individual,4174 Bellevue Rd,Riverton,IL,60007,d00609@example.invalid,Yes,No,one_time_recent
+D00610,Rashida Zeller,Rashida,Zeller,Individual,559 Maple Ct,Harborview,MI,49022,d00610@example.invalid,Yes,Yes,sustainer
+D00611,Rashida Beaumont,Rashida,Beaumont,Individual,6083 Maple Ln,Stonegate,IL,60169,d00611@example.invalid,Yes,No,one_time_lapsed
+D00612,Fatima Lindqvist,Fatima,Lindqvist,Individual,9630 Windermere Rd,Lakemont,IL,60540,d00612@example.invalid,Yes,No,loyal_small
+D00613,Vera Gallagher,Vera,Gallagher,Individual,3047 Sycamore Rd,Fairhaven,IL,60302,d00613@example.invalid,Yes,No,loyal_small
+D00614,Yusuf Quintanilla,Yusuf,Quintanilla,Individual,3709 Windermere Ln,Lakemont,IL,60540,d00614@example.invalid,Yes,No,one_time_lapsed
+D00615,Yusuf Marchetti,Yusuf,Marchetti,Individual,124 Halcyon Ct,Lakemont,IL,60540,d00615@example.invalid,No,No,one_time_lapsed
+D00616,Vera Abernathy,Vera,Abernathy,Individual,7712 Maple Ave,Ashwood,IL,60148,d00616@example.invalid,Yes,No,occasional
+D00617,Marisol Ustinov,Marisol,Ustinov,Individual,3920 Ridgeline Ave,Millbrook,WI,53142,d00617@example.invalid,Yes,No,loyal_small
+D00618,Genevieve Balogun,Genevieve,Balogun,Individual,5664 Oakhurst Ave,Harborview,MI,49022,d00618@example.invalid,No,No,one_time_recent
+D00619,Elias Pickering,Elias,Pickering,Individual,2996 Sycamore St,Fairhaven,IL,60302,d00619@example.invalid,Yes,No,one_time_lapsed
+D00620,Imani Fontaine,Imani,Fontaine,Individual,4981 Maple St,Millbrook,WI,53142,d00620@example.invalid,Yes,No,mid_level
+D00621,Adele Balogun,Adele,Balogun,Individual,134 Maple St,Northbrook Park,IL,60062,d00621@example.invalid,Yes,No,one_time_lapsed
+D00622,Hollis Pemberton,Hollis,Pemberton,Individual,131 Kestrel Ct,Harborview,MI,49022,d00622@example.invalid,Yes,Yes,sustainer
+D00623,Genevieve Okonkwo,Genevieve,Okonkwo,Individual,3161 Fairmount Ct,Cedar Hollow,IN,46312,d00623@example.invalid,Yes,No,one_time_lapsed
+D00624,Yolanda Ortega,Yolanda,Ortega,Individual,9635 Sycamore St,Cedar Hollow,IN,46312,d00624@example.invalid,Yes,No,one_time_lapsed
+D00625,Leonard Ashford,Leonard,Ashford,Individual,8836 Thornton Ave,Westfield Grove,IL,60510,d00625@example.invalid,No,No,occasional
+D00626,Marisol Rasmussen,Marisol,Rasmussen,Individual,247 Fairmount Rd,Millbrook,WI,53142,d00626@example.invalid,No,No,one_time_lapsed
+D00627,Katarina Nightingale,Katarina,Nightingale,Individual,8036 Maple Ct,Millbrook,WI,53142,d00627@example.invalid,Yes,No,one_time_recent
+D00628,Elias Gallagher,Elias,Gallagher,Individual,8358 Ridgeline St,Lakemont,IL,60540,d00628@example.invalid,Yes,No,occasional
+D00629,Genevieve Zeller,Genevieve,Zeller,Individual,5452 Sycamore St,Riverton,IL,60007,d00629@example.invalid,Yes,No,loyal_small
+D00630,Julius Whitlock,Julius,Whitlock,Individual,3975 Maple Ave,Millbrook,WI,53142,d00630@example.invalid,Yes,No,mid_level
+D00631,Zachariah Ishikawa,Zachariah,Ishikawa,Individual,5401 Kestrel Ct,Fairhaven,IL,60302,d00631@example.invalid,Yes,No,one_time_lapsed
+D00632,Percival Ravenscroft,Percival,Ravenscroft,Individual,7302 Maple Rd,Ashwood,IL,60148,d00632@example.invalid,Yes,No,one_time_lapsed
+D00633,Oscar Ivanova,Oscar,Ivanova,Individual,5220 Maple Ln,Lakemont,IL,60540,d00633@example.invalid,No,No,one_time_recent
+D00634,Fatima Eastwood,Fatima,Eastwood,Individual,3980 Thornton Ave,Stonegate,IL,60169,d00634@example.invalid,Yes,No,one_time_recent
+D00635,Kwame Lindqvist,Kwame,Lindqvist,Individual,5101 Sycamore Rd,Westfield Grove,IL,60510,d00635@example.invalid,Yes,No,loyal_small
+D00636,Katarina Dubois,Katarina,Dubois,Individual,4359 Ridgeline Ct,Lakemont,IL,60540,d00636@example.invalid,Yes,No,occasional
+D00637,Cedric Gallagher,Cedric,Gallagher,Individual,8390 Windermere Ave,Stonegate,IL,60169,d00637@example.invalid,Yes,No,loyal_small
+D00638,Leonard Kensington,Leonard,Kensington,Individual,575 Halcyon St,Westfield Grove,IL,60510,d00638@example.invalid,Yes,No,mid_level_lapsing
+D00639,Kwame Jamison,Kwame,Jamison,Individual,8132 Kestrel Ct,Cedar Hollow,IN,46312,d00639@example.invalid,Yes,No,occasional
+D00640,Clarice Fairbanks,Clarice,Fairbanks,Individual,335 Kestrel Ct,Stonegate,IL,60169,d00640@example.invalid,No,No,one_time_lapsed
+D00641,Hollis Guzman,Hollis,Guzman,Individual,3085 Halcyon Ave,Fairhaven,IL,60302,d00641@example.invalid,Yes,No,one_time_lapsed
+D00642,Imani Fairbanks,Imani,Fairbanks,Individual,5614 Larkspur St,Ashwood,IL,60148,d00642@example.invalid,Yes,No,major_lapsed
+D00643,Yolanda Dubois,Yolanda,Dubois,Individual,5316 Bellevue Ave,Riverton,IL,60007,d00643@example.invalid,Yes,No,occasional
+D00644,Ibrahim Thibodeaux,Ibrahim,Thibodeaux,Individual,7653 Bellevue Ln,Lakemont,IL,60540,d00644@example.invalid,Yes,No,one_time_lapsed
+D00645,Katarina Pemberton,Katarina,Pemberton,Individual,5887 Bellevue Ct,Lakemont,IL,60540,d00645@example.invalid,Yes,No,occasional
+D00646,Leonard Fontaine,Leonard,Fontaine,Individual,3146 Kestrel Rd,Westfield Grove,IL,60510,d00646@example.invalid,No,No,one_time_recent
+D00647,Lorna Dubois,Lorna,Dubois,Individual,2695 Windermere Ct,Riverton,IL,60007,d00647@example.invalid,Yes,No,mid_level_lapsing
+D00648,Rashida Montgomery,Rashida,Montgomery,Individual,9433 Sycamore Ave,Riverton,IL,60007,d00648@example.invalid,Yes,No,loyal_small
+D00649,Alma Montgomery,Alma,Montgomery,Individual,1946 Kestrel Ave,Riverton,IL,60007,d00649@example.invalid,Yes,No,one_time_lapsed
+D00650,Oscar Fairbanks,Oscar,Fairbanks,Individual,670 Halcyon Rd,Westfield Grove,IL,60510,d00650@example.invalid,Yes,No,mid_level
+D00651,Zachariah Castellanos,Zachariah,Castellanos,Individual,9841 Kestrel Ave,Riverton,IL,60007,d00651@example.invalid,Yes,No,one_time_lapsed
+D00652,Beatriz Delacroix,Beatriz,Delacroix,Individual,8208 Bellevue Ave,Fairhaven,IL,60302,d00652@example.invalid,Yes,No,occasional
+D00653,Quintanilla Holdings,,Quintanilla Holdings,Organization,6776 Oakhurst Ln,Ashwood,IL,60148,d00653@example.invalid,Yes,No,one_time_lapsed
+D00654,Josephine Okonkwo,Josephine,Okonkwo,Individual,4902 Sycamore Ave,Ashwood,IL,60148,d00654@example.invalid,Yes,No,one_time_recent
+D00655,Violet Balogun,Violet,Balogun,Individual,4549 Ridgeline Ln,Westfield Grove,IL,60510,d00655@example.invalid,No,Yes,sustainer
+D00656,Castellanos Enterprises,,Castellanos Enterprises,Organization,9393 Sycamore St,Ashwood,IL,60148,d00656@example.invalid,Yes,No,major
+D00657,Alma Whitlock,Alma,Whitlock,Individual,124 Bellevue Ave,Cedar Hollow,IN,46312,d00657@example.invalid,Yes,No,mid_level_lapsing
+D00658,Fairbanks Associates,,Fairbanks Associates,Organization,2594 Bellevue Ave,Westfield Grove,IL,60510,d00658@example.invalid,Yes,Yes,sustainer
+D00659,Oscar Gallagher,Oscar,Gallagher,Individual,9872 Ridgeline St,Stonegate,IL,60169,d00659@example.invalid,Yes,No,one_time_lapsed
+D00660,Wendell Ortega,Wendell,Ortega,Individual,6843 Ridgeline Ave,Lakemont,IL,60540,d00660@example.invalid,Yes,No,one_time_lapsed
+D00661,Adele Eastwood,Adele,Eastwood,Individual,5463 Kestrel Ct,Northbrook Park,IL,60062,d00661@example.invalid,Yes,No,one_time_lapsed
+D00662,Priya Hargrove,Priya,Hargrove,Individual,7608 Oakhurst St,Northbrook Park,IL,60062,d00662@example.invalid,Yes,No,one_time_lapsed
+D00663,Umberto Xiong,Umberto,Xiong,Individual,8255 Halcyon Ln,Riverton,IL,60007,d00663@example.invalid,No,No,mid_level_lapsing
+D00664,Adele Ivanova,Adele,Ivanova,Individual,8466 Ridgeline Ct,Stonegate,IL,60169,d00664@example.invalid,Yes,No,loyal_small
+D00665,Zeller Partners,,Zeller Partners,Organization,1540 Oakhurst St,Ashwood,IL,60148,d00665@example.invalid,Yes,Yes,sustainer
+D00666,Priya Guzman,Priya,Guzman,Individual,1720 Larkspur Ln,Stonegate,IL,60169,d00666@example.invalid,Yes,No,mid_level_lapsing
+D00667,Marcus Fontaine,Marcus,Fontaine,Individual,3814 Maple Ln,Cedar Hollow,IN,46312,d00667@example.invalid,Yes,No,occasional
+D00668,Hana Zeller,Hana,Zeller,Individual,723 Juniper Ct,Westfield Grove,IL,60510,d00668@example.invalid,Yes,No,one_time_recent
+D00669,Priya Kensington,Priya,Kensington,Individual,2427 Oakhurst Rd,Cedar Hollow,IN,46312,d00669@example.invalid,Yes,No,one_time_recent
+D00670,Percival Hargrove,Percival,Hargrove,Individual,2664 Ridgeline Ave,Ashwood,IL,60148,d00670@example.invalid,Yes,No,one_time_recent
+D00671,Winston Beaumont,Winston,Beaumont,Individual,1322 Maple Rd,Westfield Grove,IL,60510,d00671@example.invalid,No,No,one_time_lapsed
+D00672,Priya Okonkwo,Priya,Okonkwo,Individual,5506 Bellevue Rd,Westfield Grove,IL,60510,d00672@example.invalid,No,No,loyal_small
+D00673,Rosalind Beaumont,Rosalind,Beaumont,Individual,7776 Sycamore St,Stonegate,IL,60169,d00673@example.invalid,Yes,No,mid_level
+D00674,Clarice Pickering,Clarice,Pickering,Individual,3489 Sycamore Ln,Millbrook,WI,53142,d00674@example.invalid,Yes,No,one_time_recent
+D00675,Hollis Beaumont,Hollis,Beaumont,Individual,7885 Larkspur St,Harborview,MI,49022,d00675@example.invalid,Yes,No,loyal_small
+D00676,Hollis Quintanilla,Hollis,Quintanilla,Individual,3064 Fairmount Ave,Northbrook Park,IL,60062,d00676@example.invalid,Yes,No,one_time_lapsed
+D00677,Ximena Pickering,Ximena,Pickering,Individual,7078 Larkspur St,Stonegate,IL,60169,d00677@example.invalid,Yes,No,one_time_lapsed
+D00678,Julius Okonkwo,Julius,Okonkwo,Individual,6240 Sycamore St,Riverton,IL,60007,d00678@example.invalid,No,No,mid_level
+D00679,Wendell Nightingale,Wendell,Nightingale,Individual,9111 Kestrel St,Westfield Grove,IL,60510,d00679@example.invalid,No,No,one_time_recent
+D00680,Yusuf Okonkwo,Yusuf,Okonkwo,Individual,882 Ridgeline Ct,Cedar Hollow,IN,46312,d00680@example.invalid,No,No,one_time_lapsed
+D00681,Nadia Larkspur,Nadia,Larkspur,Individual,4438 Larkspur Ct,Stonegate,IL,60169,d00681@example.invalid,Yes,No,occasional
+D00682,Ximena Thibodeaux,Ximena,Thibodeaux,Individual,633 Ridgeline Rd,Lakemont,IL,60540,d00682@example.invalid,Yes,No,one_time_lapsed
+D00683,Percival Vasquez,Percival,Vasquez,Individual,1072 Oakhurst Ct,Cedar Hollow,IN,46312,d00683@example.invalid,Yes,No,one_time_lapsed
+D00684,Tabitha Nakamura,Tabitha,Nakamura,Individual,3272 Bellevue Ave,Westfield Grove,IL,60510,d00684@example.invalid,No,No,occasional
+D00685,Fatima Kowalski,Fatima,Kowalski,Individual,1042 Fairmount Rd,Westfield Grove,IL,60510,d00685@example.invalid,No,Yes,sustainer
+D00686,Dolores Marchetti,Dolores,Marchetti,Individual,1834 Oakhurst Rd,Northbrook Park,IL,60062,d00686@example.invalid,Yes,No,one_time_recent
+D00687,Hollis Calloway,Hollis,Calloway,Individual,9787 Fairmount Ave,Stonegate,IL,60169,d00687@example.invalid,Yes,No,one_time_lapsed
+D00688,Odessa Sinclair,Odessa,Sinclair,Individual,8942 Oakhurst Ct,Cedar Hollow,IN,46312,d00688@example.invalid,No,No,one_time_lapsed
+D00689,Priya Kowalski,Priya,Kowalski,Individual,9759 Windermere Ln,Westfield Grove,IL,60510,d00689@example.invalid,Yes,No,one_time_lapsed
+D00690,Hollis Vasquez,Hollis,Vasquez,Individual,5986 Halcyon Ct,Harborview,MI,49022,d00690@example.invalid,Yes,No,major
+D00691,Percival Abernathy,Percival,Abernathy,Individual,2877 Sycamore Ave,Fairhaven,IL,60302,d00691@example.invalid,Yes,Yes,sustainer
+D00692,Hargrove Charitable Fund,,Hargrove Charitable Fund,Organization,8060 Thornton St,Stonegate,IL,60169,d00692@example.invalid,No,No,one_time_recent
+D00693,Hollis Whitlock,Hollis,Whitlock,Individual,341 Larkspur Rd,Riverton,IL,60007,d00693@example.invalid,No,No,one_time_recent
+D00694,Marcus Ashford,Marcus,Ashford,Individual,303 Thornton Ct,Fairhaven,IL,60302,d00694@example.invalid,Yes,No,loyal_small
+D00695,Lorna Castellanos,Lorna,Castellanos,Individual,4802 Windermere Ave,Northbrook Park,IL,60062,d00695@example.invalid,No,No,one_time_lapsed
+D00696,Quentin Calloway,Quentin,Calloway,Individual,276 Sycamore Rd,Westfield Grove,IL,60510,d00696@example.invalid,Yes,No,occasional
+D00697,Ulysses Ellsworth,Ulysses,Ellsworth,Individual,2957 Oakhurst Ln,Ashwood,IL,60148,d00697@example.invalid,No,No,mid_level
+D00698,Ximena Ravenscroft,Ximena,Ravenscroft,Individual,1527 Windermere Rd,Ashwood,IL,60148,d00698@example.invalid,No,No,mid_level_lapsing
+D00699,Rosalind Beaumont,Rosalind,Beaumont,Individual,8442 Bellevue Ave,Westfield Grove,IL,60510,d00699@example.invalid,No,No,one_time_lapsed
+D00700,Ibrahim Lindqvist,Ibrahim,Lindqvist,Individual,6991 Juniper Ln,Northbrook Park,IL,60062,d00700@example.invalid,No,No,mid_level_lapsing
+D00701,Violet Calloway,Violet,Calloway,Individual,6770 Juniper Ave,Riverton,IL,60007,d00701@example.invalid,Yes,No,occasional
+D00702,Kwame Fontaine,Kwame,Fontaine,Individual,9305 Sycamore Ln,Fairhaven,IL,60302,d00702@example.invalid,Yes,No,major_lapsed
+D00703,Clarice Balogun,Clarice,Balogun,Individual,3043 Oakhurst Ct,Millbrook,WI,53142,d00703@example.invalid,Yes,No,occasional
+D00704,Alma Yamamoto,Alma,Yamamoto,Individual,4541 Thornton Ave,Millbrook,WI,53142,d00704@example.invalid,Yes,No,one_time_recent
+D00705,Violet Ravenscroft,Violet,Ravenscroft,Individual,8472 Oakhurst Rd,Northbrook Park,IL,60062,d00705@example.invalid,Yes,No,one_time_lapsed
+D00706,Genevieve Ortega,Genevieve,Ortega,Individual,615 Windermere St,Harborview,MI,49022,d00706@example.invalid,Yes,No,mid_level
+D00707,Rashida Ravenscroft,Rashida,Ravenscroft,Individual,4986 Sycamore Rd,Northbrook Park,IL,60062,d00707@example.invalid,No,Yes,sustainer
+D00708,Genevieve Ivanova,Genevieve,Ivanova,Individual,2047 Kestrel Ct,Northbrook Park,IL,60062,d00708@example.invalid,Yes,No,one_time_lapsed
+D00709,Marisol Nightingale,Marisol,Nightingale,Individual,6780 Ridgeline Ct,Harborview,MI,49022,d00709@example.invalid,Yes,No,one_time_recent
+D00710,Yusuf Lindqvist,Yusuf,Lindqvist,Individual,6829 Larkspur Ct,Northbrook Park,IL,60062,d00710@example.invalid,Yes,No,one_time_lapsed
+D00711,Marisol Ravenscroft,Marisol,Ravenscroft,Individual,9733 Halcyon Ct,Northbrook Park,IL,60062,d00711@example.invalid,Yes,No,major_lapsed
+D00712,Samuel Thibodeaux,Samuel,Thibodeaux,Individual,7741 Juniper Ave,Riverton,IL,60007,d00712@example.invalid,Yes,No,one_time_lapsed
+D00713,Katarina Fontaine,Katarina,Fontaine,Individual,2595 Thornton Ct,Cedar Hollow,IN,46312,d00713@example.invalid,No,No,one_time_lapsed
+D00714,Samuel Abernathy,Samuel,Abernathy,Individual,2579 Maple Ct,Cedar Hollow,IN,46312,d00714@example.invalid,Yes,No,loyal_small
+D00715,Katarina Vasquez,Katarina,Vasquez,Individual,2605 Thornton Rd,Stonegate,IL,60169,d00715@example.invalid,Yes,No,one_time_lapsed
+D00716,Zora Guzman,Zora,Guzman,Individual,949 Fairmount Ln,Riverton,IL,60007,d00716@example.invalid,Yes,No,occasional
+D00717,Nadia Dubois,Nadia,Dubois,Individual,3210 Ridgeline Ave,Riverton,IL,60007,d00717@example.invalid,Yes,No,one_time_lapsed
+D00718,Ibrahim Okonkwo,Ibrahim,Okonkwo,Individual,1176 Maple Ln,Cedar Hollow,IN,46312,d00718@example.invalid,Yes,No,major
+D00719,Hana Zeller,Hana,Zeller,Individual,8159 Fairmount St,Riverton,IL,60007,d00719@example.invalid,Yes,No,one_time_recent
+D00720,Pemberton Charitable Fund,,Pemberton Charitable Fund,Organization,1434 Windermere St,Northbrook Park,IL,60062,d00720@example.invalid,Yes,No,one_time_lapsed
+D00721,Tabitha Balogun,Tabitha,Balogun,Individual,8851 Windermere St,Stonegate,IL,60169,d00721@example.invalid,Yes,No,loyal_small
+D00722,Tabitha Nightingale,Tabitha,Nightingale,Individual,8961 Halcyon Rd,Fairhaven,IL,60302,d00722@example.invalid,Yes,No,loyal_small
+D00723,Tabitha Delacroix,Tabitha,Delacroix,Individual,2354 Thornton Ave,Harborview,MI,49022,d00723@example.invalid,Yes,No,one_time_lapsed
+D00724,Franklin Yamamoto,Franklin,Yamamoto,Individual,2267 Juniper Ave,Millbrook,WI,53142,d00724@example.invalid,Yes,No,one_time_lapsed
+D00725,Julius Calloway,Julius,Calloway,Individual,3640 Juniper Ct,Riverton,IL,60007,d00725@example.invalid,Yes,No,one_time_lapsed
+D00726,Percival Fairbanks,Percival,Fairbanks,Individual,4457 Maple Ct,Millbrook,WI,53142,d00726@example.invalid,Yes,No,one_time_lapsed
+D00727,Marisol Quintanilla,Marisol,Quintanilla,Individual,2689 Halcyon Ave,Cedar Hollow,IN,46312,d00727@example.invalid,No,No,one_time_lapsed
+D00728,Nightingale Associates,,Nightingale Associates,Organization,2279 Fairmount Rd,Riverton,IL,60007,d00728@example.invalid,Yes,No,major
+D00729,Alma Pemberton,Alma,Pemberton,Individual,1780 Juniper Ave,Millbrook,WI,53142,d00729@example.invalid,Yes,No,one_time_recent
+D00730,Ximena Gallagher,Ximena,Gallagher,Individual,545 Oakhurst Rd,Cedar Hollow,IN,46312,d00730@example.invalid,Yes,No,one_time_recent
+D00731,Katarina Delacroix,Katarina,Delacroix,Individual,2212 Sycamore Rd,Cedar Hollow,IN,46312,d00731@example.invalid,Yes,No,one_time_lapsed
+D00732,Nadia Guzman,Nadia,Guzman,Individual,7760 Larkspur St,Cedar Hollow,IN,46312,d00732@example.invalid,Yes,No,one_time_lapsed
+D00733,Thandiwe Zeller,Thandiwe,Zeller,Individual,3619 Juniper Rd,Westfield Grove,IL,60510,d00733@example.invalid,Yes,No,one_time_recent
+D00734,Alma Xiong,Alma,Xiong,Individual,905 Sycamore Ave,Stonegate,IL,60169,d00734@example.invalid,No,No,occasional
+D00735,Lorna Jamison,Lorna,Jamison,Individual,5378 Bellevue Ave,Northbrook Park,IL,60062,d00735@example.invalid,No,No,one_time_recent
+D00736,Oscar Ivanova,Oscar,Ivanova,Individual,2405 Maple Ave,Cedar Hollow,IN,46312,d00736@example.invalid,Yes,No,loyal_small
+D00737,Elias Marchetti,Elias,Marchetti,Individual,3723 Oakhurst St,Harborview,MI,49022,d00737@example.invalid,Yes,No,occasional
+D00738,Adele Gallagher,Adele,Gallagher,Individual,6627 Juniper Rd,Riverton,IL,60007,d00738@example.invalid,Yes,No,one_time_lapsed
+D00739,Thandiwe Ishikawa,Thandiwe,Ishikawa,Individual,1489 Halcyon St,Ashwood,IL,60148,d00739@example.invalid,Yes,No,one_time_lapsed
+D00740,Ximena Kensington,Ximena,Kensington,Individual,7140 Sycamore St,Riverton,IL,60007,d00740@example.invalid,No,No,one_time_recent
+D00741,Ulysses Montgomery,Ulysses,Montgomery,Individual,9704 Bellevue St,Stonegate,IL,60169,d00741@example.invalid,Yes,No,one_time_lapsed
+D00742,Cedric Larkspur,Cedric,Larkspur,Individual,5260 Kestrel St,Westfield Grove,IL,60510,d00742@example.invalid,Yes,No,mid_level_lapsing
+D00743,Vera Zeller,Vera,Zeller,Individual,8357 Halcyon Ln,Stonegate,IL,60169,d00743@example.invalid,Yes,No,mid_level
+D00744,Rosalind Zeller,Rosalind,Zeller,Individual,5417 Windermere Ln,Riverton,IL,60007,d00744@example.invalid,No,No,major
+D00745,Lorna Quintanilla,Lorna,Quintanilla,Individual,7160 Ridgeline St,Stonegate,IL,60169,d00745@example.invalid,Yes,No,one_time_recent
+D00746,Yusuf Whitlock,Yusuf,Whitlock,Individual,5426 Oakhurst Ave,Ashwood,IL,60148,d00746@example.invalid,Yes,No,one_time_lapsed
+D00747,Hollis Ashford,Hollis,Ashford,Individual,7076 Maple Ct,Harborview,MI,49022,d00747@example.invalid,No,No,mid_level
+D00748,Rosalind Holloway,Rosalind,Holloway,Individual,6040 Juniper Ct,Lakemont,IL,60540,d00748@example.invalid,Yes,No,one_time_recent
+D00749,Alma Kensington,Alma,Kensington,Individual,8263 Thornton Ave,Cedar Hollow,IN,46312,d00749@example.invalid,Yes,No,major_lapsed
+D00750,Esperanza Santoro,Esperanza,Santoro,Individual,7256 Fairmount Rd,Harborview,MI,49022,d00750@example.invalid,No,Yes,sustainer
+D00751,Imani Gallagher,Imani,Gallagher,Individual,4931 Sycamore Ln,Northbrook Park,IL,60062,d00751@example.invalid,Yes,Yes,sustainer
+D00752,Thandiwe Xiong,Thandiwe,Xiong,Individual,6499 Sycamore Ln,Harborview,MI,49022,d00752@example.invalid,Yes,No,loyal_small
+D00753,Oscar Rasmussen,Oscar,Rasmussen,Individual,7254 Thornton Rd,Harborview,MI,49022,d00753@example.invalid,Yes,No,occasional
+D00754,Zachariah Ustinov,Zachariah,Ustinov,Individual,636 Kestrel Ave,Stonegate,IL,60169,d00754@example.invalid,Yes,No,loyal_small
+D00755,Zachariah Beaumont,Zachariah,Beaumont,Individual,4985 Maple St,Millbrook,WI,53142,d00755@example.invalid,Yes,Yes,sustainer
+D00756,Imani Santoro,Imani,Santoro,Individual,8079 Ridgeline Ct,Fairhaven,IL,60302,d00756@example.invalid,No,Yes,sustainer
+D00757,Odessa Pemberton,Odessa,Pemberton,Individual,569 Sycamore Ln,Lakemont,IL,60540,d00757@example.invalid,No,No,occasional
+D00758,Cedric Ishikawa,Cedric,Ishikawa,Individual,2289 Thornton Ave,Northbrook Park,IL,60062,d00758@example.invalid,No,No,one_time_lapsed
+D00759,Beatriz Guzman,Beatriz,Guzman,Individual,7511 Larkspur St,Stonegate,IL,60169,d00759@example.invalid,Yes,No,occasional
+D00760,Yusuf Nakamura,Yusuf,Nakamura,Individual,9399 Larkspur Rd,Fairhaven,IL,60302,d00760@example.invalid,Yes,No,one_time_lapsed
+D00761,Fatima Thibodeaux,Fatima,Thibodeaux,Individual,836 Maple Ave,Westfield Grove,IL,60510,d00761@example.invalid,Yes,No,mid_level
+D00762,Gregory Abernathy,Gregory,Abernathy,Individual,9086 Oakhurst Ct,Stonegate,IL,60169,d00762@example.invalid,Yes,No,occasional
+D00763,Marcus Abernathy,Marcus,Abernathy,Individual,644 Maple Ave,Millbrook,WI,53142,d00763@example.invalid,Yes,No,one_time_lapsed
+D00764,Samuel Guzman,Samuel,Guzman,Individual,4839 Sycamore St,Fairhaven,IL,60302,d00764@example.invalid,Yes,No,mid_level_lapsing
+D00765,Zachariah Thibodeaux,Zachariah,Thibodeaux,Individual,7353 Juniper St,Westfield Grove,IL,60510,d00765@example.invalid,No,No,one_time_lapsed
+D00766,Odessa Ravenscroft,Odessa,Ravenscroft,Individual,4073 Ridgeline Ct,Stonegate,IL,60169,d00766@example.invalid,No,No,one_time_lapsed
+D00767,Vera Kensington,Vera,Kensington,Individual,4482 Fairmount Ln,Fairhaven,IL,60302,d00767@example.invalid,Yes,No,major_lapsed
+D00768,Zachariah Rasmussen,Zachariah,Rasmussen,Individual,7215 Halcyon Rd,Millbrook,WI,53142,d00768@example.invalid,No,No,one_time_lapsed
+D00769,Winston Pemberton,Winston,Pemberton,Individual,4845 Bellevue Ln,Northbrook Park,IL,60062,d00769@example.invalid,Yes,No,occasional
+D00770,Guzman Associates,,Guzman Associates,Organization,2510 Ridgeline Ct,Harborview,MI,49022,d00770@example.invalid,No,No,loyal_small
+D00771,Lorna Ustinov,Lorna,Ustinov,Individual,2461 Halcyon Ct,Ashwood,IL,60148,d00771@example.invalid,Yes,Yes,sustainer
+D00772,Gregory Yamamoto,Gregory,Yamamoto,Individual,2882 Kestrel Ct,Fairhaven,IL,60302,d00772@example.invalid,Yes,No,one_time_lapsed
+D00773,Esperanza Ravenscroft,Esperanza,Ravenscroft,Individual,7997 Thornton Ave,Millbrook,WI,53142,d00773@example.invalid,Yes,No,one_time_lapsed
+D00774,Marisol Nakamura,Marisol,Nakamura,Individual,1310 Ridgeline Ct,Riverton,IL,60007,d00774@example.invalid,No,No,one_time_lapsed
+D00775,Cedric Jendayi,Cedric,Jendayi,Individual,9304 Juniper Ln,Harborview,MI,49022,d00775@example.invalid,Yes,No,loyal_small
+D00776,Tabitha Fairbanks,Tabitha,Fairbanks,Individual,2000 Bellevue Ave,Stonegate,IL,60169,d00776@example.invalid,Yes,Yes,sustainer
+D00777,Fatima Castellanos,Fatima,Castellanos,Individual,5042 Larkspur St,Stonegate,IL,60169,d00777@example.invalid,Yes,No,one_time_lapsed
+D00778,Vera Delacroix,Vera,Delacroix,Individual,9878 Thornton Ln,Millbrook,WI,53142,d00778@example.invalid,Yes,No,one_time_lapsed
+D00779,Ibrahim Ortega,Ibrahim,Ortega,Individual,4736 Fairmount St,Cedar Hollow,IN,46312,d00779@example.invalid,Yes,No,one_time_recent
+D00780,Marisol Okonkwo,Marisol,Okonkwo,Individual,601 Kestrel St,Riverton,IL,60007,d00780@example.invalid,No,No,occasional
+D00781,Fatima Santoro,Fatima,Santoro,Individual,1922 Bellevue St,Ashwood,IL,60148,d00781@example.invalid,Yes,No,occasional
+D00782,Marcus Gallagher,Marcus,Gallagher,Individual,2094 Kestrel Ave,Fairhaven,IL,60302,d00782@example.invalid,Yes,No,one_time_lapsed
+D00783,Marisol Larkspur,Marisol,Larkspur,Individual,4968 Maple St,Westfield Grove,IL,60510,d00783@example.invalid,No,No,one_time_lapsed
+D00784,Priya Whitlock,Priya,Whitlock,Individual,5251 Bellevue Rd,Riverton,IL,60007,d00784@example.invalid,Yes,No,one_time_lapsed
+D00785,Franklin Jamison,Franklin,Jamison,Individual,7708 Windermere Ave,Riverton,IL,60007,d00785@example.invalid,Yes,No,loyal_small
+D00786,Oscar Balogun,Oscar,Balogun,Individual,3737 Kestrel Ln,Millbrook,WI,53142,d00786@example.invalid,Yes,No,loyal_small
+D00787,Cedric Fairbanks,Cedric,Fairbanks,Individual,5315 Sycamore Ln,Millbrook,WI,53142,d00787@example.invalid,Yes,Yes,sustainer
+D00788,Josephine Nightingale,Josephine,Nightingale,Individual,4869 Kestrel Ave,Cedar Hollow,IN,46312,d00788@example.invalid,No,Yes,sustainer
+D00789,Hana Okonkwo,Hana,Okonkwo,Individual,2670 Windermere St,Westfield Grove,IL,60510,d00789@example.invalid,No,Yes,sustainer
+D00790,Nadia Ishikawa,Nadia,Ishikawa,Individual,1457 Juniper Ln,Lakemont,IL,60540,d00790@example.invalid,Yes,No,one_time_recent
+D00791,Yolanda Whitlock,Yolanda,Whitlock,Individual,1810 Oakhurst Ln,Lakemont,IL,60540,d00791@example.invalid,Yes,Yes,sustainer
+D00792,Ibrahim Ellsworth,Ibrahim,Ellsworth,Individual,4324 Oakhurst Ln,Harborview,MI,49022,d00792@example.invalid,Yes,No,one_time_recent
+D00793,Rashida Balogun,Rashida,Balogun,Individual,5885 Sycamore Ln,Millbrook,WI,53142,d00793@example.invalid,Yes,No,one_time_lapsed
+D00794,Wendell Okonkwo,Wendell,Okonkwo,Individual,8111 Kestrel Ln,Lakemont,IL,60540,d00794@example.invalid,No,No,major_lapsed
+D00795,Sinclair Family Foundation,,Sinclair Family Foundation,Organization,2170 Fairmount Ln,Millbrook,WI,53142,d00795@example.invalid,Yes,No,mid_level
+D00796,Rashida Ishikawa,Rashida,Ishikawa,Individual,7085 Bellevue St,Harborview,MI,49022,d00796@example.invalid,Yes,No,one_time_lapsed
+D00797,Yusuf Quintanilla,Yusuf,Quintanilla,Individual,3434 Bellevue Ave,Harborview,MI,49022,d00797@example.invalid,No,No,occasional
+D00798,Beatriz Jamison,Beatriz,Jamison,Individual,6969 Ridgeline Ct,Cedar Hollow,IN,46312,d00798@example.invalid,No,No,mid_level
+D00799,Dolores Nakamura,Dolores,Nakamura,Individual,8448 Larkspur St,Harborview,MI,49022,d00799@example.invalid,Yes,No,loyal_small
+D00800,Cedric Jendayi,Cedric,Jendayi,Individual,1782 Juniper Ct,Stonegate,IL,60169,d00800@example.invalid,Yes,No,one_time_lapsed
+D00801,Yusuf Calloway,Yusuf,Calloway,Individual,9588 Halcyon Ct,Cedar Hollow,IN,46312,d00801@example.invalid,Yes,No,occasional
+D00802,Imani Xiong,Imani,Xiong,Individual,6075 Bellevue Ave,Lakemont,IL,60540,d00802@example.invalid,Yes,No,one_time_recent
+D00803,Rosalind Beaumont,Rosalind,Beaumont,Individual,9079 Fairmount Ct,Millbrook,WI,53142,d00803@example.invalid,No,No,loyal_small
+D00804,Alma Ortega,Alma,Ortega,Individual,3766 Windermere Ave,Stonegate,IL,60169,d00804@example.invalid,Yes,No,one_time_lapsed
+D00805,Percival Gallagher,Percival,Gallagher,Individual,3350 Maple Ct,Millbrook,WI,53142,d00805@example.invalid,Yes,No,one_time_lapsed
+D00806,Solomon Delacroix,Solomon,Delacroix,Individual,8020 Halcyon Ln,Cedar Hollow,IN,46312,d00806@example.invalid,Yes,No,one_time_lapsed
+D00807,Umberto Nightingale,Umberto,Nightingale,Individual,5832 Juniper Ln,Millbrook,WI,53142,d00807@example.invalid,Yes,No,occasional
+D00808,Tabitha Lindqvist,Tabitha,Lindqvist,Individual,1545 Larkspur St,Northbrook Park,IL,60062,d00808@example.invalid,Yes,Yes,sustainer
+D00809,Gregory Santoro,Gregory,Santoro,Individual,6701 Fairmount Ct,Westfield Grove,IL,60510,d00809@example.invalid,No,No,mid_level
+D00810,Violet Fontaine,Violet,Fontaine,Individual,4852 Maple St,Northbrook Park,IL,60062,d00810@example.invalid,Yes,No,occasional
+D00811,Nadia Jendayi,Nadia,Jendayi,Individual,1976 Juniper Ave,Stonegate,IL,60169,d00811@example.invalid,Yes,No,occasional
+D00812,Thibodeaux Family Foundation,,Thibodeaux Family Foundation,Organization,8729 Thornton Ave,Northbrook Park,IL,60062,d00812@example.invalid,Yes,No,one_time_lapsed
+D00813,Quentin Okonkwo,Quentin,Okonkwo,Individual,6934 Juniper St,Stonegate,IL,60169,d00813@example.invalid,Yes,Yes,sustainer
+D00814,Thandiwe Ishikawa,Thandiwe,Ishikawa,Individual,3913 Fairmount Ln,Millbrook,WI,53142,d00814@example.invalid,No,No,occasional
+D00815,Odessa Kowalski,Odessa,Kowalski,Individual,6678 Sycamore Ct,Stonegate,IL,60169,d00815@example.invalid,Yes,No,one_time_recent
+D00816,Fatima Zeller,Fatima,Zeller,Individual,2869 Sycamore Ct,Cedar Hollow,IN,46312,d00816@example.invalid,Yes,No,one_time_lapsed
+D00817,Ulysses Montgomery,Ulysses,Montgomery,Individual,6328 Ridgeline St,Stonegate,IL,60169,d00817@example.invalid,Yes,No,occasional
+D00818,Cedric Delacroix,Cedric,Delacroix,Individual,814 Maple Ct,Cedar Hollow,IN,46312,d00818@example.invalid,Yes,No,major
+D00819,Beatriz Zeller,Beatriz,Zeller,Individual,5746 Sycamore Ave,Westfield Grove,IL,60510,d00819@example.invalid,Yes,No,one_time_lapsed
+D00820,Beatriz Ishikawa,Beatriz,Ishikawa,Individual,2930 Juniper Ln,Ashwood,IL,60148,d00820@example.invalid,No,No,major
+D00821,Yusuf Ivanova,Yusuf,Ivanova,Individual,3512 Kestrel Rd,Stonegate,IL,60169,d00821@example.invalid,No,No,occasional
+D00822,Wendell Pickering,Wendell,Pickering,Individual,7128 Thornton Ave,Harborview,MI,49022,d00822@example.invalid,Yes,No,one_time_lapsed
+D00823,Ximena Hargrove,Ximena,Hargrove,Individual,174 Windermere Ct,Stonegate,IL,60169,d00823@example.invalid,Yes,No,loyal_small
+D00824,Franklin Jendayi,Franklin,Jendayi,Individual,5256 Ridgeline Rd,Westfield Grove,IL,60510,d00824@example.invalid,No,No,occasional
+D00825,Oscar Fontaine,Oscar,Fontaine,Individual,5516 Bellevue St,Westfield Grove,IL,60510,d00825@example.invalid,Yes,No,loyal_small
+D00826,Fairbanks Holdings,,Fairbanks Holdings,Organization,6236 Juniper Ave,Stonegate,IL,60169,d00826@example.invalid,Yes,No,major_lapsed
+D00827,Nathaniel Larkspur,Nathaniel,Larkspur,Individual,2440 Sycamore Ln,Harborview,MI,49022,d00827@example.invalid,Yes,No,one_time_lapsed
+D00828,Fatima Ravenscroft,Fatima,Ravenscroft,Individual,2594 Maple Ave,Ashwood,IL,60148,d00828@example.invalid,No,No,one_time_lapsed
+D00829,Ibrahim Ellsworth,Ibrahim,Ellsworth,Individual,6179 Fairmount Ln,Cedar Hollow,IN,46312,d00829@example.invalid,Yes,No,one_time_lapsed
+D00830,Marcus Pickering,Marcus,Pickering,Individual,4175 Juniper Ct,Ashwood,IL,60148,d00830@example.invalid,Yes,No,one_time_lapsed
+D00831,Adele Jendayi,Adele,Jendayi,Individual,1979 Thornton Ln,Westfield Grove,IL,60510,d00831@example.invalid,Yes,No,loyal_small
+D00832,Winston Thibodeaux,Winston,Thibodeaux,Individual,1005 Sycamore Ct,Cedar Hollow,IN,46312,d00832@example.invalid,Yes,No,loyal_small
+D00833,Lorna Castellanos,Lorna,Castellanos,Individual,3327 Thornton St,Harborview,MI,49022,d00833@example.invalid,Yes,No,one_time_lapsed
+D00834,Tabitha Ellsworth,Tabitha,Ellsworth,Individual,6332 Larkspur St,Lakemont,IL,60540,d00834@example.invalid,Yes,No,loyal_small
+D00835,Marisol Lindqvist,Marisol,Lindqvist,Individual,7108 Fairmount St,Stonegate,IL,60169,d00835@example.invalid,No,No,one_time_recent
+D00836,Wendell Zeller,Wendell,Zeller,Individual,2303 Halcyon Ln,Fairhaven,IL,60302,d00836@example.invalid,Yes,No,mid_level
+D00837,Genevieve Ellsworth,Genevieve,Ellsworth,Individual,3646 Juniper Ct,Riverton,IL,60007,d00837@example.invalid,Yes,No,major
+D00838,Tabitha Larkspur,Tabitha,Larkspur,Individual,975 Fairmount Rd,Millbrook,WI,53142,d00838@example.invalid,No,No,one_time_lapsed
+D00839,Marisol Delacroix,Marisol,Delacroix,Individual,2741 Sycamore St,Cedar Hollow,IN,46312,d00839@example.invalid,Yes,No,occasional
+D00840,Umberto Ustinov,Umberto,Ustinov,Individual,4085 Oakhurst Ln,Millbrook,WI,53142,d00840@example.invalid,Yes,No,loyal_small
+D00841,Franklin Whitlock,Franklin,Whitlock,Individual,2913 Oakhurst Ln,Lakemont,IL,60540,d00841@example.invalid,Yes,No,one_time_lapsed
+D00842,Cedric Thibodeaux,Cedric,Thibodeaux,Individual,1022 Bellevue Ln,Westfield Grove,IL,60510,d00842@example.invalid,Yes,No,occasional
+D00843,Vera Guzman,Vera,Guzman,Individual,4561 Oakhurst Ct,Stonegate,IL,60169,d00843@example.invalid,No,No,mid_level_lapsing
+D00844,Hollis Ravenscroft,Hollis,Ravenscroft,Individual,855 Thornton Ct,Cedar Hollow,IN,46312,d00844@example.invalid,Yes,Yes,sustainer
+D00845,Samuel Jamison,Samuel,Jamison,Individual,2644 Thornton St,Ashwood,IL,60148,d00845@example.invalid,Yes,No,one_time_recent
+D00846,Hana Ravenscroft,Hana,Ravenscroft,Individual,7076 Thornton St,Harborview,MI,49022,d00846@example.invalid,No,No,loyal_small
+D00847,Yusuf Beaumont,Yusuf,Beaumont,Individual,7037 Larkspur Ave,Westfield Grove,IL,60510,d00847@example.invalid,Yes,No,one_time_lapsed
+D00848,Marisol Sinclair,Marisol,Sinclair,Individual,3876 Ridgeline Ave,Riverton,IL,60007,d00848@example.invalid,Yes,No,occasional
+D00849,Violet Castellanos,Violet,Castellanos,Individual,7221 Kestrel Rd,Harborview,MI,49022,d00849@example.invalid,Yes,No,one_time_recent
+D00850,Katarina Whitlock,Katarina,Whitlock,Individual,9265 Thornton Ct,Northbrook Park,IL,60062,d00850@example.invalid,Yes,No,one_time_recent
+D00851,Bernard Santoro,Bernard,Santoro,Individual,3532 Kestrel Ct,Cedar Hollow,IN,46312,d00851@example.invalid,Yes,No,mid_level_lapsing
+D00852,Quentin Dubois,Quentin,Dubois,Individual,6794 Halcyon St,Riverton,IL,60007,d00852@example.invalid,No,No,occasional
+D00853,Esperanza Whitlock,Esperanza,Whitlock,Individual,7180 Halcyon Rd,Millbrook,WI,53142,d00853@example.invalid,Yes,No,occasional
+D00854,Ximena Nightingale,Ximena,Nightingale,Individual,9528 Windermere Rd,Millbrook,WI,53142,d00854@example.invalid,Yes,No,one_time_lapsed
+D00855,Winston Quintanilla,Winston,Quintanilla,Individual,9291 Juniper St,Northbrook Park,IL,60062,d00855@example.invalid,Yes,No,one_time_lapsed
+D00856,Priya Ivanova,Priya,Ivanova,Individual,8136 Juniper Ave,Cedar Hollow,IN,46312,d00856@example.invalid,Yes,No,major_lapsed
+D00857,Fatima Nightingale,Fatima,Nightingale,Individual,125 Ridgeline Ct,Lakemont,IL,60540,d00857@example.invalid,Yes,No,occasional
+D00858,Umberto Pemberton,Umberto,Pemberton,Individual,1819 Windermere St,Lakemont,IL,60540,d00858@example.invalid,Yes,No,occasional
+D00859,Julius Montgomery,Julius,Montgomery,Individual,8224 Ridgeline Ln,Stonegate,IL,60169,d00859@example.invalid,Yes,No,one_time_lapsed
+D00860,Winston Dubois,Winston,Dubois,Individual,550 Bellevue Ln,Ashwood,IL,60148,d00860@example.invalid,Yes,No,one_time_recent
+D00861,Marcus Thibodeaux,Marcus,Thibodeaux,Individual,1345 Kestrel Ln,Fairhaven,IL,60302,d00861@example.invalid,No,No,one_time_recent
+D00862,Wendell Gallagher,Wendell,Gallagher,Individual,4067 Halcyon Rd,Northbrook Park,IL,60062,d00862@example.invalid,Yes,Yes,sustainer
+D00863,Bernard Fairbanks,Bernard,Fairbanks,Individual,6790 Windermere Ln,Harborview,MI,49022,d00863@example.invalid,Yes,Yes,sustainer
+D00864,Katarina Lindqvist,Katarina,Lindqvist,Individual,7027 Ridgeline St,Stonegate,IL,60169,d00864@example.invalid,Yes,No,one_time_lapsed
+D00865,Imani Yamamoto,Imani,Yamamoto,Individual,628 Ridgeline Ln,Millbrook,WI,53142,d00865@example.invalid,Yes,No,one_time_lapsed
+D00866,Thandiwe Ishikawa,Thandiwe,Ishikawa,Individual,3179 Kestrel Ct,Riverton,IL,60007,d00866@example.invalid,No,No,one_time_lapsed
+D00867,Wendell Fairbanks,Wendell,Fairbanks,Individual,6756 Juniper Rd,Harborview,MI,49022,d00867@example.invalid,No,No,occasional
+D00868,Ximena Ortega,Ximena,Ortega,Individual,2048 Fairmount Ct,Northbrook Park,IL,60062,d00868@example.invalid,Yes,No,mid_level_lapsing
+D00869,Priya Delacroix,Priya,Delacroix,Individual,1764 Sycamore St,Westfield Grove,IL,60510,d00869@example.invalid,Yes,No,one_time_recent
+D00870,Marcus Delacroix,Marcus,Delacroix,Individual,5354 Bellevue St,Fairhaven,IL,60302,d00870@example.invalid,Yes,No,mid_level
+D00871,Nathaniel Guzman,Nathaniel,Guzman,Individual,6970 Oakhurst Ln,Riverton,IL,60007,d00871@example.invalid,Yes,No,one_time_recent
+D00872,Hana Zeller,Hana,Zeller,Individual,2416 Juniper Ct,Harborview,MI,49022,d00872@example.invalid,No,No,one_time_lapsed
+D00873,Yusuf Jendayi,Yusuf,Jendayi,Individual,8768 Bellevue Rd,Riverton,IL,60007,d00873@example.invalid,Yes,No,mid_level
+D00874,Marisol Vasquez,Marisol,Vasquez,Individual,9595 Maple Rd,Riverton,IL,60007,d00874@example.invalid,No,Yes,sustainer
+D00875,Ibrahim Larkspur,Ibrahim,Larkspur,Individual,1544 Oakhurst Ave,Riverton,IL,60007,d00875@example.invalid,Yes,No,one_time_recent
+D00876,Vasquez Community Trust,,Vasquez Community Trust,Organization,8636 Larkspur Rd,Ashwood,IL,60148,d00876@example.invalid,Yes,No,one_time_lapsed
+D00877,Ximena Okonkwo,Ximena,Okonkwo,Individual,7317 Sycamore Ct,Ashwood,IL,60148,d00877@example.invalid,Yes,Yes,sustainer
+D00878,Genevieve Gallagher,Genevieve,Gallagher,Individual,7097 Windermere Rd,Cedar Hollow,IN,46312,d00878@example.invalid,No,No,one_time_lapsed
+D00879,Violet Rasmussen,Violet,Rasmussen,Individual,5432 Larkspur Ln,Westfield Grove,IL,60510,d00879@example.invalid,Yes,No,one_time_lapsed
+D00880,Kwame Gallagher,Kwame,Gallagher,Individual,8104 Ridgeline Ct,Westfield Grove,IL,60510,d00880@example.invalid,Yes,No,loyal_small
+D00881,Hollis Rasmussen,Hollis,Rasmussen,Individual,3622 Ridgeline Ct,Harborview,MI,49022,d00881@example.invalid,Yes,No,mid_level_lapsing
+D00882,Leonard Jendayi,Leonard,Jendayi,Individual,770 Larkspur Ln,Millbrook,WI,53142,d00882@example.invalid,Yes,No,mid_level
+D00883,Josephine Kensington,Josephine,Kensington,Individual,4997 Oakhurst Rd,Ashwood,IL,60148,d00883@example.invalid,Yes,No,occasional
+D00884,Thandiwe Okonkwo,Thandiwe,Okonkwo,Individual,8898 Fairmount Ln,Millbrook,WI,53142,d00884@example.invalid,Yes,Yes,sustainer
+D00885,Ximena Dubois,Ximena,Dubois,Individual,5617 Juniper Rd,Harborview,MI,49022,d00885@example.invalid,Yes,No,occasional
+D00886,Josephine Ivanova,Josephine,Ivanova,Individual,6209 Kestrel Ct,Cedar Hollow,IN,46312,d00886@example.invalid,Yes,No,one_time_recent
+D00887,Zora Castellanos,Zora,Castellanos,Individual,8798 Ridgeline St,Northbrook Park,IL,60062,d00887@example.invalid,Yes,No,occasional
+D00888,Rashida Larkspur,Rashida,Larkspur,Individual,4123 Ridgeline St,Stonegate,IL,60169,d00888@example.invalid,No,No,one_time_lapsed
+D00889,Marcus Montgomery,Marcus,Montgomery,Individual,1751 Maple St,Millbrook,WI,53142,d00889@example.invalid,Yes,No,one_time_lapsed
+D00890,Percival Rasmussen,Percival,Rasmussen,Individual,647 Fairmount Ct,Westfield Grove,IL,60510,d00890@example.invalid,No,No,one_time_recent
+D00891,Rashida Jamison,Rashida,Jamison,Individual,7050 Fairmount Ln,Westfield Grove,IL,60510,d00891@example.invalid,Yes,No,occasional
+D00892,Ortega Partners,,Ortega Partners,Organization,3814 Juniper Ln,Westfield Grove,IL,60510,d00892@example.invalid,Yes,No,mid_level
+D00893,Ibrahim Sinclair,Ibrahim,Sinclair,Individual,3313 Sycamore St,Northbrook Park,IL,60062,d00893@example.invalid,Yes,No,mid_level_lapsing
+D00894,Percival Pickering,Percival,Pickering,Individual,1742 Halcyon Ct,Harborview,MI,49022,d00894@example.invalid,Yes,No,one_time_lapsed
+D00895,Elias Quintanilla,Elias,Quintanilla,Individual,4094 Bellevue Ave,Harborview,MI,49022,d00895@example.invalid,Yes,No,loyal_small
+D00896,Samuel Ivanova,Samuel,Ivanova,Individual,8556 Juniper Ct,Harborview,MI,49022,d00896@example.invalid,Yes,No,one_time_lapsed
+D00897,Zora Quintanilla,Zora,Quintanilla,Individual,7135 Fairmount Rd,Westfield Grove,IL,60510,d00897@example.invalid,Yes,No,one_time_lapsed
+D00898,Katarina Castellanos,Katarina,Castellanos,Individual,8071 Thornton St,Westfield Grove,IL,60510,d00898@example.invalid,Yes,No,mid_level_lapsing
+D00899,Josephine Montgomery,Josephine,Montgomery,Individual,3360 Kestrel Ct,Lakemont,IL,60540,d00899@example.invalid,Yes,Yes,sustainer
+D00900,Franklin Tremaine,Franklin,Tremaine,Individual,3249 Maple Rd,Riverton,IL,60007,d00900@example.invalid,No,No,mid_level_lapsing
+D00901,Hana Abernathy,Hana,Abernathy,Individual,8993 Ridgeline Ct,Ashwood,IL,60148,d00901@example.invalid,Yes,No,one_time_lapsed
+D00902,Vasquez Partners,,Vasquez Partners,Organization,8024 Maple Ln,Northbrook Park,IL,60062,d00902@example.invalid,No,No,one_time_recent
+D00903,Clarice Xiong,Clarice,Xiong,Individual,5852 Juniper Rd,Ashwood,IL,60148,d00903@example.invalid,No,No,occasional
+D00904,Violet Larkspur,Violet,Larkspur,Individual,3081 Thornton Ln,Westfield Grove,IL,60510,d00904@example.invalid,No,No,one_time_lapsed
+D00905,Ximena Dubois,Ximena,Dubois,Individual,3460 Larkspur Ct,Riverton,IL,60007,d00905@example.invalid,Yes,No,mid_level
+D00906,Umberto Delacroix,Umberto,Delacroix,Individual,6367 Ridgeline Rd,Riverton,IL,60007,d00906@example.invalid,Yes,No,occasional
+D00907,Bernard Jamison,Bernard,Jamison,Individual,7417 Windermere Ln,Harborview,MI,49022,d00907@example.invalid,Yes,Yes,sustainer
+D00908,Quentin Kowalski,Quentin,Kowalski,Individual,9396 Kestrel Ln,Ashwood,IL,60148,d00908@example.invalid,Yes,No,mid_level
+D00909,Rashida Tremaine,Rashida,Tremaine,Individual,1010 Ridgeline Ln,Fairhaven,IL,60302,d00909@example.invalid,Yes,No,occasional
+D00910,Imani Marchetti,Imani,Marchetti,Individual,319 Larkspur Rd,Lakemont,IL,60540,d00910@example.invalid,No,Yes,sustainer
+D00911,Marisol Pickering,Marisol,Pickering,Individual,1464 Ridgeline Ct,Stonegate,IL,60169,d00911@example.invalid,Yes,No,one_time_lapsed
+D00912,Leonard Ashford,Leonard,Ashford,Individual,6415 Sycamore Rd,Northbrook Park,IL,60062,d00912@example.invalid,No,Yes,sustainer
+D00913,Solomon Pickering,Solomon,Pickering,Individual,2667 Larkspur Ct,Riverton,IL,60007,d00913@example.invalid,Yes,No,one_time_lapsed
+D00914,Beatriz Delacroix,Beatriz,Delacroix,Individual,4803 Maple Ct,Westfield Grove,IL,60510,d00914@example.invalid,Yes,No,one_time_recent
+D00915,Ibrahim Xiong,Ibrahim,Xiong,Individual,9830 Sycamore St,Ashwood,IL,60148,d00915@example.invalid,Yes,No,major
+D00916,Katarina Abernathy,Katarina,Abernathy,Individual,1177 Windermere Rd,Riverton,IL,60007,d00916@example.invalid,No,No,major
+D00917,Bernard Kowalski,Bernard,Kowalski,Individual,7718 Halcyon Ave,Ashwood,IL,60148,d00917@example.invalid,Yes,No,one_time_lapsed
+D00918,Elias Pickering,Elias,Pickering,Individual,5033 Sycamore Ln,Ashwood,IL,60148,d00918@example.invalid,Yes,No,one_time_recent
+D00919,Josephine Delacroix,Josephine,Delacroix,Individual,7356 Kestrel Rd,Millbrook,WI,53142,d00919@example.invalid,No,No,one_time_recent
+D00920,Tabitha Whitlock,Tabitha,Whitlock,Individual,8511 Fairmount Ct,Northbrook Park,IL,60062,d00920@example.invalid,Yes,No,loyal_small
+D00921,Ximena Xiong,Ximena,Xiong,Individual,2256 Kestrel Ave,Fairhaven,IL,60302,d00921@example.invalid,Yes,No,one_time_lapsed
+D00922,Nathaniel Quintanilla,Nathaniel,Quintanilla,Individual,7807 Oakhurst Rd,Fairhaven,IL,60302,d00922@example.invalid,Yes,No,one_time_lapsed
+D00923,Beatriz Beaumont,Beatriz,Beaumont,Individual,6825 Sycamore St,Fairhaven,IL,60302,d00923@example.invalid,Yes,No,major_lapsed
+D00924,Yolanda Ashford,Yolanda,Ashford,Individual,920 Halcyon Ave,Fairhaven,IL,60302,d00924@example.invalid,No,No,one_time_lapsed
+D00925,Yusuf Pemberton,Yusuf,Pemberton,Individual,8668 Oakhurst Ln,Harborview,MI,49022,d00925@example.invalid,No,No,mid_level
+D00926,Julius Vasquez,Julius,Vasquez,Individual,1754 Oakhurst Ln,Stonegate,IL,60169,d00926@example.invalid,Yes,No,occasional
+D00927,Yolanda Nakamura,Yolanda,Nakamura,Individual,7795 Halcyon Ln,Lakemont,IL,60540,d00927@example.invalid,Yes,No,major
+D00928,Ibrahim Thibodeaux,Ibrahim,Thibodeaux,Individual,1695 Juniper Ave,Millbrook,WI,53142,d00928@example.invalid,Yes,No,one_time_lapsed
+D00929,Oscar Balogun,Oscar,Balogun,Individual,4654 Oakhurst Ln,Stonegate,IL,60169,d00929@example.invalid,Yes,No,one_time_lapsed
+D00930,Kwame Jendayi,Kwame,Jendayi,Individual,2642 Fairmount Rd,Cedar Hollow,IN,46312,d00930@example.invalid,Yes,No,occasional
+D00931,Umberto Ivanova,Umberto,Ivanova,Individual,3044 Bellevue Ct,Fairhaven,IL,60302,d00931@example.invalid,Yes,No,one_time_recent
+D00932,Ulysses Ishikawa,Ulysses,Ishikawa,Individual,6504 Larkspur Rd,Stonegate,IL,60169,d00932@example.invalid,No,Yes,sustainer
+D00933,Umberto Okonkwo,Umberto,Okonkwo,Individual,5258 Thornton St,Northbrook Park,IL,60062,d00933@example.invalid,Yes,No,one_time_recent
+D00934,Yusuf Dubois,Yusuf,Dubois,Individual,4948 Thornton Ct,Fairhaven,IL,60302,d00934@example.invalid,Yes,No,one_time_lapsed
+D00935,Ulysses Ravenscroft,Ulysses,Ravenscroft,Individual,4503 Maple Ln,Stonegate,IL,60169,d00935@example.invalid,Yes,No,mid_level_lapsing
+D00936,Gregory Kowalski,Gregory,Kowalski,Individual,3800 Juniper St,Cedar Hollow,IN,46312,d00936@example.invalid,Yes,No,one_time_recent
+D00937,Odessa Larkspur,Odessa,Larkspur,Individual,9781 Ridgeline Ct,Harborview,MI,49022,d00937@example.invalid,Yes,No,occasional
+D00938,Marcus Castellanos,Marcus,Castellanos,Individual,8747 Oakhurst St,Stonegate,IL,60169,d00938@example.invalid,No,No,mid_level_lapsing
+D00939,Kwame Okonkwo,Kwame,Okonkwo,Individual,1884 Fairmount St,Westfield Grove,IL,60510,d00939@example.invalid,No,No,mid_level_lapsing
+D00940,Vera Ravenscroft,Vera,Ravenscroft,Individual,2613 Fairmount Ln,Lakemont,IL,60540,d00940@example.invalid,Yes,No,mid_level
+D00941,Alma Delacroix,Alma,Delacroix,Individual,1920 Thornton St,Fairhaven,IL,60302,d00941@example.invalid,Yes,No,one_time_lapsed
+D00942,Fatima Okonkwo,Fatima,Okonkwo,Individual,868 Thornton Ct,Riverton,IL,60007,d00942@example.invalid,Yes,No,occasional
+D00943,Ximena Ustinov,Ximena,Ustinov,Individual,1250 Larkspur Ave,Millbrook,WI,53142,d00943@example.invalid,No,No,one_time_recent
+D00944,Esperanza Yamamoto,Esperanza,Yamamoto,Individual,3759 Maple Ave,Fairhaven,IL,60302,d00944@example.invalid,Yes,No,one_time_recent
+D00945,Elias Ashford,Elias,Ashford,Individual,7219 Ridgeline St,Stonegate,IL,60169,d00945@example.invalid,Yes,No,mid_level_lapsing
+D00946,Genevieve Holloway,Genevieve,Holloway,Individual,1318 Ridgeline Ave,Fairhaven,IL,60302,d00946@example.invalid,Yes,No,loyal_small
+D00947,Violet Zeller,Violet,Zeller,Individual,468 Bellevue Ave,Millbrook,WI,53142,d00947@example.invalid,Yes,No,one_time_lapsed
+D00948,Desmond Okonkwo,Desmond,Okonkwo,Individual,9459 Bellevue Ct,Stonegate,IL,60169,d00948@example.invalid,Yes,No,occasional
+D00949,Zora Pickering,Zora,Pickering,Individual,7162 Oakhurst St,Stonegate,IL,60169,d00949@example.invalid,Yes,No,one_time_recent
+D00950,Winston Gallagher,Winston,Gallagher,Individual,9570 Sycamore Rd,Northbrook Park,IL,60062,d00950@example.invalid,Yes,No,one_time_recent
+D00951,Kwame Ortega,Kwame,Ortega,Individual,3860 Halcyon Ln,Stonegate,IL,60169,d00951@example.invalid,Yes,No,occasional
+D00952,Zora Ustinov,Zora,Ustinov,Individual,2672 Larkspur Rd,Fairhaven,IL,60302,d00952@example.invalid,No,Yes,sustainer
+D00953,Alma Pemberton,Alma,Pemberton,Individual,123 Ridgeline Rd,Lakemont,IL,60540,d00953@example.invalid,Yes,No,occasional
+D00954,Hollis Abernathy,Hollis,Abernathy,Individual,2223 Ridgeline St,Westfield Grove,IL,60510,d00954@example.invalid,Yes,No,one_time_recent
+D00955,Vera Kowalski,Vera,Kowalski,Individual,6202 Sycamore Ave,Cedar Hollow,IN,46312,d00955@example.invalid,No,No,loyal_small
+D00956,Ibrahim Lindqvist,Ibrahim,Lindqvist,Individual,3707 Kestrel Rd,Westfield Grove,IL,60510,d00956@example.invalid,No,No,mid_level
+D00957,Nadia Marchetti,Nadia,Marchetti,Individual,8647 Larkspur Ln,Millbrook,WI,53142,d00957@example.invalid,Yes,No,one_time_lapsed
+D00958,Nathaniel Okonkwo,Nathaniel,Okonkwo,Individual,8223 Ridgeline Ln,Riverton,IL,60007,d00958@example.invalid,No,No,occasional
+D00959,Oscar Nakamura,Oscar,Nakamura,Individual,8058 Halcyon Ct,Harborview,MI,49022,d00959@example.invalid,Yes,No,mid_level_lapsing
+D00960,Priya Vasquez,Priya,Vasquez,Individual,8544 Bellevue Ct,Westfield Grove,IL,60510,d00960@example.invalid,No,No,mid_level_lapsing
+D00961,Vera Ishikawa,Vera,Ishikawa,Individual,5556 Thornton St,Harborview,MI,49022,d00961@example.invalid,Yes,No,one_time_recent
+D00962,Umberto Vasquez,Umberto,Vasquez,Individual,4765 Larkspur Ln,Fairhaven,IL,60302,d00962@example.invalid,Yes,No,one_time_lapsed
+D00963,Leonard Pemberton,Leonard,Pemberton,Individual,5243 Kestrel Rd,Cedar Hollow,IN,46312,d00963@example.invalid,Yes,No,loyal_small
+D00964,Vera Beaumont,Vera,Beaumont,Individual,8287 Fairmount Ln,Riverton,IL,60007,d00964@example.invalid,Yes,No,major
+D00965,Quentin Thibodeaux,Quentin,Thibodeaux,Individual,643 Fairmount Ln,Westfield Grove,IL,60510,d00965@example.invalid,No,No,one_time_lapsed
+D00966,Odessa Eastwood,Odessa,Eastwood,Individual,2681 Larkspur Ln,Westfield Grove,IL,60510,d00966@example.invalid,Yes,Yes,sustainer
+D00967,Beatriz Fairbanks,Beatriz,Fairbanks,Individual,7004 Larkspur Ct,Northbrook Park,IL,60062,d00967@example.invalid,Yes,No,mid_level
+D00968,Vera Lindqvist,Vera,Lindqvist,Individual,7653 Bellevue Ln,Cedar Hollow,IN,46312,d00968@example.invalid,Yes,No,one_time_lapsed
+D00969,Desmond Dubois,Desmond,Dubois,Individual,7210 Oakhurst Ave,Riverton,IL,60007,d00969@example.invalid,No,No,one_time_lapsed
+D00970,Violet Eastwood,Violet,Eastwood,Individual,4313 Oakhurst Ln,Millbrook,WI,53142,d00970@example.invalid,Yes,No,one_time_lapsed
+D00971,Alma Marchetti,Alma,Marchetti,Individual,6676 Juniper Rd,Fairhaven,IL,60302,d00971@example.invalid,No,No,loyal_small
+D00972,Dolores Santoro,Dolores,Santoro,Individual,3785 Juniper Ct,Lakemont,IL,60540,d00972@example.invalid,Yes,No,one_time_lapsed
+D00973,Cedric Kensington,Cedric,Kensington,Individual,939 Thornton Ln,Riverton,IL,60007,d00973@example.invalid,Yes,No,one_time_recent
+D00974,Kwame Sinclair,Kwame,Sinclair,Individual,2977 Maple St,Lakemont,IL,60540,d00974@example.invalid,Yes,No,loyal_small
+D00975,Zora Santoro,Zora,Santoro,Individual,5821 Halcyon Ave,Fairhaven,IL,60302,d00975@example.invalid,Yes,No,one_time_lapsed
+D00976,Oscar Calloway,Oscar,Calloway,Individual,6579 Halcyon Ct,Millbrook,WI,53142,d00976@example.invalid,Yes,Yes,sustainer
+D00977,Hana Gallagher,Hana,Gallagher,Individual,957 Thornton Ln,Lakemont,IL,60540,d00977@example.invalid,Yes,No,one_time_recent
+D00978,Nathaniel Fontaine,Nathaniel,Fontaine,Individual,241 Kestrel Rd,Northbrook Park,IL,60062,d00978@example.invalid,Yes,No,one_time_recent
+D00979,Yolanda Santoro,Yolanda,Santoro,Individual,4284 Larkspur Ct,Stonegate,IL,60169,d00979@example.invalid,Yes,No,one_time_lapsed
+D00980,Lorna Fairbanks,Lorna,Fairbanks,Individual,7141 Oakhurst Ln,Ashwood,IL,60148,d00980@example.invalid,Yes,No,one_time_lapsed
+D00981,Nathaniel Gallagher,Nathaniel,Gallagher,Individual,7554 Larkspur Ct,Harborview,MI,49022,d00981@example.invalid,No,No,mid_level
+D00982,Ishikawa Enterprises,,Ishikawa Enterprises,Organization,4053 Bellevue St,Ashwood,IL,60148,d00982@example.invalid,Yes,No,one_time_lapsed
+D00983,Desmond Whitlock,Desmond,Whitlock,Individual,3181 Oakhurst St,Millbrook,WI,53142,d00983@example.invalid,Yes,No,loyal_small
+D00984,Rashida Hargrove,Rashida,Hargrove,Individual,6346 Juniper Ct,Harborview,MI,49022,d00984@example.invalid,Yes,No,one_time_lapsed
+D00985,Imani Santoro,Imani,Santoro,Individual,689 Kestrel Ave,Stonegate,IL,60169,d00985@example.invalid,Yes,No,mid_level
+D00986,Winston Ellsworth,Winston,Ellsworth,Individual,6476 Sycamore Ln,Harborview,MI,49022,d00986@example.invalid,Yes,No,one_time_lapsed
+D00987,Clarice Jamison,Clarice,Jamison,Individual,4501 Fairmount St,Lakemont,IL,60540,d00987@example.invalid,Yes,No,occasional
+D00988,Nadia Delacroix,Nadia,Delacroix,Individual,7674 Bellevue Ave,Northbrook Park,IL,60062,d00988@example.invalid,Yes,No,one_time_recent
+D00989,Josephine Vasquez,Josephine,Vasquez,Individual,5633 Ridgeline Ln,Cedar Hollow,IN,46312,d00989@example.invalid,Yes,No,one_time_lapsed
+D00990,Elias Xiong,Elias,Xiong,Individual,7003 Thornton Rd,Westfield Grove,IL,60510,d00990@example.invalid,No,No,major
+D00991,Rosalind Kowalski,Rosalind,Kowalski,Individual,4598 Maple Ln,Millbrook,WI,53142,d00991@example.invalid,Yes,No,occasional
+D00992,Dolores Ustinov,Dolores,Ustinov,Individual,1340 Maple Ct,Harborview,MI,49022,d00992@example.invalid,Yes,No,one_time_recent
+D00993,Kwame Gallagher,Kwame,Gallagher,Individual,1261 Kestrel Ln,Stonegate,IL,60169,d00993@example.invalid,No,No,loyal_small
+D00994,Zachariah Eastwood,Zachariah,Eastwood,Individual,5233 Oakhurst St,Millbrook,WI,53142,d00994@example.invalid,Yes,No,loyal_small
+D00995,Katarina Delacroix,Katarina,Delacroix,Individual,4725 Fairmount Ct,Riverton,IL,60007,d00995@example.invalid,Yes,No,occasional
+D00996,Zachariah Sinclair,Zachariah,Sinclair,Individual,7184 Halcyon Ave,Westfield Grove,IL,60510,d00996@example.invalid,Yes,No,one_time_lapsed
+D00997,Tabitha Nakamura,Tabitha,Nakamura,Individual,1469 Bellevue St,Harborview,MI,49022,d00997@example.invalid,Yes,No,one_time_lapsed
+D00998,Leonard Yamamoto,Leonard,Yamamoto,Individual,5048 Kestrel Ave,Millbrook,WI,53142,d00998@example.invalid,No,No,loyal_small
+D00999,Nadia Kowalski,Nadia,Kowalski,Individual,4179 Ridgeline Rd,Riverton,IL,60007,d00999@example.invalid,Yes,No,one_time_lapsed
+D01000,Wendell Pickering,Wendell,Pickering,Individual,2590 Bellevue St,Stonegate,IL,60169,d01000@example.invalid,Yes,No,one_time_recent
+D01001,Zachariah Delacroix,Zachariah,Delacroix,Individual,7300 Maple Ave,Cedar Hollow,IN,46312,d01001@example.invalid,Yes,No,major
+D01002,Percival Kowalski,Percival,Kowalski,Individual,7769 Kestrel Ct,Lakemont,IL,60540,d01002@example.invalid,No,No,occasional
+D01003,Yolanda Pemberton,Yolanda,Pemberton,Individual,8220 Windermere Ct,Millbrook,WI,53142,d01003@example.invalid,Yes,No,occasional
+D01004,Rosalind Hargrove,Rosalind,Hargrove,Individual,7957 Halcyon Rd,Millbrook,WI,53142,d01004@example.invalid,Yes,No,occasional
+D01005,Genevieve Guzman,Genevieve,Guzman,Individual,4513 Ridgeline St,Fairhaven,IL,60302,d01005@example.invalid,Yes,No,one_time_recent
+D01006,Yusuf Balogun,Yusuf,Balogun,Individual,6244 Oakhurst St,Lakemont,IL,60540,d01006@example.invalid,No,No,one_time_recent
+D01007,Priya Yamamoto,Priya,Yamamoto,Individual,4285 Bellevue Ln,Harborview,MI,49022,d01007@example.invalid,No,No,one_time_lapsed
+D01008,Bernard Balogun,Bernard,Balogun,Individual,3882 Maple St,Riverton,IL,60007,d01008@example.invalid,No,No,one_time_recent
+D01009,Ibrahim Tremaine,Ibrahim,Tremaine,Individual,7391 Halcyon Ave,Fairhaven,IL,60302,d01009@example.invalid,Yes,No,occasional
+D01010,Tabitha Quintanilla,Tabitha,Quintanilla,Individual,4041 Ridgeline Ct,Riverton,IL,60007,d01010@example.invalid,Yes,No,one_time_lapsed
+D01011,Katarina Vasquez,Katarina,Vasquez,Individual,5594 Halcyon St,Westfield Grove,IL,60510,d01011@example.invalid,Yes,No,one_time_lapsed
+D01012,Tabitha Ellsworth,Tabitha,Ellsworth,Individual,7229 Sycamore Ln,Cedar Hollow,IN,46312,d01012@example.invalid,Yes,No,one_time_lapsed
+D01013,Samuel Tremaine,Samuel,Tremaine,Individual,9685 Sycamore Ave,Cedar Hollow,IN,46312,d01013@example.invalid,No,No,one_time_recent
+D01014,Fatima Sinclair,Fatima,Sinclair,Individual,968 Oakhurst Ln,Riverton,IL,60007,d01014@example.invalid,No,No,occasional
+D01015,Thandiwe Jamison,Thandiwe,Jamison,Individual,1572 Halcyon Rd,Ashwood,IL,60148,d01015@example.invalid,Yes,Yes,sustainer
+D01016,Franklin Kensington,Franklin,Kensington,Individual,2000 Juniper St,Fairhaven,IL,60302,d01016@example.invalid,No,No,mid_level_lapsing
+D01017,Violet Ravenscroft,Violet,Ravenscroft,Individual,4890 Windermere Ln,Stonegate,IL,60169,d01017@example.invalid,Yes,No,one_time_lapsed
+D01018,Yolanda Pickering,Yolanda,Pickering,Individual,604 Windermere Ave,Harborview,MI,49022,d01018@example.invalid,No,No,mid_level_lapsing
+D01019,Winston Larkspur,Winston,Larkspur,Individual,7423 Maple Ave,Riverton,IL,60007,d01019@example.invalid,Yes,No,occasional
+D01020,Solomon Lindqvist,Solomon,Lindqvist,Individual,6814 Kestrel St,Westfield Grove,IL,60510,d01020@example.invalid,Yes,No,occasional
+D01021,Cedric Marchetti,Cedric,Marchetti,Individual,5569 Sycamore Ave,Ashwood,IL,60148,d01021@example.invalid,Yes,No,one_time_recent
+D01022,Quentin Whitlock,Quentin,Whitlock,Individual,6182 Fairmount Ave,Northbrook Park,IL,60062,d01022@example.invalid,Yes,Yes,sustainer
+D01023,Gregory Castellanos,Gregory,Castellanos,Individual,3858 Halcyon Ln,Lakemont,IL,60540,d01023@example.invalid,Yes,No,one_time_recent
+D01024,Yolanda Marchetti,Yolanda,Marchetti,Individual,8904 Windermere Ave,Fairhaven,IL,60302,d01024@example.invalid,No,No,one_time_lapsed
+D01025,Gregory Larkspur,Gregory,Larkspur,Individual,6189 Thornton St,Harborview,MI,49022,d01025@example.invalid,No,No,one_time_lapsed
+D01026,Tabitha Jendayi,Tabitha,Jendayi,Individual,6123 Fairmount Ct,Fairhaven,IL,60302,d01026@example.invalid,Yes,No,one_time_recent
+D01027,Marisol Beaumont,Marisol,Beaumont,Individual,8772 Kestrel Ct,Harborview,MI,49022,d01027@example.invalid,Yes,No,occasional
+D01028,Fatima Tremaine,Fatima,Tremaine,Individual,474 Bellevue Ave,Cedar Hollow,IN,46312,d01028@example.invalid,Yes,No,mid_level
+D01029,Katarina Kensington,Katarina,Kensington,Individual,7121 Bellevue Ave,Harborview,MI,49022,d01029@example.invalid,Yes,No,occasional
+D01030,Winston Santoro,Winston,Santoro,Individual,6035 Juniper Rd,Millbrook,WI,53142,d01030@example.invalid,Yes,No,occasional
+D01031,Kwame Whitlock,Kwame,Whitlock,Individual,7656 Bellevue Ave,Millbrook,WI,53142,d01031@example.invalid,Yes,No,one_time_lapsed
+D01032,Hana Castellanos,Hana,Castellanos,Individual,270 Ridgeline Ct,Westfield Grove,IL,60510,d01032@example.invalid,No,No,one_time_lapsed
+D01033,Esperanza Gallagher,Esperanza,Gallagher,Individual,6048 Thornton Rd,Cedar Hollow,IN,46312,d01033@example.invalid,Yes,No,loyal_small
+D01034,Zachariah Jamison,Zachariah,Jamison,Individual,5434 Sycamore Ct,Riverton,IL,60007,d01034@example.invalid,No,No,major
+D01035,Zora Montgomery,Zora,Montgomery,Individual,2996 Oakhurst Ave,Cedar Hollow,IN,46312,d01035@example.invalid,Yes,No,one_time_lapsed
+D01036,Yusuf Beaumont,Yusuf,Beaumont,Individual,5009 Larkspur St,Riverton,IL,60007,d01036@example.invalid,No,No,one_time_recent
+D01037,Hana Vasquez,Hana,Vasquez,Individual,3995 Halcyon Ct,Riverton,IL,60007,d01037@example.invalid,No,No,one_time_recent
+D01038,Thandiwe Holloway,Thandiwe,Holloway,Individual,8638 Larkspur Ave,Cedar Hollow,IN,46312,d01038@example.invalid,No,No,one_time_lapsed
+D01039,Alma Balogun,Alma,Balogun,Individual,9703 Kestrel Ln,Northbrook Park,IL,60062,d01039@example.invalid,Yes,No,occasional
+D01040,Fatima Montgomery,Fatima,Montgomery,Individual,9409 Larkspur St,Ashwood,IL,60148,d01040@example.invalid,Yes,No,one_time_recent
+D01041,Oscar Kensington,Oscar,Kensington,Individual,8820 Fairmount St,Millbrook,WI,53142,d01041@example.invalid,No,Yes,sustainer
+D01042,Marisol Okonkwo,Marisol,Okonkwo,Individual,1071 Sycamore Rd,Lakemont,IL,60540,d01042@example.invalid,Yes,No,mid_level
+D01043,Cedric Jamison,Cedric,Jamison,Individual,4575 Juniper Ct,Lakemont,IL,60540,d01043@example.invalid,Yes,No,occasional
+D01044,Percival Castellanos,Percival,Castellanos,Individual,4325 Sycamore Ct,Stonegate,IL,60169,d01044@example.invalid,No,No,mid_level_lapsing
+D01045,Yamamoto Associates,,Yamamoto Associates,Organization,8949 Juniper Ln,Northbrook Park,IL,60062,d01045@example.invalid,Yes,No,major
+D01046,Franklin Sinclair,Franklin,Sinclair,Individual,834 Sycamore St,Ashwood,IL,60148,d01046@example.invalid,No,No,one_time_lapsed
+D01047,Winston Yamamoto,Winston,Yamamoto,Individual,111 Windermere Rd,Riverton,IL,60007,d01047@example.invalid,Yes,No,one_time_recent
+D01048,Oscar Vasquez,Oscar,Vasquez,Individual,1536 Bellevue St,Lakemont,IL,60540,d01048@example.invalid,Yes,No,one_time_recent
+D01049,Umberto Holloway,Umberto,Holloway,Individual,1495 Sycamore Ct,Riverton,IL,60007,d01049@example.invalid,No,No,one_time_lapsed
+D01050,Genevieve Okonkwo,Genevieve,Okonkwo,Individual,3324 Thornton Ln,Ashwood,IL,60148,d01050@example.invalid,Yes,No,occasional
+D01051,Solomon Kensington,Solomon,Kensington,Individual,2567 Ridgeline Ave,Millbrook,WI,53142,d01051@example.invalid,Yes,No,one_time_lapsed
+D01052,Zachariah Whitlock,Zachariah,Whitlock,Individual,6932 Bellevue Rd,Northbrook Park,IL,60062,d01052@example.invalid,Yes,No,occasional
+D01053,Esperanza Kowalski,Esperanza,Kowalski,Individual,4392 Fairmount Ln,Riverton,IL,60007,d01053@example.invalid,No,Yes,sustainer
+D01054,Rosalind Larkspur,Rosalind,Larkspur,Individual,2797 Larkspur Ln,Stonegate,IL,60169,d01054@example.invalid,Yes,No,one_time_lapsed
+D01055,Imani Tremaine,Imani,Tremaine,Individual,9136 Halcyon Ln,Cedar Hollow,IN,46312,d01055@example.invalid,Yes,No,occasional
+D01056,Nadia Nakamura,Nadia,Nakamura,Individual,2724 Sycamore Ave,Fairhaven,IL,60302,d01056@example.invalid,No,No,one_time_lapsed
+D01057,Hollis Nakamura,Hollis,Nakamura,Individual,9202 Fairmount Rd,Millbrook,WI,53142,d01057@example.invalid,No,Yes,sustainer
+D01058,Yamamoto Group LLC,,Yamamoto Group LLC,Organization,9231 Thornton St,Stonegate,IL,60169,d01058@example.invalid,No,No,one_time_lapsed
+D01059,Violet Vasquez,Violet,Vasquez,Individual,5828 Kestrel Ct,Westfield Grove,IL,60510,d01059@example.invalid,No,No,one_time_lapsed
+D01060,Zora Vasquez,Zora,Vasquez,Individual,8235 Sycamore Ln,Westfield Grove,IL,60510,d01060@example.invalid,Yes,No,one_time_recent
+D01061,Fatima Fontaine,Fatima,Fontaine,Individual,9858 Oakhurst Ct,Ashwood,IL,60148,d01061@example.invalid,No,No,one_time_lapsed
+D01062,Marisol Montgomery,Marisol,Montgomery,Individual,8128 Juniper St,Riverton,IL,60007,d01062@example.invalid,Yes,No,mid_level
+D01063,Lorna Marchetti,Lorna,Marchetti,Individual,3068 Juniper Rd,Stonegate,IL,60169,d01063@example.invalid,No,No,one_time_recent
+D01064,Esperanza Guzman,Esperanza,Guzman,Individual,6029 Thornton Ln,Cedar Hollow,IN,46312,d01064@example.invalid,No,No,mid_level_lapsing
+D01065,Adele Rasmussen,Adele,Rasmussen,Individual,8229 Maple Ave,Ashwood,IL,60148,d01065@example.invalid,Yes,No,mid_level_lapsing
+D01066,Imani Xiong,Imani,Xiong,Individual,9608 Bellevue Ave,Millbrook,WI,53142,d01066@example.invalid,Yes,No,occasional
+D01067,Samuel Zeller,Samuel,Zeller,Individual,4706 Thornton Ln,Stonegate,IL,60169,d01067@example.invalid,Yes,No,occasional
+D01068,Fatima Balogun,Fatima,Balogun,Individual,8115 Juniper St,Northbrook Park,IL,60062,d01068@example.invalid,No,Yes,sustainer
+D01069,Nadia Pemberton,Nadia,Pemberton,Individual,6837 Windermere Ln,Stonegate,IL,60169,d01069@example.invalid,Yes,No,one_time_lapsed
+D01070,Cedric Fontaine,Cedric,Fontaine,Individual,7555 Windermere Ave,Riverton,IL,60007,d01070@example.invalid,Yes,No,one_time_lapsed
+D01071,Bernard Vasquez,Bernard,Vasquez,Individual,218 Ridgeline Rd,Ashwood,IL,60148,d01071@example.invalid,No,Yes,sustainer
+D01072,Nightingale Family Foundation,,Nightingale Family Foundation,Organization,6024 Sycamore Ave,Fairhaven,IL,60302,d01072@example.invalid,Yes,No,mid_level
+D01073,Dolores Lindqvist,Dolores,Lindqvist,Individual,3515 Sycamore St,Stonegate,IL,60169,d01073@example.invalid,Yes,No,one_time_lapsed
+D01074,Cedric Tremaine,Cedric,Tremaine,Individual,8573 Sycamore St,Millbrook,WI,53142,d01074@example.invalid,No,No,mid_level_lapsing
+D01075,Ximena Xiong,Ximena,Xiong,Individual,6961 Windermere Ct,Stonegate,IL,60169,d01075@example.invalid,Yes,No,one_time_lapsed
+D01076,Solomon Vasquez,Solomon,Vasquez,Individual,4919 Windermere Ct,Riverton,IL,60007,d01076@example.invalid,Yes,No,occasional
+D01077,Zachariah Nakamura,Zachariah,Nakamura,Individual,5549 Windermere Ct,Cedar Hollow,IN,46312,d01077@example.invalid,No,No,one_time_recent
+D01078,Franklin Rasmussen,Franklin,Rasmussen,Individual,9511 Sycamore Rd,Cedar Hollow,IN,46312,d01078@example.invalid,Yes,No,occasional
+D01079,Adele Dubois,Adele,Dubois,Individual,1828 Juniper Ln,Ashwood,IL,60148,d01079@example.invalid,Yes,No,one_time_recent
+D01080,Beatriz Kowalski,Beatriz,Kowalski,Individual,7160 Fairmount Rd,Stonegate,IL,60169,d01080@example.invalid,Yes,No,occasional
+D01081,Samuel Whitlock,Samuel,Whitlock,Individual,5608 Kestrel Ln,Cedar Hollow,IN,46312,d01081@example.invalid,Yes,No,one_time_recent
+D01082,Adele Gallagher,Adele,Gallagher,Individual,9283 Larkspur Rd,Riverton,IL,60007,d01082@example.invalid,Yes,No,major
+D01083,Julius Yamamoto,Julius,Yamamoto,Individual,4074 Oakhurst Ln,Riverton,IL,60007,d01083@example.invalid,No,No,occasional
+D01084,Fatima Guzman,Fatima,Guzman,Individual,3452 Sycamore St,Cedar Hollow,IN,46312,d01084@example.invalid,Yes,No,occasional
+D01085,Priya Ivanova,Priya,Ivanova,Individual,7432 Windermere Ave,Harborview,MI,49022,d01085@example.invalid,No,No,one_time_lapsed
+D01086,Zora Pemberton,Zora,Pemberton,Individual,2313 Halcyon St,Ashwood,IL,60148,d01086@example.invalid,Yes,No,one_time_recent
+D01087,Rosalind Balogun,Rosalind,Balogun,Individual,7687 Thornton Ct,Ashwood,IL,60148,d01087@example.invalid,Yes,No,loyal_small
+D01088,Rosalind Abernathy,Rosalind,Abernathy,Individual,6307 Larkspur St,Northbrook Park,IL,60062,d01088@example.invalid,Yes,No,loyal_small
+D01089,Ximena Dubois,Ximena,Dubois,Individual,6413 Windermere St,Harborview,MI,49022,d01089@example.invalid,Yes,No,loyal_small
+D01090,Genevieve Beaumont,Genevieve,Beaumont,Individual,4196 Fairmount St,Stonegate,IL,60169,d01090@example.invalid,No,No,one_time_lapsed
+D01091,Ximena Ortega,Ximena,Ortega,Individual,3957 Bellevue Rd,Fairhaven,IL,60302,d01091@example.invalid,No,No,one_time_lapsed
+D01092,Lorna Fontaine,Lorna,Fontaine,Individual,880 Ridgeline Ave,Westfield Grove,IL,60510,d01092@example.invalid,No,No,one_time_recent
+D01093,Jendayi Charitable Fund,,Jendayi Charitable Fund,Organization,1435 Windermere Rd,Westfield Grove,IL,60510,d01093@example.invalid,No,No,occasional
+D01094,Genevieve Marchetti,Genevieve,Marchetti,Individual,5213 Maple Ln,Riverton,IL,60007,d01094@example.invalid,Yes,Yes,sustainer
+D01095,Ulysses Dubois,Ulysses,Dubois,Individual,1263 Sycamore St,Fairhaven,IL,60302,d01095@example.invalid,Yes,No,one_time_lapsed
+D01096,Oscar Balogun,Oscar,Balogun,Individual,4566 Windermere Rd,Cedar Hollow,IN,46312,d01096@example.invalid,Yes,No,one_time_lapsed
+D01097,Cedric Jendayi,Cedric,Jendayi,Individual,2994 Juniper Rd,Ashwood,IL,60148,d01097@example.invalid,No,No,one_time_lapsed
+D01098,Percival Eastwood,Percival,Eastwood,Individual,5093 Windermere Ct,Cedar Hollow,IN,46312,d01098@example.invalid,Yes,No,one_time_recent
+D01099,Umberto Xiong,Umberto,Xiong,Individual,3270 Fairmount St,Ashwood,IL,60148,d01099@example.invalid,Yes,No,one_time_lapsed
+D01100,Winston Rasmussen,Winston,Rasmussen,Individual,1107 Oakhurst Ave,Stonegate,IL,60169,d01100@example.invalid,No,No,one_time_lapsed
+D01101,Imani Xiong,Imani,Xiong,Individual,8770 Oakhurst Ln,Millbrook,WI,53142,d01101@example.invalid,Yes,No,one_time_lapsed
+D01102,Dolores Sinclair,Dolores,Sinclair,Individual,6048 Larkspur St,Cedar Hollow,IN,46312,d01102@example.invalid,Yes,Yes,sustainer
+D01103,Alma Jamison,Alma,Jamison,Individual,7757 Maple St,Fairhaven,IL,60302,d01103@example.invalid,Yes,No,occasional
+D01104,Tabitha Yamamoto,Tabitha,Yamamoto,Individual,2220 Oakhurst St,Harborview,MI,49022,d01104@example.invalid,Yes,No,loyal_small
+D01105,Samuel Fontaine,Samuel,Fontaine,Individual,4011 Kestrel Ct,Stonegate,IL,60169,d01105@example.invalid,Yes,No,occasional
+D01106,Katarina Ashford,Katarina,Ashford,Individual,9524 Bellevue Ave,Westfield Grove,IL,60510,d01106@example.invalid,Yes,No,occasional
+D01107,Franklin Quintanilla,Franklin,Quintanilla,Individual,8360 Oakhurst St,Stonegate,IL,60169,d01107@example.invalid,Yes,No,one_time_lapsed
+D01108,Ibrahim Ishikawa,Ibrahim,Ishikawa,Individual,3721 Oakhurst Ln,Westfield Grove,IL,60510,d01108@example.invalid,Yes,No,one_time_lapsed
+D01109,Yolanda Pickering,Yolanda,Pickering,Individual,5281 Kestrel Ln,Riverton,IL,60007,d01109@example.invalid,Yes,Yes,sustainer
+D01110,Nathaniel Nightingale,Nathaniel,Nightingale,Individual,3608 Sycamore Ct,Fairhaven,IL,60302,d01110@example.invalid,Yes,No,mid_level
+D01111,Samuel Abernathy,Samuel,Abernathy,Individual,1465 Fairmount Ave,Stonegate,IL,60169,d01111@example.invalid,Yes,No,one_time_lapsed
+D01112,Adele Delacroix,Adele,Delacroix,Individual,9450 Windermere St,Lakemont,IL,60540,d01112@example.invalid,Yes,No,one_time_lapsed
+D01113,Lorna Abernathy,Lorna,Abernathy,Individual,2810 Ridgeline St,Northbrook Park,IL,60062,d01113@example.invalid,Yes,Yes,sustainer
+D01114,Umberto Zeller,Umberto,Zeller,Individual,9620 Bellevue Ct,Westfield Grove,IL,60510,d01114@example.invalid,No,No,occasional
+D01115,Bernard Nightingale,Bernard,Nightingale,Individual,8513 Windermere Ln,Harborview,MI,49022,d01115@example.invalid,Yes,No,loyal_small
+D01116,Violet Ishikawa,Violet,Ishikawa,Individual,4225 Juniper Ave,Northbrook Park,IL,60062,d01116@example.invalid,No,No,mid_level_lapsing
+D01117,Ibrahim Whitlock,Ibrahim,Whitlock,Individual,3095 Juniper Rd,Ashwood,IL,60148,d01117@example.invalid,Yes,No,one_time_lapsed
+D01118,Yolanda Okonkwo,Yolanda,Okonkwo,Individual,9126 Kestrel Ave,Westfield Grove,IL,60510,d01118@example.invalid,Yes,No,mid_level
+D01119,Umberto Dubois,Umberto,Dubois,Individual,5771 Maple Ln,Riverton,IL,60007,d01119@example.invalid,Yes,No,one_time_lapsed
+D01120,Zora Marchetti,Zora,Marchetti,Individual,7572 Juniper Ct,Cedar Hollow,IN,46312,d01120@example.invalid,Yes,No,loyal_small
+D01121,Vera Balogun,Vera,Balogun,Individual,1163 Fairmount Ave,Ashwood,IL,60148,d01121@example.invalid,Yes,No,one_time_recent
+D01122,Nadia Ortega,Nadia,Ortega,Individual,1935 Sycamore Ct,Harborview,MI,49022,d01122@example.invalid,Yes,No,major
+D01123,Leonard Beaumont,Leonard,Beaumont,Individual,8259 Bellevue St,Lakemont,IL,60540,d01123@example.invalid,No,No,one_time_lapsed
+D01124,Zachariah Vasquez,Zachariah,Vasquez,Individual,4350 Thornton St,Westfield Grove,IL,60510,d01124@example.invalid,No,No,one_time_lapsed
+D01125,Cedric Ishikawa,Cedric,Ishikawa,Individual,8305 Sycamore Rd,Fairhaven,IL,60302,d01125@example.invalid,Yes,No,loyal_small
+D01126,Ibrahim Guzman,Ibrahim,Guzman,Individual,6839 Kestrel St,Riverton,IL,60007,d01126@example.invalid,Yes,No,loyal_small
+D01127,Zachariah Eastwood,Zachariah,Eastwood,Individual,9263 Larkspur Ct,Harborview,MI,49022,d01127@example.invalid,Yes,No,one_time_lapsed
+D01128,Nadia Montgomery,Nadia,Montgomery,Individual,1476 Windermere Ct,Harborview,MI,49022,d01128@example.invalid,Yes,No,occasional
+D01129,Fatima Pickering,Fatima,Pickering,Individual,3759 Ridgeline St,Stonegate,IL,60169,d01129@example.invalid,Yes,No,mid_level_lapsing
+D01130,Marisol Marchetti,Marisol,Marchetti,Individual,9660 Sycamore Ln,Lakemont,IL,60540,d01130@example.invalid,No,No,mid_level_lapsing
+D01131,Yolanda Castellanos,Yolanda,Castellanos,Individual,8556 Halcyon Ct,Stonegate,IL,60169,d01131@example.invalid,Yes,No,loyal_small
+D01132,Desmond Dubois,Desmond,Dubois,Individual,3883 Bellevue Ave,Riverton,IL,60007,d01132@example.invalid,Yes,No,one_time_lapsed
+D01133,Zachariah Hargrove,Zachariah,Hargrove,Individual,8011 Thornton Rd,Westfield Grove,IL,60510,d01133@example.invalid,Yes,No,mid_level
+D01134,Percival Larkspur,Percival,Larkspur,Individual,964 Maple Rd,Lakemont,IL,60540,d01134@example.invalid,No,No,one_time_lapsed
+D01135,Quentin Ravenscroft,Quentin,Ravenscroft,Individual,5276 Juniper St,Northbrook Park,IL,60062,d01135@example.invalid,Yes,No,one_time_recent
+D01136,Rosalind Vasquez,Rosalind,Vasquez,Individual,3534 Fairmount Rd,Cedar Hollow,IN,46312,d01136@example.invalid,Yes,Yes,sustainer
+D01137,Yusuf Thibodeaux,Yusuf,Thibodeaux,Individual,7217 Sycamore Ln,Harborview,MI,49022,d01137@example.invalid,Yes,No,mid_level
+D01138,Solomon Tremaine,Solomon,Tremaine,Individual,4968 Bellevue Ct,Westfield Grove,IL,60510,d01138@example.invalid,No,No,loyal_small
+D01139,Gregory Dubois,Gregory,Dubois,Individual,4533 Halcyon St,Millbrook,WI,53142,d01139@example.invalid,Yes,No,mid_level_lapsing
+D01140,Hollis Nakamura,Hollis,Nakamura,Individual,6952 Halcyon Ct,Westfield Grove,IL,60510,d01140@example.invalid,Yes,Yes,sustainer
+D01141,Esperanza Nightingale,Esperanza,Nightingale,Individual,3916 Fairmount Ln,Lakemont,IL,60540,d01141@example.invalid,Yes,No,occasional
+D01142,Odessa Tremaine,Odessa,Tremaine,Individual,8709 Sycamore Ln,Riverton,IL,60007,d01142@example.invalid,Yes,No,mid_level_lapsing
+D01143,Nathaniel Nightingale,Nathaniel,Nightingale,Individual,7711 Kestrel St,Harborview,MI,49022,d01143@example.invalid,Yes,No,one_time_lapsed
+D01144,Montgomery Partners,,Montgomery Partners,Organization,7716 Kestrel St,Fairhaven,IL,60302,d01144@example.invalid,Yes,No,one_time_recent
+D01145,Franklin Ustinov,Franklin,Ustinov,Individual,8967 Kestrel St,Cedar Hollow,IN,46312,d01145@example.invalid,No,No,loyal_small
+D01146,Ximena Ivanova,Ximena,Ivanova,Individual,7415 Ridgeline Ct,Cedar Hollow,IN,46312,d01146@example.invalid,Yes,No,mid_level
+D01147,Rosalind Whitlock,Rosalind,Whitlock,Individual,8644 Sycamore Rd,Westfield Grove,IL,60510,d01147@example.invalid,No,No,mid_level
+D01148,Vera Dubois,Vera,Dubois,Individual,9538 Kestrel Ct,Harborview,MI,49022,d01148@example.invalid,Yes,No,one_time_lapsed
+D01149,Vasquez Enterprises,,Vasquez Enterprises,Organization,3587 Juniper Ct,Harborview,MI,49022,d01149@example.invalid,Yes,No,loyal_small
+D01150,Gregory Rasmussen,Gregory,Rasmussen,Individual,4155 Fairmount St,Lakemont,IL,60540,d01150@example.invalid,No,No,occasional
+D01151,Fatima Whitlock,Fatima,Whitlock,Individual,8124 Ridgeline St,Stonegate,IL,60169,d01151@example.invalid,Yes,No,occasional
+D01152,Katarina Larkspur,Katarina,Larkspur,Individual,2708 Oakhurst Rd,Harborview,MI,49022,d01152@example.invalid,No,No,one_time_lapsed
+D01153,Adele Dubois,Adele,Dubois,Individual,1264 Kestrel Rd,Stonegate,IL,60169,d01153@example.invalid,No,No,one_time_lapsed
+D01154,Thandiwe Xiong,Thandiwe,Xiong,Individual,6664 Fairmount Ln,Stonegate,IL,60169,d01154@example.invalid,Yes,No,one_time_recent
+D01155,Winston Vasquez,Winston,Vasquez,Individual,9702 Juniper Rd,Northbrook Park,IL,60062,d01155@example.invalid,Yes,No,one_time_lapsed
+D01156,Franklin Jendayi,Franklin,Jendayi,Individual,6007 Ridgeline Rd,Stonegate,IL,60169,d01156@example.invalid,Yes,No,one_time_lapsed
+D01157,Solomon Okonkwo,Solomon,Okonkwo,Individual,7174 Thornton Rd,Harborview,MI,49022,d01157@example.invalid,No,No,mid_level
+D01158,Genevieve Quintanilla,Genevieve,Quintanilla,Individual,6661 Kestrel Rd,Riverton,IL,60007,d01158@example.invalid,Yes,No,one_time_lapsed
+D01159,Adele Montgomery,Adele,Montgomery,Individual,4244 Kestrel Ln,Stonegate,IL,60169,d01159@example.invalid,Yes,No,one_time_recent
+D01160,Vera Whitlock,Vera,Whitlock,Individual,7050 Larkspur Ln,Millbrook,WI,53142,d01160@example.invalid,No,No,mid_level_lapsing
+D01161,Alma Ishikawa,Alma,Ishikawa,Individual,1362 Larkspur St,Stonegate,IL,60169,d01161@example.invalid,No,No,one_time_lapsed
+D01162,Katarina Castellanos,Katarina,Castellanos,Individual,5864 Halcyon Ln,Ashwood,IL,60148,d01162@example.invalid,Yes,Yes,sustainer
+D01163,Samuel Hargrove,Samuel,Hargrove,Individual,3206 Kestrel St,Ashwood,IL,60148,d01163@example.invalid,Yes,No,one_time_lapsed
+D01164,Katarina Montgomery,Katarina,Montgomery,Individual,500 Sycamore Rd,Stonegate,IL,60169,d01164@example.invalid,Yes,No,occasional
+D01165,Clarice Zeller,Clarice,Zeller,Individual,7269 Sycamore Ln,Fairhaven,IL,60302,d01165@example.invalid,Yes,No,one_time_recent
+D01166,Priya Larkspur,Priya,Larkspur,Individual,9555 Halcyon Ave,Lakemont,IL,60540,d01166@example.invalid,Yes,No,one_time_lapsed
+D01167,Oscar Ortega,Oscar,Ortega,Individual,9428 Maple Ln,Lakemont,IL,60540,d01167@example.invalid,No,No,mid_level
+D01168,Winston Fairbanks,Winston,Fairbanks,Individual,3163 Sycamore St,Millbrook,WI,53142,d01168@example.invalid,No,Yes,sustainer
+D01169,Bernard Pickering,Bernard,Pickering,Individual,7406 Kestrel Rd,Stonegate,IL,60169,d01169@example.invalid,Yes,No,one_time_recent
+D01170,Odessa Nakamura,Odessa,Nakamura,Individual,3111 Halcyon Rd,Lakemont,IL,60540,d01170@example.invalid,No,No,one_time_lapsed
+D01171,Desmond Ustinov,Desmond,Ustinov,Individual,3442 Kestrel St,Stonegate,IL,60169,d01171@example.invalid,Yes,Yes,sustainer
+D01172,Josephine Thibodeaux,Josephine,Thibodeaux,Individual,2603 Sycamore Ct,Lakemont,IL,60540,d01172@example.invalid,No,No,one_time_lapsed
+D01173,Beaumont Holdings,,Beaumont Holdings,Organization,991 Windermere Ln,Lakemont,IL,60540,d01173@example.invalid,Yes,No,occasional
+D01174,Solomon Whitlock,Solomon,Whitlock,Individual,8773 Kestrel Rd,Riverton,IL,60007,d01174@example.invalid,No,No,one_time_recent
+D01175,Zachariah Jendayi,Zachariah,Jendayi,Individual,7438 Halcyon Ave,Cedar Hollow,IN,46312,d01175@example.invalid,Yes,No,one_time_lapsed
+D01176,Solomon Rasmussen,Solomon,Rasmussen,Individual,2997 Bellevue Ave,Stonegate,IL,60169,d01176@example.invalid,No,No,occasional
+D01177,Nathaniel Kowalski,Nathaniel,Kowalski,Individual,4205 Larkspur Rd,Ashwood,IL,60148,d01177@example.invalid,Yes,No,loyal_small
+D01178,Nadia Fontaine,Nadia,Fontaine,Individual,4158 Thornton Ct,Stonegate,IL,60169,d01178@example.invalid,Yes,Yes,sustainer
+D01179,Hana Dubois,Hana,Dubois,Individual,9151 Fairmount St,Riverton,IL,60007,d01179@example.invalid,Yes,No,one_time_recent
+D01180,Imani Marchetti,Imani,Marchetti,Individual,9404 Thornton St,Ashwood,IL,60148,d01180@example.invalid,Yes,Yes,sustainer
+D01181,Winston Ivanova,Winston,Ivanova,Individual,2323 Larkspur St,Millbrook,WI,53142,d01181@example.invalid,Yes,No,one_time_recent
+D01182,Nathaniel Kensington,Nathaniel,Kensington,Individual,1470 Fairmount Rd,Ashwood,IL,60148,d01182@example.invalid,Yes,No,one_time_lapsed
+D01183,Ulysses Abernathy,Ulysses,Abernathy,Individual,4350 Windermere Rd,Harborview,MI,49022,d01183@example.invalid,Yes,No,one_time_lapsed
+D01184,Alma Jamison,Alma,Jamison,Individual,488 Thornton Ln,Lakemont,IL,60540,d01184@example.invalid,Yes,No,loyal_small
+D01185,Solomon Ellsworth,Solomon,Ellsworth,Individual,7876 Oakhurst St,Ashwood,IL,60148,d01185@example.invalid,No,No,one_time_recent
+D01186,Odessa Ravenscroft,Odessa,Ravenscroft,Individual,2779 Ridgeline St,Fairhaven,IL,60302,d01186@example.invalid,Yes,No,occasional
+D01187,Ibrahim Rasmussen,Ibrahim,Rasmussen,Individual,6638 Halcyon St,Westfield Grove,IL,60510,d01187@example.invalid,No,No,one_time_lapsed
+D01188,Yolanda Castellanos,Yolanda,Castellanos,Individual,2599 Thornton Ave,Northbrook Park,IL,60062,d01188@example.invalid,Yes,No,occasional
+D01189,Kwame Nightingale,Kwame,Nightingale,Individual,3215 Bellevue Rd,Westfield Grove,IL,60510,d01189@example.invalid,Yes,No,one_time_lapsed
+D01190,Marisol Hargrove,Marisol,Hargrove,Individual,6393 Ridgeline Ct,Ashwood,IL,60148,d01190@example.invalid,Yes,No,loyal_small
+D01191,Zeller Group LLC,,Zeller Group LLC,Organization,5725 Sycamore Ln,Ashwood,IL,60148,d01191@example.invalid,No,No,mid_level
+D01192,Ximena Eastwood,Ximena,Eastwood,Individual,1922 Oakhurst Ln,Northbrook Park,IL,60062,d01192@example.invalid,Yes,No,one_time_recent
+D01193,Quentin Calloway,Quentin,Calloway,Individual,5395 Bellevue Ct,Lakemont,IL,60540,d01193@example.invalid,No,No,occasional
+D01194,Winston Marchetti,Winston,Marchetti,Individual,521 Halcyon Ct,Fairhaven,IL,60302,d01194@example.invalid,Yes,No,occasional
+D01195,Yusuf Holloway,Yusuf,Holloway,Individual,6286 Larkspur Ln,Riverton,IL,60007,d01195@example.invalid,Yes,No,one_time_recent
+D01196,Vasquez Family Foundation,,Vasquez Family Foundation,Organization,1370 Ridgeline Ln,Millbrook,WI,53142,d01196@example.invalid,Yes,No,loyal_small
+D01197,Nathaniel Jamison,Nathaniel,Jamison,Individual,2410 Kestrel St,Ashwood,IL,60148,d01197@example.invalid,Yes,No,one_time_lapsed
+D01198,Samuel Fairbanks,Samuel,Fairbanks,Individual,4518 Sycamore Rd,Ashwood,IL,60148,d01198@example.invalid,Yes,No,mid_level_lapsing
+D01199,Ibrahim Hargrove,Ibrahim,Hargrove,Individual,9136 Thornton Ln,Cedar Hollow,IN,46312,d01199@example.invalid,No,Yes,sustainer
+D01200,Winston Jendayi,Winston,Jendayi,Individual,1345 Sycamore Ave,Cedar Hollow,IN,46312,d01200@example.invalid,No,Yes,sustainer
